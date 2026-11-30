@@ -1315,7 +1315,6 @@ sobre-mi-pestanas .gap{
     box-sizing: border-box;
     transform: none;
     border-top: 1px solid rgb(0 0 0 / 16%);
-    background: var(--cream);
 }
 
 .sobre-mi-paginas > .sobre-mi-inspiracion__recursos--shared h3 {
