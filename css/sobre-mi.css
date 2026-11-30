@@ -927,3 +927,162 @@ sobre-mi-pestanas .gap{
         margin: 0;
     }
 }
+
+/* Carrusel interactivo integrado en la pantalla de la cámara */
+#inspiracion .sobre-mi-inspiracion__camara-escena {
+    position: relative;
+    flex: 0 1 auto;
+    width: min(100%, clamp(420px, 44vw, 680px), 114vh);
+    aspect-ratio: 1538 / 1023;
+    transform: translate3d(0, var(--parallax-y, 0px), 0);
+    will-change: transform;
+}
+
+#inspiracion .sobre-mi-inspiracion__camara-escena > .sobre-mi-inspiracion__camara {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    max-height: none;
+    object-fit: contain;
+    pointer-events: none;
+}
+
+#inspiracion .sobre-mi-inspiracion__camara-pantalla {
+    position: absolute;
+    top: 38.3%;
+    left: 16.9%;
+    z-index: 2;
+    width: 46.3%;
+    height: 45%;
+    overflow: hidden;
+    border-radius: 2%;
+    background: #111;
+    pointer-events: none;
+}
+
+#inspiracion .sobre-mi-inspiracion__camara-pantalla img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 1;
+    transition: opacity 180ms ease;
+}
+
+#inspiracion .sobre-mi-inspiracion__camara-control {
+    position: absolute;
+    top: 62.5%;
+    z-index: 3;
+    width: 7.2%;
+    height: 10%;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
+    cursor: pointer;
+    transition: background-color 160ms ease, outline-color 160ms ease;
+}
+
+#inspiracion .sobre-mi-inspiracion__camara-control--anterior {
+    left: 69.9%;
+}
+
+#inspiracion .sobre-mi-inspiracion__camara-control--siguiente {
+    left: 80.1%;
+}
+
+#inspiracion .sobre-mi-inspiracion__camara-control:hover {
+    background: rgb(255 255 255 / 14%);
+}
+
+#inspiracion .sobre-mi-inspiracion__camara-control:focus-visible {
+    outline: 2px solid var(--bright-yellow);
+    outline-offset: -2px;
+    background: rgb(255 255 255 / 12%);
+}
+
+#inspiracion .sobre-mi-inspiracion__composicion.is-changing .sobre-mi-inspiracion__camara-pantalla img,
+#inspiracion .sobre-mi-inspiracion__composicion.is-changing .sobre-mi-inspiracion__cuadrado p {
+    opacity: 0.22;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #inspiracion .sobre-mi-inspiracion__camara-pantalla img,
+    #inspiracion .sobre-mi-inspiracion__cuadrado p,
+    #inspiracion .sobre-mi-inspiracion__camara-control {
+        transition: none;
+    }
+
+    #inspiracion .sobre-mi-inspiracion__camara-escena {
+        will-change: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    #inspiracion .sobre-mi-inspiracion__composicion {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        grid-template-areas:
+            "principal encabezado"
+            "principal texto"
+            "recursos recursos";
+    }
+
+    #inspiracion .sobre-mi-inspiracion__composicion > .sobre-mi-inspiracion__camara-figura {
+        grid-area: principal;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        height: 100%;
+        min-width: 0;
+        margin: 0;
+    }
+
+    #inspiracion .sobre-mi-inspiracion__camara-escena {
+        width: min(100%, clamp(260px, 42vw, 560px), 114vh);
+    }
+
+    #inspiracion .sobre-mi-inspiracion__cuadrado {
+        position: relative;
+        inset: auto;
+        grid-area: texto;
+        align-self: start;
+        justify-self: stretch;
+        width: 100%;
+        max-width: none;
+        aspect-ratio: auto;
+        box-sizing: border-box;
+        margin: 0;
+    }
+}
+
+@media (max-width: 560px) {
+    #inspiracion .sobre-mi-inspiracion__composicion {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-areas:
+            "encabezado"
+            "principal"
+            "texto"
+            "recursos";
+        gap: 18px;
+    }
+
+    #inspiracion .sobre-mi-inspiracion__composicion > .sobre-mi-inspiracion__camara-figura {
+        grid-column: 1;
+        grid-row: 2;
+        width: 100%;
+        height: auto;
+    }
+
+    #inspiracion .sobre-mi-inspiracion__camara-escena {
+        width: min(100%, clamp(250px, 86vw, 620px), 114vh);
+    }
+
+    #inspiracion .sobre-mi-inspiracion__cuadrado {
+        grid-column: 1;
+        grid-row: 3;
+    }
+}
