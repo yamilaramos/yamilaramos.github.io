@@ -338,13 +338,16 @@ sobre-mi-pestanas .gap{
     right: 0;
     bottom: 5%;
     z-index: 2;
-    width: 35%;
+    width: 52%;
     padding: clamp(16px, 1.45vw, 22px);
     box-sizing: border-box;
 }
 
 .sobre-mi-inspiracion__recursos h3 {
+    display: block;
+    width: 100%;
     margin: 0 0 12px;
+    text-align: left;
     color: var(--cream);
     font: 600 clamp(16px, 1.2vw, 19px)/1.25 "Outfit", sans-serif;
     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.82);
@@ -353,6 +356,8 @@ sobre-mi-pestanas .gap{
 .sobre-mi-inspiracion__recursos ul {
     display: flex;
     flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: flex-start;
     gap: 8px;
     margin: 0;
     padding: 0;
