@@ -213,6 +213,14 @@ sobre-mi-pestanas .gap{
     background: var(--bg-yellow);
 }
 
+.sobre-mi-inspiracion__camara {
+    display: block;
+    box-sizing: border-box;
+    border: clamp(1px, 0.07vw, 1.25px) solid rgb(255 255 255 / 30%);
+    border-radius: 15px;
+    box-shadow: 0 6px 22px rgb(0 0 0 / 14%);
+}
+
 .sobre-mi-inspiracion__imagen img {
     display: block;
     width: 100%;
