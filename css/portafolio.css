@@ -1240,7 +1240,7 @@ h4 {
 }
 
 /* Dimensiones ajustadas de los iconos sociales del hero. */
-#inicio > .social-gap > .social-btn {
+#inicio .contenedorInicio .social-gap > .social-btn {
     width: clamp(42.6792px, calc(16.3693px + 1.92946vw), 53.349px);
     height: clamp(42.6792px, calc(16.3693px + 1.92946vw), 53.349px);
 }
