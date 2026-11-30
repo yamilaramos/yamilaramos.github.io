@@ -226,7 +226,7 @@ sobre-mi-pestanas .gap{
     border: 0;
     border-radius: 0;
     box-shadow: none;
-    filter: url("#camara-contorno-solido") sepia(0.22) saturate(0.82) brightness(1.04) contrast(0.96);
+    filter: url("#camara-contorno-solido") sepia(0.22) saturate(0.82) brightness(0.97) contrast(1.18);
 }
 
 .sobre-mi-inspiracion__imagen img {
