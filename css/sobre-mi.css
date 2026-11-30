@@ -305,7 +305,7 @@ sobre-mi-pestanas .gap{
     max-width: 100%;
     margin: 0 0 clamp(10px, 1vw, 16px) auto;
     color: white;
-    font: 500 clamp(13px, 1vw, 16px)/1.16 "Playfair Display", sans-serif;
+    font: 500 clamp(13px, 1vw, 16px)/1.16 "Outfit", sans-serif;
     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.82);
     font-weight: bold;    
 }
@@ -1351,4 +1351,11 @@ sobre-mi-pestanas .gap{
         flex-wrap: wrap;
         justify-content: flex-start;
     }
+}
+
+
+#inspiracion #sobre-mi-inspiracion-titulo {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(13px, 1vw, 16px);
+    line-height: 1.16;
 }
