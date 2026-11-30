@@ -1226,3 +1226,20 @@ sobre-mi-pestanas .gap{
         justify-content: flex-start;
     }
 }
+
+/* El contenido de Presentación y Lab llena el contenedor común al 90%. */
+#inspiracion .sobre-mi-inspiracion__composicion {
+    width: 100%;
+    max-width: none;
+}
+
+#panel-lab .sobre-mi-galeria__encabezado {
+    width: 100%;
+    max-width: none;
+}
+
+#panel-lab .sobre-mi-galeria__wrap {
+    width: 100%;
+    max-width: none;
+}
+
