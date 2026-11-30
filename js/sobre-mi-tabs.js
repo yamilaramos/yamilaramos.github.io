@@ -11,7 +11,7 @@
         galleryLoaded = true;
 
         const script = document.createElement("script");
-        script.src = "/js/sobre-mi-galeria.js?v=about-tabs-gallery-20261124";
+        script.src = "/js/sobre-mi-galeria.js?v=gallery-scroll-right-20261130";
         script.async = true;
         document.body.appendChild(script);
     };
