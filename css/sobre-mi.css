@@ -1300,7 +1300,7 @@ sobre-mi-pestanas .gap{
 
 
 /* Recursos compartidos por las páginas de Presentación y Lab. */
-.sobre-mi-paginas > .sobre-mi-inspiracion__recursos--shared {
+.sobre-mi-main > .sobre-mi-inspiracion__recursos--shared {
     position: relative;
     inset: auto;
     left: auto;
@@ -1316,12 +1316,12 @@ sobre-mi-pestanas .gap{
     transform: none;
 }
 
-.sobre-mi-paginas > .sobre-mi-inspiracion__recursos--shared h3 {
+.sobre-mi-main > .sobre-mi-inspiracion__recursos--shared h3 {
     color: var(--black);
     text-shadow: none;
 }
 
-.sobre-mi-paginas > .sobre-mi-inspiracion__recursos--shared ul {
+.sobre-mi-main > .sobre-mi-inspiracion__recursos--shared ul {
     display: flex;
     flex-wrap: nowrap;
     align-items: center;
@@ -1330,13 +1330,13 @@ sobre-mi-pestanas .gap{
     width: 100%;
 }
 
-.sobre-mi-paginas > .sobre-mi-inspiracion__recursos--shared li {
+.sobre-mi-main > .sobre-mi-inspiracion__recursos--shared li {
     display: flex;
     flex: 0 1 auto;
     min-width: 0;
 }
 
-.sobre-mi-paginas > .sobre-mi-inspiracion__recursos--shared li a {
+.sobre-mi-main > .sobre-mi-inspiracion__recursos--shared li a {
     width: fit-content;
     max-width: 100%;
     color: var(--black);
@@ -1347,7 +1347,7 @@ sobre-mi-pestanas .gap{
 }
 
 @media (max-width: 768px) {
-    .sobre-mi-paginas > .sobre-mi-inspiracion__recursos--shared ul {
+    .sobre-mi-main > .sobre-mi-inspiracion__recursos--shared ul {
         flex-wrap: wrap;
         justify-content: flex-start;
     }
