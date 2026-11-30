@@ -1243,3 +1243,62 @@ sobre-mi-pestanas .gap{
     max-width: none;
 }
 
+@media screen and (min-width: 769px) {
+    #panel-lab > .sobre-mi-galeria {
+        flex: 1 1 0;
+        height: auto;
+        min-height: 0;
+    }
+}
+
+#panel-lab > .sobre-mi-inspiracion__recursos--lab {
+    position: relative;
+    inset: auto;
+    z-index: auto;
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: clamp(16px, 1.45vw, 22px);
+    box-sizing: border-box;
+    border-top: 1px solid rgb(0 0 0 / 16%);
+    background: var(--cream);
+}
+
+#panel-lab .sobre-mi-inspiracion__recursos--lab h3 {
+    color: var(--black);
+    text-shadow: none;
+}
+
+#panel-lab .sobre-mi-inspiracion__recursos--lab ul {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: clamp(4px, 0.65vw, 10px);
+    width: 100%;
+}
+
+#panel-lab .sobre-mi-inspiracion__recursos--lab li {
+    display: flex;
+    flex: 0 1 auto;
+    min-width: 0;
+}
+
+#panel-lab .sobre-mi-inspiracion__recursos--lab li a {
+    width: fit-content;
+    max-width: 100%;
+    color: var(--black);
+    text-shadow: none;
+    background: rgb(255 255 255 / 28%);
+    border-color: rgb(0 0 0 / 16%);
+    box-shadow: 0 4px 14px rgb(0 0 0 / 8%);
+}
+
+@media (max-width: 768px) {
+    #panel-lab .sobre-mi-inspiracion__recursos--lab ul {
+        flex-wrap: wrap;
+        justify-content: flex-start;
+    }
+}
+
