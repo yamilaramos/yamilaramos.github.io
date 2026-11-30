@@ -1216,3 +1216,18 @@ sobre-mi-pestanas .gap{
     }
 }
 
+#inspiracion .sobre-mi-inspiracion__recursos li {
+    display: flex;
+    justify-content: center;
+}
+
+#inspiracion .sobre-mi-inspiracion__recursos li a {
+    width: fit-content;
+    max-width: 100%;
+    min-height: 0;
+    padding: 8px 12px;
+    font-size: clamp(14px, 1vw, 16px);
+    line-height: 1;
+    text-align: left;
+}
+
