@@ -226,7 +226,7 @@ sobre-mi-pestanas .gap{
     border: 0;
     border-radius: 0;
     box-shadow: none;
-    filter: url("#camara-contorno-solido");
+    filter: url("#camara-contorno-solido") sepia(0.22) saturate(0.82) brightness(1.04) contrast(0.96);
 }
 
 .sobre-mi-inspiracion__imagen img {
@@ -934,7 +934,7 @@ sobre-mi-pestanas .gap{
     flex: 0 1 auto;
     width: min(100%, clamp(420px, 44vw, 680px), 114vh);
     aspect-ratio: 1538 / 1023;
-    transform: translate3d(0, var(--parallax-y, 0px), 0);
+    transform: translate3d(0, calc(var(--parallax-y, 0px) + clamp(-24px, -2vh, -14px)), 0);
     will-change: transform;
 }
 
@@ -1085,4 +1085,9 @@ sobre-mi-pestanas .gap{
         grid-column: 1;
         grid-row: 3;
     }
+}
+
+
+#inspiracion .sobre-mi-inspiracion__cuadrado {
+    transform: translateY(clamp(-24px, -2vh, -14px));
 }
