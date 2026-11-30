@@ -193,8 +193,8 @@
     border-radius: inherit;
     object-fit: cover;
     background-color: #3b2a19;
-    transform: none;
-    will-change: auto;
+    transform: translate3d(0, var(--parallax-y, 0px), 0);
+    will-change: transform;
     border: clamp(1px, calc(0.38 * 1px + 0.05vw), 1.25px) solid rgb(255 255 255 / 0%);
 }
 

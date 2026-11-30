@@ -5,6 +5,7 @@
     if (!targets.length) return;
 
     let frameId = 0;
+    const initialHeroProgress = new WeakMap();
 
     const updateParallax = () => {
         frameId = 0;
@@ -18,6 +19,12 @@
                 Math.min(1, (rect.top + rect.height / 2 - viewportHeight / 2) / range)
             );
             const depth = Number(target.dataset.parallaxDepth) || 0;
+            const isHeroCollageImage = target.closest(".hero-collage__card") !== null;
+
+            if (isHeroCollageImage) {
+                if (!initialHeroProgress.has(target)) initialHeroProgress.set(target, progress);
+                progress -= initialHeroProgress.get(target);
+            }
 
             target.style.setProperty("--parallax-y", `${(-progress * depth).toFixed(2)}px`);
         });
@@ -32,7 +39,10 @@
         window.removeEventListener("resize", requestParallaxUpdate);
         if (frameId) window.cancelAnimationFrame(frameId);
         frameId = 0;
-        targets.forEach((target) => target.style.removeProperty("--parallax-y"));
+        targets.forEach((target) => {
+            target.style.removeProperty("--parallax-y");
+            if (target.closest(".hero-collage__card")) initialHeroProgress.delete(target);
+        });
     };
 
     const startParallax = () => {
