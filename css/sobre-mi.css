@@ -71,7 +71,7 @@
 
 .sobre-mi-paginas__contenedor {
     position: relative;
-    width: min(94%, 1600px);
+    width: min(90%, 1600px);
     min-height: 88vh;
     margin: 0 auto;
 }
