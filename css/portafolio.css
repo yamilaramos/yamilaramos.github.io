@@ -132,10 +132,11 @@
     z-index: 3;
     width: 61.731%;
     height: 45.52%;
-    transform-origin: center;
     border-radius: 15px;
     box-shadow: 0 clamp(8px, calc(3.07px + 0.36vw), 10px)
         clamp(32px, calc(12.27px + 1.44vw), 40px) rgba(0, 0, 0, 0.3);
+    transform: none;
+    rotate: none;
 }
 
 .hero-collage__card--left {
@@ -144,8 +145,8 @@
     z-index: 4;
     width: 36%;
     height: 29%;
-    transform: rotate(-3deg);
-    transform-origin: center;
+    transform: none;
+    rotate: none;
 }
 
 .hero-collage__card--bottom {
@@ -155,6 +156,8 @@
     z-index: 2;
     width: 44%;
     height: 30%;
+    transform: none;
+    rotate: none;
 }
 
 /* La última tarjeta del hero debe permanecer recta. */
@@ -190,8 +193,8 @@
     border-radius: inherit;
     object-fit: cover;
     background-color: #3b2a19;
-    transform: translate3d(0, var(--parallax-y, 0px), 0);
-    will-change: transform;
+    transform: none;
+    will-change: auto;
     border: clamp(1px, calc(0.38 * 1px + 0.05vw), 1.25px) solid rgb(255 255 255 / 0%);
 }
 
