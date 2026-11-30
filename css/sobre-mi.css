@@ -934,7 +934,7 @@ sobre-mi-pestanas .gap{
     flex: 0 1 auto;
     width: min(100%, clamp(420px, 44vw, 680px), 114vh);
     aspect-ratio: 1538 / 1023;
-    transform: translate3d(0, calc(var(--parallax-y, 0px) + clamp(-24px, -2vh, -14px)), 0);
+    transform: translate3d(0, calc(var(--parallax-y, 0px) + clamp(-72px, -6vh, -48px)), 0);
     will-change: transform;
 }
 
@@ -1088,6 +1088,29 @@ sobre-mi-pestanas .gap{
 }
 
 
-#inspiracion .sobre-mi-inspiracion__cuadrado {
-    transform: translateY(clamp(-24px, -2vh, -14px));
+@media screen and (min-width: 769px) {
+    #inspiracion .sobre-mi-inspiracion__encabezado,
+    #inspiracion .sobre-mi-inspiracion__cuadrado {
+        transform: translateY(clamp(-72px, -6vh, -48px));
+    }
+
+    #inspiracion .sobre-mi-inspiracion__recursos {
+        right: clamp(-64px, -4vw, -28px);
+    }
+}
+
+@media (max-width: 768px) {
+    #inspiracion .sobre-mi-inspiracion__camara-escena {
+        transform: translate3d(0, calc(var(--parallax-y, 0px) + clamp(-36px, -3vh, -20px)), 0);
+    }
+
+    #inspiracion .sobre-mi-inspiracion__encabezado,
+    #inspiracion .sobre-mi-inspiracion__cuadrado {
+        transform: translateY(clamp(-36px, -3vh, -20px));
+    }
+
+    #inspiracion .sobre-mi-inspiracion__recursos {
+        justify-self: end;
+        width: min(94%, 560px);
+    }
 }
