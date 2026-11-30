@@ -1241,8 +1241,21 @@ h4 {
 
 /* Dimensiones ajustadas de los iconos sociales del hero. */
 #inicio .contenedorInicio .social-gap > .social-btn {
-    width: clamp(43.9596px, calc(16.8604px + 1.98734vw), 54.9495px);
-    height: clamp(43.9596px, calc(16.8604px + 1.98734vw), 54.9495px);
+    width: clamp(45.2784px, calc(17.3662px + 2.04696vw), 56.598px);
+    height: clamp(45.2784px, calc(17.3662px + 2.04696vw), 56.598px);
+}
+
+#inicio .contenedorInicio .social-gap > .social-btn > a {
+    display: grid;
+    place-items: center;
+    width: 100%;
+    height: 100%;
+}
+
+#inicio .contenedorInicio .social-gap > .social-btn > a > svg {
+    display: block;
+    width: 100%;
+    height: 100%;
 }
 
 .social-btn:hover{
