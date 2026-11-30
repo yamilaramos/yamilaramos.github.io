@@ -815,3 +815,60 @@ sobre-mi-pestanas .gap{
     }
 }
 
+
+
+@media screen and (min-width: 769px) {
+    /* Igualar la altura del panel de Lab con el hero de Presentación. */
+    .sobre-mi-vista--lab {
+        display: flex;
+        flex-direction: column;
+        height: 88vh;
+        min-height: 620px;
+    }
+
+    #panel-lab > .sobre-mi-galeria {
+        display: flex;
+        flex: 1 1 auto;
+        flex-direction: column;
+        box-sizing: border-box;
+        height: 100%;
+        min-height: 0;
+        padding: clamp(24px, 3vh, 42px) 0 clamp(16px, 2vh, 28px);
+    }
+
+    #panel-lab .sobre-mi-galeria__encabezado {
+        flex: 0 0 auto;
+        margin-bottom: clamp(16px, 2.5vh, 28px);
+    }
+
+    #panel-lab .sobre-mi-galeria__wrap {
+        display: flex;
+        flex: 1 1 auto;
+        flex-direction: column;
+        min-height: 0;
+    }
+
+    #panel-lab .sobre-mi-galeria__marco {
+        display: flex;
+        flex: 1 1 auto;
+        flex-direction: column;
+        min-height: 0;
+        padding: 0;
+    }
+
+    #panel-lab .sobre-mi-galeria__track {
+        flex: 1 1 auto;
+        min-height: 0;
+        align-items: stretch;
+    }
+
+    #panel-lab .sobre-mi-galeria__slide {
+        height: 100%;
+        min-height: 0;
+    }
+
+    #panel-lab .sobre-mi-galeria__puntos {
+        flex: 0 0 auto;
+        margin-top: clamp(8px, 1vh, 12px);
+    }
+}
