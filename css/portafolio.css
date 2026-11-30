@@ -1241,8 +1241,8 @@ h4 {
 
 /* Íconos sociales del hero: ancho y alto reducidos un 10%. */
 #inicio > .social-gap > .social-btn {
-    width: calc(clamp(48px, calc(18.41px + 2.17vw), 60px) * 0.91665);
-    height: calc(clamp(48px, calc(18.41px + 2.17vw), 60px) * 0.91665);
+    width: calc(clamp(48px, calc(18.41px + 2.17vw), 60px) * 0.8891505);
+    height: calc(clamp(48px, calc(18.41px + 2.17vw), 60px) * 0.8891505);
 }
 
 .social-btn:hover{
