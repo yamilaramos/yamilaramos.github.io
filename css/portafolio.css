@@ -4163,6 +4163,14 @@ header.scrolled.scroll-hidden {
     transition-delay: 0.3s;
 }
 
+#reconocimiento .recognition-reveal--copy.show {
+    transition-delay: 0.45s;
+}
+
+#reconocimiento .recognition-reveal--button.show {
+    transition-delay: 0.6s;
+}
+
 @media (prefers-reduced-motion: reduce) {
     .hero-collage__card img,
     #reconocimiento .recognition-background::before {
