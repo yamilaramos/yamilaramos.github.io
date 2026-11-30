@@ -637,8 +637,7 @@ sobre-mi-pestanas .gap{
         grid-template-areas:
             "principal encabezado"
             "principal retrato"
-            "detalle detalle"
-            "recursos recursos";
+            "detalle detalle";
         align-items: start;
         gap: 18px;
         width: 90%;
@@ -768,8 +767,7 @@ sobre-mi-pestanas .gap{
             "encabezado"
             "principal"
             "retrato"
-            "detalle"
-            "recursos";
+            "detalle";
         gap: 16px;
     }
 
@@ -1031,8 +1029,7 @@ sobre-mi-pestanas .gap{
         grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
         grid-template-areas:
             "principal texto"
-            "principal texto"
-            "recursos recursos";
+            "principal texto";
     }
 
     #inspiracion .sobre-mi-inspiracion__composicion > .sobre-mi-inspiracion__camara-figura {
@@ -1069,8 +1066,7 @@ sobre-mi-pestanas .gap{
         grid-template-columns: minmax(0, 1fr);
         grid-template-areas:
             "principal"
-            "texto"
-            "recursos";
+            "texto";
         gap: 18px;
     }
 
@@ -1251,7 +1247,7 @@ sobre-mi-pestanas .gap{
     }
 }
 
-#panel-lab > .sobre-mi-inspiracion__recursos--lab {
+.sobre-mi-inspiracion__recursos--shared {
     position: relative;
     inset: auto;
     z-index: auto;
@@ -1265,12 +1261,12 @@ sobre-mi-pestanas .gap{
     background: var(--cream);
 }
 
-#panel-lab .sobre-mi-inspiracion__recursos--lab h3 {
+.sobre-mi-inspiracion__recursos--shared h3 {
     color: var(--black);
     text-shadow: none;
 }
 
-#panel-lab .sobre-mi-inspiracion__recursos--lab ul {
+.sobre-mi-inspiracion__recursos--shared ul {
     display: flex;
     flex-wrap: nowrap;
     align-items: center;
@@ -1279,13 +1275,13 @@ sobre-mi-pestanas .gap{
     width: 100%;
 }
 
-#panel-lab .sobre-mi-inspiracion__recursos--lab li {
+.sobre-mi-inspiracion__recursos--shared li {
     display: flex;
     flex: 0 1 auto;
     min-width: 0;
 }
 
-#panel-lab .sobre-mi-inspiracion__recursos--lab li a {
+.sobre-mi-inspiracion__recursos--shared li a {
     width: fit-content;
     max-width: 100%;
     color: var(--black);
@@ -1296,22 +1292,65 @@ sobre-mi-pestanas .gap{
 }
 
 @media (max-width: 768px) {
-    #panel-lab .sobre-mi-inspiracion__recursos--lab ul {
+    .sobre-mi-inspiracion__recursos--shared ul {
         flex-wrap: wrap;
         justify-content: flex-start;
     }
 }
 
 
+/* Recursos compartidos por las páginas de Presentación y Lab. */
+.sobre-mi-paginas > .sobre-mi-inspiracion__recursos--shared {
+    position: relative;
+    inset: auto;
+    left: auto;
+    right: auto;
+    top: auto;
+    bottom: auto;
+    z-index: auto;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: clamp(16px, 1.45vw, 22px);
+    box-sizing: border-box;
+    transform: none;
+    border-top: 1px solid rgb(0 0 0 / 16%);
+    background: var(--cream);
+}
 
-/* Los recursos se extienden al ancho completo del contenedor exterior. */
-@media screen and (min-width: 769px) {
-    #inspiracion .sobre-mi-inspiracion__recursos,
-    #panel-lab > .sobre-mi-inspiracion__recursos--lab {
-        position: relative;
-        left: 50%;
-        width: 100vw;
-        max-width: none;
-        transform: translateX(-50%);
+.sobre-mi-paginas > .sobre-mi-inspiracion__recursos--shared h3 {
+    color: var(--black);
+    text-shadow: none;
+}
+
+.sobre-mi-paginas > .sobre-mi-inspiracion__recursos--shared ul {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: clamp(4px, 0.65vw, 10px);
+    width: 100%;
+}
+
+.sobre-mi-paginas > .sobre-mi-inspiracion__recursos--shared li {
+    display: flex;
+    flex: 0 1 auto;
+    min-width: 0;
+}
+
+.sobre-mi-paginas > .sobre-mi-inspiracion__recursos--shared li a {
+    width: fit-content;
+    max-width: 100%;
+    color: var(--black);
+    text-shadow: none;
+    background: rgb(255 255 255 / 28%);
+    border-color: rgb(0 0 0 / 16%);
+    box-shadow: 0 4px 14px rgb(0 0 0 / 8%);
+}
+
+@media (max-width: 768px) {
+    .sobre-mi-paginas > .sobre-mi-inspiracion__recursos--shared ul {
+        flex-wrap: wrap;
+        justify-content: flex-start;
     }
 }
