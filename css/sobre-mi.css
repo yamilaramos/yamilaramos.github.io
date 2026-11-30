@@ -213,15 +213,20 @@ sobre-mi-pestanas .gap{
     background: var(--bg-yellow);
 }
 
+
+.sobre-mi-inspiracion__filtros {
+    position: absolute;
+    width: 0;
+    height: 0;
+    overflow: hidden;
+    pointer-events: none;
+}
 .sobre-mi-inspiracion__camara {
     display: block;
     border: 0;
     border-radius: 0;
     box-shadow: none;
-    filter:
-        drop-shadow(0 0 1px #fff)
-        drop-shadow(0 0 3px #fff)
-        drop-shadow(0 7px 20px rgb(0 0 0 / 14%));
+    filter: url("#camara-contorno-solido");
 }
 
 .sobre-mi-inspiracion__imagen img {
