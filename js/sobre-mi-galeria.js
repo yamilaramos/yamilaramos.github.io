@@ -118,4 +118,42 @@
         scrollToSlide(activeSlide, false);
         renderDots(activeSlide);
     });
+
+    const gallerySection = track.closest(".sobre-mi-galeria");
+    const galleryWrap = gallerySection?.querySelector(".sobre-mi-galeria__wrap");
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+    if (gallerySection && galleryWrap) {
+        let scrollFrame = 0;
+
+        const updateScrollShift = () => {
+            scrollFrame = 0;
+
+            if (reduceMotion.matches || !gallerySection.getClientRects().length) {
+                galleryWrap.style.transform = "translate3d(0, 0, 0)";
+                return;
+            }
+
+            const rect = gallerySection.getBoundingClientRect();
+            const scrollRange = window.innerHeight + rect.height;
+            const progress = Math.min(1, Math.max(0, (window.innerHeight - rect.top) / scrollRange));
+            const maxShift = Math.min(40, Math.max(16, window.innerWidth * 0.025));
+            const shiftX = (maxShift * progress).toFixed(2);
+
+            galleryWrap.style.transform = `translate3d(${shiftX}px, 0, 0)`;
+        };
+
+        const scheduleScrollShift = () => {
+            if (scrollFrame) return;
+            scrollFrame = window.requestAnimationFrame(updateScrollShift);
+        };
+
+        window.addEventListener("scroll", scheduleScrollShift, { passive: true });
+        window.addEventListener("resize", scheduleScrollShift);
+        if (window.lenis && typeof window.lenis.on === "function") {
+            window.lenis.on("scroll", scheduleScrollShift);
+        }
+        scheduleScrollShift();
+    }
+
 })();
