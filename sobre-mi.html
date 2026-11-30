@@ -13,7 +13,7 @@
     <meta property="og:type" content="website">
     <link rel="stylesheet" href="./css/portafolio.css?v=footer-playfair-italic-20261124">
     <link rel="stylesheet" href="./css/mobile.css?v=sobre-mi-process-page-20261120">
-    <link rel="stylesheet" href="./css/sobre-mi.css?v=camera-copy-side-20261130">
+    <link rel="stylesheet" href="./css/sobre-mi.css?v=camera-screen-carousel-20261130">
     <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-v4-16x16.png?v=yr-favicon-v5-20261123">
     <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-v4-32x32.png?v=yr-favicon-v5-20261123">
     <link rel="icon" type="image/png" sizes="48x48" href="/img/favicon-v4-48x48.png?v=yr-favicon-v5-20261123">
@@ -118,23 +118,27 @@
                             </filter>
                         </defs>
                     </svg>
-                    <figure class="d-flex align-items-center w-40">
-                        <img class="sobre-mi-inspiracion__camara" src="/img/camara-sobremi.png" alt="Objetos y texturas que inspiran nuevas ideas" loading="eager" data-parallax-depth="12">
+                    <figure class="d-flex align-items-center w-40 sobre-mi-inspiracion__camara-figura">
+                        <div class="sobre-mi-inspiracion__camara-escena" data-sobre-mi-camara data-parallax-depth="12">
+                            <div class="sobre-mi-inspiracion__camara-pantalla">
+                                <img src="/img/fondo-1.png" alt="Fotografía que acompaña mi proceso creativo." data-camara-imagen>
+                            </div>
+                            <img class="sobre-mi-inspiracion__camara" src="/img/camara-sobremi.png" alt="Cámara digital vista desde atrás." loading="eager" draggable="false">
+                            <button class="sobre-mi-inspiracion__camara-control sobre-mi-inspiracion__camara-control--anterior" type="button" aria-label="Foto anterior" data-camara-anterior></button>
+                            <button class="sobre-mi-inspiracion__camara-control sobre-mi-inspiracion__camara-control--siguiente" type="button" aria-label="Foto siguiente" data-camara-siguiente></button>
+                        </div>
                     </figure>
 
                     <div class="sobre-mi-inspiracion__cuadrado">
                         <h2 id="sobre-mi-inspiracion-titulo" class="highlight w-fit">Yamila <em>Ramos.</em></h2>
-                        <p>Busco que cada interfaz tenga una intención detrás de su diseño y funcione tan bien como se ve. Disfruto investigar, probar distintas soluciones y encontrar maneras de mejorar cada detalle.</p>
+                        <p data-camara-texto aria-live="polite" aria-atomic="true">Busco que cada interfaz tenga una intención detrás de su diseño y funcione tan bien como se ve. Disfruto investigar, probar distintas soluciones y encontrar maneras de mejorar cada detalle.</p>
                     </div>
 
                     <div class="sobre-mi-inspiracion__encabezado">
                         <h2 class="sobre-mi-inspiracion__kicker playfair" style="text-align: right;">Desarrollo Front-End<br>Diseño UX/UI</h2>
                     </div>
 
-<!--                     <figure class="sobre-mi-inspiracion__imagen sobre-mi-inspiracion__imagen--retrato">
-                        <img src="/img/fondo-3.png" alt="Luz y flores junto a una ventana" loading="eager" data-parallax-depth="-9">
-                        <figcaption><p>Desarrollar mi portafolio desde 0 para involucrarme en cada etapa del proceso, fue una oportunidad para fortalecer mis habilidades técnicas y resolver problemas de forma autónoma, incorporando la IA para optimizar los tiempos de desarrollo y facilitar la implementación de nuevas funcionalidades.</p></figcaption>
-                    </figure> -->
+
 
                     <aside class="sobre-mi-inspiracion__recursos" aria-labelledby="sobre-mi-recursos-titulo">
                         <h3 id="sobre-mi-recursos-titulo">Inspiración & Recursos:</h3>
@@ -346,6 +350,7 @@
     <script src="/js/animaciones.js?v=sobre-mi-process-page-20261120" defer></script>
         <script src="/js/parallax.js?v=about-inspiracion-parallax-20261124" defer></script>
     <script src="/js/sobre-mi-tabs.js?v=gallery-scroll-right-20261130" defer></script>
+    <script src="/js/sobre-mi-camara.js?v=camera-screen-carousel-20261130" defer></script>
 </body>
 </html>
 
