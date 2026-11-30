@@ -157,7 +157,7 @@
     width: 44%;
     height: 30%;
     transform: none;
-    rotate: none;
+    rotate: 0deg;
 }
 
 /* La última tarjeta del hero debe permanecer recta. */
@@ -249,6 +249,8 @@
     top: 0;
     height: calc(100% - clamp(30px, 2.6vw, 38px));
     border-radius: 15px;
+    rotate: 0deg;
+    transform: translate3d(0, var(--parallax-y, 0px), 0) rotate(0deg);
     background-color: #3b2a19;
     box-shadow: 0 clamp(8px, calc(3.07px + 0.36vw), 10px) clamp(32px, calc(12.27px + 1.44vw), 40px) rgba(0, 0, 0, 0.3);
 }
