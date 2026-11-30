@@ -116,6 +116,23 @@ sobre-mi-pestanas .gap{
     opacity: 1;
 }
 
+.sobre-mi-pestanas__boton--lab {
+    display: inline-flex;
+    align-items: center;
+    gap: clamp(6px, 0.6vw, 9px);
+}
+
+.sobre-mi-pestanas__icono {
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    flex: 0 0 15px;
+    background-color: currentColor;
+    -webkit-mask: url("../img/lab.png") center / contain no-repeat;
+    mask: url("../img/lab.png") center / contain no-repeat;
+    transition: background-color 220ms ease;
+}
+
 .sobre-mi-pestanas__boton.is-active {
     background: var(--yellow);
     color: var(--cream);
