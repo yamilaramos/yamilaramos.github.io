@@ -71,8 +71,7 @@
 
 .sobre-mi-paginas__contenedor {
     position: relative;
-    width: 100%;
-    max-width: none;
+    width: min(90%, 1600px);
     min-height: 88vh;
     margin: 0 auto;
 }
@@ -1303,3 +1302,16 @@ sobre-mi-pestanas .gap{
     }
 }
 
+
+
+/* Los recursos se extienden al ancho completo del contenedor exterior. */
+@media screen and (min-width: 769px) {
+    #inspiracion .sobre-mi-inspiracion__recursos,
+    #panel-lab > .sobre-mi-inspiracion__recursos--lab {
+        position: relative;
+        left: 50%;
+        width: 100vw;
+        max-width: none;
+        transform: translateX(-50%);
+    }
+}
