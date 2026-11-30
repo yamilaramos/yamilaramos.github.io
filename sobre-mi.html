@@ -13,7 +13,7 @@
     <meta property="og:type" content="website">
     <link rel="stylesheet" href="./css/portafolio.css?v=footer-playfair-italic-20261124">
     <link rel="stylesheet" href="./css/mobile.css?v=sobre-mi-process-page-20261120">
-    <link rel="stylesheet" href="./css/sobre-mi.css?v=camera-alpha-contour-20261129">
+    <link rel="stylesheet" href="./css/sobre-mi.css?v=camera-solid-png-outline-20261129">
     <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-v4-16x16.png?v=yr-favicon-v5-20261123">
     <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-v4-32x32.png?v=yr-favicon-v5-20261123">
     <link rel="icon" type="image/png" sizes="48x48" href="/img/favicon-v4-48x48.png?v=yr-favicon-v5-20261123">
@@ -104,6 +104,20 @@
                 <span class="etiqueta-objeto etiqueta-libreta" aria-hidden="true">Para registrar ideas y trazar bocetos.</span> -->
                     
                 <div class="sobre-mi-inspiracion__composicion">
+                    <svg class="sobre-mi-inspiracion__filtros" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <filter id="camara-contorno-solido" x="-8%" y="-8%" width="116%" height="116%" color-interpolation-filters="sRGB">
+                                <feMorphology in="SourceAlpha" operator="dilate" radius="6" result="silueta-expandida"/>
+                                <feFlood flood-color="#fff" result="blanco"/>
+                                <feComposite in="blanco" in2="silueta-expandida" operator="in" result="forma-blanca"/>
+                                <feComposite in="forma-blanca" in2="SourceAlpha" operator="out" result="contorno"/>
+                                <feMerge>
+                                    <feMergeNode in="contorno"/>
+                                    <feMergeNode in="SourceGraphic"/>
+                                </feMerge>
+                            </filter>
+                        </defs>
+                    </svg>
                     <figure class="d-flex align-items-center w-40">
                         <img class="sobre-mi-inspiracion__camara" src="/img/camara-sobremi.png" alt="Objetos y texturas que inspiran nuevas ideas" loading="eager" data-parallax-depth="12">
                     </figure>
