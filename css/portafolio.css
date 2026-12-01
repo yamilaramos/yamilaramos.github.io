@@ -4314,7 +4314,7 @@ header.scrolled.scroll-hidden {
     display: flex;
     align-items: center;
     flex-direction: row;
-    gap: clamp(6px, 0.7vw, 10px);
+    gap: clamp(2px, 0.2vw, 3px);
 }
 
 #inicio .hero-meta__time {
