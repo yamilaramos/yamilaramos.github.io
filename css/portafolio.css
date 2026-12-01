@@ -4440,3 +4440,9 @@ header.scrolled.scroll-hidden {
         border-radius: 4px;
     }
 }
+
+
+/* Parallax en la imagen de fondo de Sobre mí dentro de Index. */
+#sobremi .hero-sobremi {
+    background-position: center calc(50% + var(--parallax-y, 0px));
+}
