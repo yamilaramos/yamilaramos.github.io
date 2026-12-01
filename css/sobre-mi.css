@@ -1357,3 +1357,15 @@ sobre-mi-pestanas .gap{
 #inspiracion #sobre-mi-inspiracion-titulo {
       font: 700 clamp(36px, 2.35vw, 45px) / 0.96 "Playfair Display", serif;
 }
+
+
+#inspiracion .sobre-mi-inspiracion__copy-column > .sobre-mi-inspiracion__encabezado {
+    display: flex;
+    justify-content: flex-end;
+}
+
+#inspiracion .sobre-mi-inspiracion__copy-column > .sobre-mi-inspiracion__encabezado .sobre-mi-inspiracion__kicker {
+    margin-right: 0;
+    margin-left: 0;
+    text-align: right;
+}
