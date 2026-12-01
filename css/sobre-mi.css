@@ -1540,7 +1540,6 @@ sobre-mi-pestanas .gap{
     flex-direction: column;
     justify-content: space-between;
     padding: clamp(14px, 1.35vw, 22px);
-    background: var(--bright-yellow);
     color: var(--black);
 }
 
