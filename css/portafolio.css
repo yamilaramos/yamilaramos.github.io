@@ -1241,8 +1241,8 @@ h4 {
 
 /* Dimensiones ajustadas de los iconos sociales del hero. */
 #inicio .contenedorInicio .social-gap > .social-btn {
-    width: clamp(43.9302px, calc(16.8491px + 1.98602vw), 54.9128px);
-    height: clamp(43.9302px, calc(16.8491px + 1.98602vw), 54.9128px);
+    width: clamp(45.2481px, calc(17.3546px + 2.0456vw), 56.5602px);
+    height: clamp(45.2481px, calc(17.3546px + 2.0456vw), 56.5602px);
 }
 
 #inicio .contenedorInicio .social-gap > .social-btn > a {
@@ -4285,3 +4285,84 @@ header.scrolled.scroll-hidden {
     }
 }
 
+
+
+/* Información de horario y contacto en el borde inferior del hero principal. */
+#inicio.hero {
+    position: relative;
+}
+
+#inicio .hero-meta {
+    position: absolute;
+    right: 4.5%;
+    bottom: clamp(14px, 2.2vh, 22px);
+    left: 4.5%;
+    z-index: 8;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 20px;
+    color: var(--black);
+    font-family: "Outfit", sans-serif;
+    font-size: clamp(12px, 0.9vw, 15px);
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+#inicio .hero-meta__location {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+#inicio .hero-meta__email {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: var(--black);
+    font: inherit;
+    text-decoration: none;
+    transition: color 220ms ease;
+}
+
+#inicio .hero-meta__email svg {
+    display: block;
+    flex: 0 0 auto;
+    width: 16px;
+    height: 16px;
+    fill: currentColor;
+}
+
+#inicio .hero-meta__email:is(:hover, :focus-visible) {
+    color: var(--yellow);
+}
+
+#inicio .hero-meta__email:focus-visible {
+    outline: 2px solid var(--yellow);
+    outline-offset: 4px;
+}
+
+@media screen and (max-width: 768px) {
+    #inicio.hero {
+        height: auto;
+    }
+
+    #inicio .hero-meta {
+        position: relative;
+        inset: auto;
+        align-self: center;
+        width: 90%;
+        margin: 18px auto 0;
+        font-size: clamp(10px, 3vw, 13px);
+    }
+
+    #inicio .hero-meta__email {
+        gap: 5px;
+        white-space: nowrap;
+    }
+
+    #inicio .hero-meta__email svg {
+        width: 13px;
+        height: 13px;
+    }
+}
