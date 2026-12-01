@@ -1514,11 +1514,12 @@ sobre-mi-pestanas .gap{
 #inspiracion .sobre-mi-inspiracion__cards {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 0.95fr) minmax(0, 0.95fr);
-    grid-template-rows: minmax(0, 0.9fr) minmax(0, 1fr) minmax(0, 1fr);
+    grid-template-rows: minmax(128px, 0.85fr) repeat(3, minmax(0, 1fr));
     grid-template-areas:
-        "intro image-top image-tall"
-        "image-bottom experience image-tall"
-        "bio bio image-tall";
+        "intro intro intro"
+        "image-bottom image-top image-tall"
+        "bio bio image-tall"
+        "experience experience image-tall";
     gap: clamp(8px, 0.9vw, 14px);
     width: 100%;
     height: clamp(440px, 70vh, 600px);
@@ -1557,14 +1558,14 @@ sobre-mi-pestanas .gap{
 
 #inspiracion #sobre-mi-inspiracion-titulo {
     margin: 0;
-    color: var(--cream);
+    color: #fff;
     font: 700 clamp(36px, 2.35vw, 45px)/0.96 "Playfair Display", serif;
     letter-spacing: -0.045em;
     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.82);
 }
 
 #inspiracion #sobre-mi-inspiracion-titulo em {
-    color: var(--cream);
+    color: #fff;
     font-style: italic;
 }
 
@@ -1643,11 +1644,15 @@ sobre-mi-pestanas .gap{
     color: var(--black);
 }
 
+#inspiracion .sobre-mi-inspiracion__card--bio p,
+#inspiracion .sobre-mi-inspiracion__card--bio p * {
+    color: #fff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.82);
+}
+
 #inspiracion .sobre-mi-inspiracion__card--bio p {
-    color: var(--black);
     font: 400 clamp(13px, 0.96vw, 16px)/1.24 "Outfit", sans-serif;
     letter-spacing: normal;
-    text-shadow: none;
 }
 
 @media screen and (min-width: 769px) {
@@ -1701,15 +1706,15 @@ sobre-mi-pestanas .gap{
         grid-template-columns: repeat(2, minmax(0, 1fr));
         grid-template-rows: repeat(4, minmax(150px, auto));
         grid-template-areas:
-            "intro image-top"
-            "image-tall image-bottom"
-            "bio bio"
-            "experience experience";
+            "intro intro"
+            "image-bottom image-top"
+            "image-tall bio"
+            "image-tall experience";
         gap: 10px;
     }
 
-    #inspiracion .sobre-mi-inspiracion__card--intro h2 {
-        font-size: clamp(22px, 4vw, 30px);
+    #inspiracion #sobre-mi-inspiracion-titulo {
+        font-size: clamp(30px, 6vw, 40px);
     }
 
     #inspiracion .sobre-mi-inspiracion__card--experience {
