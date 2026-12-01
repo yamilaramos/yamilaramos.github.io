@@ -1503,3 +1503,237 @@ sobre-mi-pestanas .gap{
         height: clamp(48px, 12vw, 72px);
     }
 }
+
+
+/* Collage de cards junto a la cámara en la presentación de Sobre mí. */
+#inspiracion .sobre-mi-inspiracion__cards-column {
+    width: 100%;
+    max-width: none;
+}
+
+#inspiracion .sobre-mi-inspiracion__cards {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.95fr) minmax(0, 0.95fr);
+    grid-template-rows: minmax(0, 0.9fr) minmax(0, 1fr) minmax(0, 1fr);
+    grid-template-areas:
+        "intro image-top image-tall"
+        "image-bottom experience image-tall"
+        "bio bio image-tall";
+    gap: clamp(8px, 0.9vw, 14px);
+    width: 100%;
+    height: clamp(440px, 70vh, 600px);
+}
+
+#inspiracion .sobre-mi-inspiracion__card {
+    min-width: 0;
+    min-height: 0;
+    margin: 0;
+    overflow: hidden;
+    box-sizing: border-box;
+    border-radius: clamp(12px, 1.05vw, 18px);
+}
+
+#inspiracion .sobre-mi-inspiracion__card--intro {
+    grid-area: intro;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: clamp(14px, 1.35vw, 22px);
+    background: var(--bright-yellow);
+    color: var(--black);
+}
+
+#inspiracion .sobre-mi-inspiracion__card--intro .sobre-mi-inspiracion__kicker {
+    margin: 0;
+    color: var(--black);
+    font: 600 clamp(11px, 0.78vw, 14px)/1.15 "Outfit", sans-serif;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    text-shadow: none;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--intro h2 {
+    margin: 10px 0 0;
+    color: var(--black);
+    font: 600 clamp(24px, 2.05vw, 34px)/0.98 "Outfit", sans-serif;
+    text-shadow: none;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--intro h2 em {
+    font-family: "Playfair Display", serif;
+    font-weight: 500;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--image-top { grid-area: image-top; }
+#inspiracion .sobre-mi-inspiracion__card--image-tall { grid-area: image-tall; }
+#inspiracion .sobre-mi-inspiracion__card--image-bottom { grid-area: image-bottom; }
+
+#inspiracion .sobre-mi-inspiracion__card--image-top img,
+#inspiracion .sobre-mi-inspiracion__card--image-tall img,
+#inspiracion .sobre-mi-inspiracion__card--image-bottom img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--image-top img { object-position: center 40%; }
+#inspiracion .sobre-mi-inspiracion__card--image-tall img { object-position: center; }
+#inspiracion .sobre-mi-inspiracion__card--image-bottom img { object-position: center 55%; }
+
+#inspiracion .sobre-mi-inspiracion__card--experience {
+    grid-area: experience;
+    align-self: stretch;
+    padding: clamp(12px, 1.05vw, 18px);
+    background: var(--cream);
+    color: var(--black);
+}
+
+#inspiracion .sobre-mi-inspiracion__card--experience h3 {
+    margin: 0 0 6px;
+    color: var(--black);
+    font: 600 clamp(13px, 0.93vw, 16px)/1.15 "Outfit", sans-serif;
+    text-shadow: none;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--experience ul {
+    display: grid;
+    gap: 3px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--experience li,
+#inspiracion .sobre-mi-inspiracion__card--experience p {
+    margin: 0;
+    color: rgb(0 0 0 / 76%);
+    font: 400 clamp(11px, 0.76vw, 13px)/1.18 "Outfit", sans-serif;
+    text-shadow: none;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--experience li span,
+#inspiracion .sobre-mi-inspiracion__card--experience p span {
+    color: rgb(0 0 0 / 58%);
+}
+
+#inspiracion .sobre-mi-inspiracion__card--experience h3:nth-of-type(2) {
+    margin-top: 8px;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--bio {
+    grid-area: bio;
+    position: relative;
+    inset: auto;
+    align-self: stretch;
+    width: auto;
+    max-width: none;
+    padding: clamp(14px, 1.25vw, 20px);
+    border: 0;
+    border-radius: clamp(12px, 1.05vw, 18px);
+    background: #b9ce78;
+    box-shadow: none;
+    backdrop-filter: none;
+    filter: none;
+    color: var(--black);
+}
+
+#inspiracion .sobre-mi-inspiracion__card--bio p {
+    color: var(--black);
+    font: 400 clamp(13px, 0.96vw, 16px)/1.24 "Outfit", sans-serif;
+    letter-spacing: normal;
+    text-shadow: none;
+}
+
+@media screen and (min-width: 769px) {
+    #inspiracion .sobre-mi-inspiracion__copy-column {
+        width: min(100%, 900px);
+        max-width: none;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    #inspiracion {
+        height: auto;
+        min-height: 100vh;
+        overflow: visible;
+    }
+
+    #inspiracion .sobre-mi-inspiracion__composicion {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: auto auto;
+        grid-template-areas:
+            "principal"
+            "texto";
+        gap: 24px;
+        height: auto;
+    }
+
+    #inspiracion .sobre-mi-inspiracion__composicion > .sobre-mi-inspiracion__camara-figura {
+        grid-column: 1;
+        grid-row: 1;
+        width: 100%;
+        height: auto;
+    }
+
+    #inspiracion .sobre-mi-inspiracion__camara-escena {
+        width: min(100%, clamp(280px, 72vw, 560px), 114vh);
+    }
+
+    #inspiracion .sobre-mi-inspiracion__copy-column {
+        grid-area: texto;
+        grid-column: 1;
+        grid-row: 2;
+        width: 100%;
+        max-width: 900px;
+        margin: 0 auto;
+        transform: none;
+    }
+
+    #inspiracion .sobre-mi-inspiracion__cards {
+        height: auto;
+        min-height: 0;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-rows: repeat(4, minmax(150px, auto));
+        grid-template-areas:
+            "intro image-top"
+            "image-tall image-bottom"
+            "bio bio"
+            "experience experience";
+        gap: 10px;
+    }
+
+    #inspiracion .sobre-mi-inspiracion__card--intro h2 {
+        font-size: clamp(22px, 4vw, 30px);
+    }
+
+    #inspiracion .sobre-mi-inspiracion__card--experience {
+        padding: 16px;
+    }
+
+    #inspiracion .sobre-mi-inspiracion__card--experience li,
+    #inspiracion .sobre-mi-inspiracion__card--experience p {
+        font-size: clamp(12px, 2.9vw, 14px);
+    }
+
+    #inspiracion .sobre-mi-inspiracion__card--bio p {
+        font-size: clamp(14px, 3.5vw, 17px);
+    }
+}
+
+@media screen and (max-width: 560px) {
+    #inspiracion .sobre-mi-inspiracion__composicion {
+        width: 90%;
+        margin: 0 auto;
+    }
+
+    #inspiracion .sobre-mi-inspiracion__cards {
+        grid-template-rows: repeat(4, minmax(140px, auto));
+    }
+
+    #inspiracion .sobre-mi-inspiracion__card--intro,
+    #inspiracion .sobre-mi-inspiracion__card--bio,
+    #inspiracion .sobre-mi-inspiracion__card--experience {
+        padding: 14px;
+    }
+}
