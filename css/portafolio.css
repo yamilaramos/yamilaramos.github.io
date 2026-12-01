@@ -4311,8 +4311,9 @@ header.scrolled.scroll-hidden {
 
 #inicio .hero-meta__location {
     display: flex;
-    flex-direction: column;
-    gap: 2px;
+    align-items: center;
+    flex-direction: row;
+    gap: clamp(6px, 0.7vw, 10px);
 }
 
 #inicio .hero-meta__email {
