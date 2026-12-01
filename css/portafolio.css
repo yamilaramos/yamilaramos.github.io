@@ -4305,7 +4305,7 @@ header.scrolled.scroll-hidden {
     color: var(--black);
     font-family: "Outfit", sans-serif;
     font-size: clamp(12px, 0.9vw, 15px);
-    font-weight: 400;
+    font-weight: 600;
     line-height: 1.2;
 }
 
@@ -4317,6 +4317,7 @@ header.scrolled.scroll-hidden {
 
 #inicio .hero-meta__email {
     display: inline-flex;
+    flex-direction: row-reverse;
     align-items: center;
     gap: 7px;
     color: var(--black);
