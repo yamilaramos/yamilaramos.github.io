@@ -19,9 +19,9 @@
                 Math.min(1, (rect.top + rect.height / 2 - viewportHeight / 2) / range)
             );
             const depth = Number(target.dataset.parallaxDepth) || 0;
-            const isHeroCollageImage = target.closest(".hero-collage__card") !== null;
+            const isHeroParallaxTarget = target.closest(".hero-collage__card, #inspiracion") !== null;
 
-            if (isHeroCollageImage) {
+            if (isHeroParallaxTarget) {
                 if (!initialHeroProgress.has(target)) initialHeroProgress.set(target, progress);
                 progress -= initialHeroProgress.get(target);
             }
@@ -41,7 +41,7 @@
         frameId = 0;
         targets.forEach((target) => {
             target.style.removeProperty("--parallax-y");
-            if (target.closest(".hero-collage__card")) initialHeroProgress.delete(target);
+            if (target.closest(".hero-collage__card, #inspiracion")) initialHeroProgress.delete(target);
         });
     };
 
