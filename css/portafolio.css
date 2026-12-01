@@ -4295,9 +4295,9 @@ header.scrolled.scroll-hidden {
 
 #inicio .hero-meta {
     position: absolute;
-    right: 4.5%;
+    right: 3%;
     bottom: clamp(14px, 2.2vh, 22px);
-    left: 4.5%;
+    left: 3%;
     z-index: 8;
     display: flex;
     align-items: flex-end;
@@ -4315,6 +4315,16 @@ header.scrolled.scroll-hidden {
     align-items: center;
     flex-direction: row;
     gap: clamp(6px, 0.7vw, 10px);
+}
+
+#inicio .hero-meta__time {
+    display: inline-block;
+    flex: 0 0 8ch;
+    width: 8ch;
+    min-width: 8ch;
+    white-space: nowrap;
+    text-align: left;
+    font-variant-numeric: tabular-nums;
 }
 
 #inicio .hero-meta__email {
