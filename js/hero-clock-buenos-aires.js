@@ -1,83 +1,67 @@
 (() => {
-    const clocks = document.querySelectorAll("[data-hero-clock]");
-    const copyButtons = document.querySelectorAll("[data-copy-email]");
+    const targets = Array.from(document.querySelectorAll("[data-parallax-depth]"));
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
-    if (clocks.length) {
-        const displayFormatter = new Intl.DateTimeFormat("en-US", {
-            timeZone: "America/Argentina/Buenos_Aires",
-            hour: "2-digit",
-            minute: "2-digit",
-            second: "2-digit",
-            hourCycle: "h12"
-        });
-        const machineFormatter = new Intl.DateTimeFormat("en-GB", {
-            timeZone: "America/Argentina/Buenos_Aires",
-            hour: "2-digit",
-            minute: "2-digit",
-            second: "2-digit",
-            hourCycle: "h23"
-        });
+    if (!targets.length) return;
 
-        const updateClocks = () => {
-            const now = new Date();
-            const displayValue = displayFormatter.format(now);
-            const machineValue = machineFormatter.format(now);
-            clocks.forEach((clock) => {
-                clock.textContent = displayValue;
-                clock.setAttribute("datetime", machineValue);
-            });
-        };
+    let frameId = 0;
+    const initialHeroProgress = new WeakMap();
 
-        updateClocks();
-        window.setTimeout(() => {
-            updateClocks();
-            window.setInterval(updateClocks, 1000);
-        }, 1000 - new Date().getMilliseconds());
-    }
+    const updateParallax = () => {
+        frameId = 0;
+        const viewportHeight = window.innerHeight || 1;
 
-    const writeWithFallback = async (value) => {
-        if (navigator.clipboard && window.isSecureContext) {
-            try {
-                await navigator.clipboard.writeText(value);
-                return;
-            } catch {
-                // Try the fallback for browsers that reject clipboard access.
+        targets.forEach((target) => {
+            const rect = target.getBoundingClientRect();
+            const range = viewportHeight / 2 + rect.height / 2;
+            const progress = Math.max(
+                -1,
+                Math.min(1, (rect.top + rect.height / 2 - viewportHeight / 2) / range)
+            );
+            const depth = Number(target.dataset.parallaxDepth) || 0;
+            const isHeroCollageImage = target.closest(".hero-collage__card") !== null;
+
+            if (isHeroCollageImage) {
+                if (!initialHeroProgress.has(target)) initialHeroProgress.set(target, progress);
+                progress -= initialHeroProgress.get(target);
             }
-        }
 
-        const field = document.createElement("textarea");
-        field.value = value;
-        field.setAttribute("readonly", "");
-        field.style.position = "fixed";
-        field.style.opacity = "0";
-        document.body.appendChild(field);
-        field.select();
-        const copied = document.execCommand("copy");
-        field.remove();
-        if (!copied) throw new Error("No se pudo copiar el correo.");
+            target.style.setProperty("--parallax-y", `${(-progress * depth).toFixed(2)}px`);
+        });
     };
 
-    copyButtons.forEach((button) => {
-        let resetTimer;
+    const requestParallaxUpdate = () => {
+        if (!frameId) frameId = window.requestAnimationFrame(updateParallax);
+    };
 
-        button.addEventListener("click", async () => {
-            const status = button.querySelector("[data-copy-status]");
-            try {
-                await writeWithFallback(button.dataset.copyEmail);
-                button.classList.add("is-copied");
-                button.setAttribute("aria-label", "Correo copiado al portapapeles");
-                button.title = "Correo copiado";
-                if (status) status.textContent = "Correo copiado al portapapeles";
-
-                window.clearTimeout(resetTimer);
-                resetTimer = window.setTimeout(() => {
-                    button.classList.remove("is-copied");
-                    button.setAttribute("aria-label", "Copiar correo electrónico");
-                    button.title = "Copiar correo electrónico";
-                }, 1800);
-            } catch {
-                if (status) status.textContent = "No se pudo copiar el correo";
-            }
+    const stopParallax = () => {
+        window.removeEventListener("scroll", requestParallaxUpdate);
+        window.removeEventListener("resize", requestParallaxUpdate);
+        if (frameId) window.cancelAnimationFrame(frameId);
+        frameId = 0;
+        targets.forEach((target) => {
+            target.style.removeProperty("--parallax-y");
+            if (target.closest(".hero-collage__card")) initialHeroProgress.delete(target);
         });
-    });
+    };
+
+    const startParallax = () => {
+        window.addEventListener("scroll", requestParallaxUpdate, { passive: true });
+        window.addEventListener("resize", requestParallaxUpdate, { passive: true });
+        requestParallaxUpdate();
+    };
+
+    const handleMotionPreferenceChange = (event) => {
+        if (event.matches) stopParallax();
+        else startParallax();
+    };
+
+    if (reducedMotion.matches) stopParallax();
+    else startParallax();
+
+    if (typeof reducedMotion.addEventListener === "function") {
+        reducedMotion.addEventListener("change", handleMotionPreferenceChange);
+    } else {
+        reducedMotion.addListener(handleMotionPreferenceChange);
+    }
 })();
