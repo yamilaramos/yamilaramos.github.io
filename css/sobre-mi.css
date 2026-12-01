@@ -1401,12 +1401,12 @@ sobre-mi-pestanas .gap{
 
 
 .sobre-mi-inspiracion__cuadrado li span {
-    color: rgb(0 0 0 / 62%);
+    color: #d3d3d3;
     text-shadow: none;
 }
 
 
 .sobre-mi-inspiracion__cuadrado .sobre-mi-inspiracion__detalle-gris {
-    color: grey;
+    color: #d3d3d3;
     text-shadow: none;
 }
