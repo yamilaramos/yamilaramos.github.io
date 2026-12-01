@@ -4319,25 +4319,33 @@ header.scrolled.scroll-hidden {
 #inicio .hero-meta__email {
     position: relative;
     display: inline-flex;
+    appearance: none;
     align-items: center;
     gap: 7px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
     color: var(--black);
     font: inherit;
+    line-height: inherit;
+    text-align: left;
     white-space: nowrap;
+    cursor: pointer;
+    transition: color 220ms ease;
 }
 
 #inicio .hero-meta__address {
     color: inherit;
     font: inherit;
-    text-decoration: none;
-    transition: color 220ms ease;
 }
 
-#inicio .hero-meta__email:is(:hover, :focus-within) {
+#inicio .hero-meta__email:is(:hover, :focus-visible) {
     color: var(--bright-yellow);
 }
 
-#inicio .hero-meta__address:focus-visible {
+#inicio .hero-meta__email:focus-visible {
     outline: 2px solid var(--bright-yellow);
     outline-offset: 4px;
 }
@@ -4351,24 +4359,8 @@ header.scrolled.scroll-hidden {
     height: 20px;
     padding: 0;
     overflow: hidden;
-    border: 0;
     border-radius: 5px;
-    background: transparent;
     color: inherit;
-    cursor: pointer;
-    transition:
-        color 180ms ease,
-        background-color 220ms ease,
-        transform 260ms cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-#inicio .hero-meta__copy:is(:hover, :focus-visible) {
-    color: var(--bright-yellow);
-}
-
-#inicio .hero-meta__copy:focus-visible {
-    outline: 2px solid var(--bright-yellow);
-    outline-offset: 3px;
 }
 
 #inicio .hero-meta__copy-icon,
@@ -4385,29 +4377,23 @@ header.scrolled.scroll-hidden {
 #inicio .hero-meta__copy-icon {
     fill: currentColor;
     opacity: 1;
-    transform: scale(1) rotate(0);
+    transform: rotate(0);
 }
 
 #inicio .hero-meta__copy-check {
-    color: var(--white);
+    color: var(--bright-yellow);
     opacity: 0;
-    transform: scale(0.45) rotate(-16deg);
+    transform: rotate(-16deg);
 }
 
-#inicio .hero-meta__copy.is-copied {
-    background: #1685f8;
-    color: var(--white);
-    transform: scale(1.06);
-}
-
-#inicio .hero-meta__copy.is-copied .hero-meta__copy-icon {
+#inicio .hero-meta__email.is-copied .hero-meta__copy-icon {
     opacity: 0;
-    transform: scale(0.4) rotate(18deg);
+    transform: rotate(18deg);
 }
 
-#inicio .hero-meta__copy.is-copied .hero-meta__copy-check {
+#inicio .hero-meta__email.is-copied .hero-meta__copy-check {
     opacity: 1;
-    transform: scale(1) rotate(0);
+    transform: rotate(0);
 }
 
 #inicio .hero-meta__copy-status {
