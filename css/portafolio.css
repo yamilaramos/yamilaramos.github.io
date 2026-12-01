@@ -39,6 +39,7 @@
     --grad-yellow: #4f5c22;
 }
 
+.t-shadow{text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.82);}
 .fecha-mobile { display: none;}
 .institucion, .institucion:hover { color: var(--bright-yellow);}
 
