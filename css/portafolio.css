@@ -2112,7 +2112,7 @@ header.scrolled .animacion-activa::after {
     background-position: center;
     background-repeat: no-repeat;
 
-    height: 85vh;
+    height: 88vh;
 }
 
 @keyframes hero-stagger-reveal {
