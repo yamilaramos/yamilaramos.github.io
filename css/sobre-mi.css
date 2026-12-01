@@ -1375,3 +1375,12 @@ sobre-mi-pestanas .gap{
     align-self: flex-start;
     margin-left: calc(clamp(18px, 1.42vw, 24px) + 1px);
 }
+
+
+.sobre-mi-main > .sobre-mi-inspiracion__recursos--shared li a {
+    flex-shrink: 0;
+    gap: clamp(4px, 0.45vw, 6px);
+    padding: 7px clamp(7px, 0.55vw, 9px);
+    font-size: clamp(12px, 0.85vw, 14px);
+    white-space: nowrap;
+}
