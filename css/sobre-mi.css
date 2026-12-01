@@ -1410,3 +1410,109 @@ sobre-mi-pestanas .gap{
     color: #d3d3d3;
     text-shadow: none;
 }
+
+
+/* Herramientas en una fila bajo la cámara y el texto. */
+@media screen and (min-width: 769px) {
+    #inspiracion {
+        display: flex;
+        flex-direction: column;
+    }
+
+    #inspiracion .sobre-mi-inspiracion__composicion {
+        flex: 1 1 auto;
+        height: auto;
+        min-height: 0;
+    }
+}
+
+#inspiracion .sobre-mi-inspiracion__herramientas {
+    position: relative;
+    z-index: 4;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-items: start;
+    gap: clamp(8px, 1.4vw, 22px);
+    width: 100%;
+    flex: 0 0 auto;
+    margin: 0 auto;
+    padding: 0 clamp(4px, 0.8vw, 12px);
+    box-sizing: border-box;
+}
+
+#inspiracion .sobre-mi-inspiracion__herramienta {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    align-items: center;
+    gap: clamp(8px, 0.9vw, 12px);
+}
+
+#inspiracion .sobre-mi-inspiracion__herramienta .objeto-proceso {
+    position: relative;
+    inset: auto;
+    display: flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    width: clamp(64px, 12.3vw, 168px);
+    height: clamp(64px, 12.3vw, 168px);
+    max-width: none;
+    margin: 0 auto;
+    transform: none;
+    --inclinacion: 0deg;
+}
+
+#inspiracion .sobre-mi-inspiracion__herramienta .objeto-proceso img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+#inspiracion .sobre-mi-inspiracion__herramienta .etiqueta-objeto {
+    position: relative;
+    inset: auto;
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    margin: 0;
+    padding: 6px 5px;
+    font-size: clamp(11px, 0.8vw, 13px);
+    line-height: 1.25;
+    text-align: center;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+#inspiracion .sobre-mi-inspiracion__herramienta .etiqueta-objeto::after {
+    top: 0;
+    right: auto;
+    bottom: auto;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(45deg);
+}
+
+@media screen and (max-width: 768px) {
+    #inspiracion .sobre-mi-inspiracion__herramientas {
+        gap: 6px;
+        padding-inline: 2px;
+        margin-top: 18px;
+    }
+
+    #inspiracion .sobre-mi-inspiracion__herramienta {
+        gap: 7px;
+    }
+
+    #inspiracion .sobre-mi-inspiracion__herramienta .objeto-proceso {
+        width: clamp(48px, 12vw, 72px);
+        height: clamp(48px, 12vw, 72px);
+    }
+
+    #inspiracion .sobre-mi-inspiracion__herramienta .etiqueta-objeto {
+        padding: 5px 2px;
+        font-size: clamp(9px, 2.5vw, 12px);
+    }
+}
