@@ -1219,7 +1219,7 @@ h4 {
 .social-gap {
     gap: clamp(12px, calc(4.6px + 0.54vw), 15px);
     position: absolute;
-    bottom: clamp(80px, calc(30.69px + 3.61vw), 100px);
+    bottom: 8.5%;
     left: 4.5%;
 }
 
