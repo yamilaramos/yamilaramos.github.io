@@ -1544,24 +1544,28 @@ sobre-mi-pestanas .gap{
 }
 
 #inspiracion .sobre-mi-inspiracion__card--intro .sobre-mi-inspiracion__kicker {
+    width: max-content;
+    max-width: 100%;
+    margin: 0 0 clamp(10px, 1vw, 16px) auto;
+    color: white;
+    font: 500 clamp(13px, 1vw, 16px)/1.16 "Outfit", sans-serif;
+    font-weight: bold;
+    letter-spacing: normal;
+    text-transform: none;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.82);
+}
+
+#inspiracion #sobre-mi-inspiracion-titulo {
     margin: 0;
-    color: var(--black);
-    font: 600 clamp(11px, 0.78vw, 14px)/1.15 "Outfit", sans-serif;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
-    text-shadow: none;
+    color: var(--cream);
+    font: 700 clamp(36px, 2.35vw, 45px)/0.96 "Playfair Display", serif;
+    letter-spacing: -0.045em;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.82);
 }
 
-#inspiracion .sobre-mi-inspiracion__card--intro h2 {
-    margin: 10px 0 0;
-    color: var(--black);
-    font: 600 clamp(24px, 2.05vw, 34px)/0.98 "Outfit", sans-serif;
-    text-shadow: none;
-}
-
-#inspiracion .sobre-mi-inspiracion__card--intro h2 em {
-    font-family: "Playfair Display", serif;
-    font-weight: 500;
+#inspiracion #sobre-mi-inspiracion-titulo em {
+    color: var(--cream);
+    font-style: italic;
 }
 
 #inspiracion .sobre-mi-inspiracion__card--image-top { grid-area: image-top; }
