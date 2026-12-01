@@ -1355,7 +1355,5 @@ sobre-mi-pestanas .gap{
 
 
 #inspiracion #sobre-mi-inspiracion-titulo {
-    font-family: "Playfair Display", serif;
-    font-size: clamp(13px, 1vw, 16px);
-    line-height: 1.16;
+      font: 700 clamp(36px, 2.35vw, 45px) / 0.96 "Playfair Display", serif;
 }
