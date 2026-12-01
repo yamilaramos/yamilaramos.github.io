@@ -1384,3 +1384,17 @@ sobre-mi-pestanas .gap{
     font-size: clamp(12px, 0.85vw, 14px);
     white-space: nowrap;
 }
+
+
+.sobre-mi-inspiracion__cuadrado h3 {
+    color: var(--bright-yellow);
+    font: 600 clamp(19.4px, 1.27vw, 24.3px)/clamp(27.5px, 1.80vw, 34.4px) "Outfit", sans-serif;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.82);
+}
+
+.sobre-mi-inspiracion__cuadrado li {
+    color: var(--cream);
+    font: 400 clamp(19.4px, 1.27vw, 24.3px)/clamp(27.5px, 1.80vw, 34.4px) "Outfit", sans-serif;
+    letter-spacing: normal;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.82);
+}
