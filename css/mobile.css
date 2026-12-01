@@ -913,7 +913,7 @@
     .hero-sobremi{
         background: url('../img/timeline-mobile.png');
         background-size: cover;
-        background-position: center right ;
+        background-position: right calc(50% + var(--parallax-y, 0px));
         border-radius: 35px 35px 0px 0px;
         height: 100%;
         border-bottom: #000000 2px solid;
