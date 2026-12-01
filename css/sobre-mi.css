@@ -1369,3 +1369,25 @@ sobre-mi-pestanas .gap{
     margin-left: 0;
     text-align: right;
 }
+
+
+/* Bajar ligeramente y en conjunto la cámara y su columna de texto. */
+@media screen and (min-width: 769px) {
+    #inspiracion .sobre-mi-inspiracion__camara-escena {
+        transform: translate3d(0, calc(var(--parallax-y, 0px) + clamp(-48px, -4vh, -32px)), 0);
+    }
+
+    #inspiracion .sobre-mi-inspiracion__copy-column {
+        transform: translateY(clamp(-48px, -4vh, -32px));
+    }
+}
+
+@media screen and (max-width: 768px) {
+    #inspiracion .sobre-mi-inspiracion__camara-escena {
+        transform: translate3d(0, calc(var(--parallax-y, 0px) + clamp(-24px, -2vh, -14px)), 0);
+    }
+
+    #inspiracion .sobre-mi-inspiracion__copy-column {
+        transform: translateY(clamp(-24px, -2vh, -14px));
+    }
+}
