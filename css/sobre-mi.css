@@ -1412,21 +1412,8 @@ sobre-mi-pestanas .gap{
 }
 
 
-/* Herramientas en una fila bajo la cámara y el texto. */
-@media screen and (min-width: 769px) {
-    #inspiracion {
-        display: flex;
-        flex-direction: column;
-    }
-
-    #inspiracion .sobre-mi-inspiracion__composicion {
-        flex: 1 1 auto;
-        height: auto;
-        min-height: 0;
-    }
-}
-
-#inspiracion .sobre-mi-inspiracion__herramientas {
+/* Herramientas compartidas fuera del hero y del selector de páginas. */
+.sobre-mi-main > .sobre-mi-inspiracion__herramientas {
     position: relative;
     z-index: 4;
     display: grid;
@@ -1434,13 +1421,12 @@ sobre-mi-pestanas .gap{
     align-items: start;
     gap: clamp(8px, 1.4vw, 22px);
     width: 100%;
-    flex: 0 0 auto;
     margin: 0 auto;
     padding: 0 clamp(4px, 0.8vw, 12px);
     box-sizing: border-box;
 }
 
-#inspiracion .sobre-mi-inspiracion__herramienta {
+.sobre-mi-main > .sobre-mi-inspiracion__herramientas .sobre-mi-inspiracion__herramienta {
     display: flex;
     min-width: 0;
     flex-direction: column;
@@ -1448,7 +1434,7 @@ sobre-mi-pestanas .gap{
     gap: clamp(8px, 0.9vw, 12px);
 }
 
-#inspiracion .sobre-mi-inspiracion__herramienta .objeto-proceso {
+.sobre-mi-main > .sobre-mi-inspiracion__herramientas .sobre-mi-inspiracion__herramienta .objeto-proceso {
     position: relative;
     inset: auto;
     display: flex;
@@ -1463,7 +1449,7 @@ sobre-mi-pestanas .gap{
     --inclinacion: 0deg;
 }
 
-#inspiracion .sobre-mi-inspiracion__herramienta .objeto-proceso img {
+.sobre-mi-main > .sobre-mi-inspiracion__herramientas .sobre-mi-inspiracion__herramienta .objeto-proceso img {
     display: block;
     width: 100%;
     height: 100%;
@@ -1471,7 +1457,7 @@ sobre-mi-pestanas .gap{
     object-fit: contain;
 }
 
-#inspiracion .sobre-mi-inspiracion__herramienta .etiqueta-objeto {
+.sobre-mi-main > .sobre-mi-inspiracion__herramientas .sobre-mi-inspiracion__herramienta .etiqueta-objeto {
     position: relative;
     inset: auto;
     display: block;
@@ -1481,7 +1467,7 @@ sobre-mi-pestanas .gap{
     margin: 0 auto;
 }
 
-#inspiracion .sobre-mi-inspiracion__herramienta .etiqueta-objeto::after {
+.sobre-mi-main > .sobre-mi-inspiracion__herramientas .sobre-mi-inspiracion__herramienta .etiqueta-objeto::after {
     top: 0;
     right: auto;
     bottom: auto;
@@ -1490,17 +1476,17 @@ sobre-mi-pestanas .gap{
 }
 
 @media screen and (max-width: 768px) {
-    #inspiracion .sobre-mi-inspiracion__herramientas {
+    .sobre-mi-main > .sobre-mi-inspiracion__herramientas {
         gap: 6px;
         padding-inline: 2px;
         margin-top: 18px;
     }
 
-    #inspiracion .sobre-mi-inspiracion__herramienta {
+    .sobre-mi-main > .sobre-mi-inspiracion__herramientas .sobre-mi-inspiracion__herramienta {
         gap: 7px;
     }
 
-    #inspiracion .sobre-mi-inspiracion__herramienta .objeto-proceso {
+    .sobre-mi-main > .sobre-mi-inspiracion__herramientas .sobre-mi-inspiracion__herramienta .objeto-proceso {
         width: clamp(48px, 12vw, 72px);
         height: clamp(48px, 12vw, 72px);
     }
