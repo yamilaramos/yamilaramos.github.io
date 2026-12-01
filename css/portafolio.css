@@ -4306,7 +4306,7 @@ header.scrolled.scroll-hidden {
     color: var(--black);
     font-family: "Outfit", sans-serif;
     font-size: clamp(19.4px, 1.27vw, 24.3px);
-    font-weight: 600;
+    font-weight: 500;
     line-height: 1.2;
 }
 
