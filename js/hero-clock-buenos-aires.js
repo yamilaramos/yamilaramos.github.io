@@ -61,7 +61,7 @@
         let resetTimer;
 
         button.addEventListener("click", async () => {
-            const status = button.parentElement.querySelector("[data-copy-status]");
+            const status = button.querySelector("[data-copy-status]");
             try {
                 await writeWithFallback(button.dataset.copyEmail);
                 button.classList.add("is-copied");
