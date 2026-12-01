@@ -4334,11 +4334,11 @@ header.scrolled.scroll-hidden {
 }
 
 #inicio .hero-meta__email:is(:hover, :focus-within) {
-    color: var(--yellow);
+    color: var(--bright-yellow);
 }
 
 #inicio .hero-meta__address:focus-visible {
-    outline: 2px solid var(--yellow);
+    outline: 2px solid var(--bright-yellow);
     outline-offset: 4px;
 }
 
@@ -4363,11 +4363,11 @@ header.scrolled.scroll-hidden {
 }
 
 #inicio .hero-meta__copy:is(:hover, :focus-visible) {
-    color: var(--yellow);
+    color: var(--bright-yellow);
 }
 
 #inicio .hero-meta__copy:focus-visible {
-    outline: 2px solid var(--yellow);
+    outline: 2px solid var(--bright-yellow);
     outline-offset: 3px;
 }
 
