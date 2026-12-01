@@ -4296,7 +4296,7 @@ header.scrolled.scroll-hidden {
 #inicio .hero-meta {
     position: absolute;
     right: 3%;
-    bottom: clamp(14px, 2.2vh, 22px);
+    bottom: 2%;
     left: 3%;
     z-index: 8;
     display: flex;
@@ -4342,7 +4342,6 @@ header.scrolled.scroll-hidden {
     line-height: inherit;
     text-align: left;
     white-space: nowrap;
-    cursor: pointer;
     transition: color 220ms ease;
 }
 
