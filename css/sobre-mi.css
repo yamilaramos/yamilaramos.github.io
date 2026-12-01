@@ -1514,12 +1514,11 @@ sobre-mi-pestanas .gap{
 #inspiracion .sobre-mi-inspiracion__cards {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 0.95fr) minmax(0, 0.95fr);
-    grid-template-rows: minmax(128px, 0.85fr) repeat(3, minmax(0, 1fr));
+    grid-template-rows: minmax(128px, 0.85fr) repeat(2, minmax(0, 1fr));
     grid-template-areas:
         "intro intro intro"
         "image-bottom image-top image-tall"
-        "bio bio image-tall"
-        "experience experience image-tall";
+        "bio experience image-tall";
     gap: clamp(8px, 0.9vw, 14px);
     width: 100%;
     height: clamp(440px, 70vh, 600px);
