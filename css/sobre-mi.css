@@ -1404,3 +1404,9 @@ sobre-mi-pestanas .gap{
     color: rgb(0 0 0 / 62%);
     text-shadow: none;
 }
+
+
+.sobre-mi-inspiracion__cuadrado .sobre-mi-inspiracion__detalle-gris {
+    color: grey;
+    text-shadow: none;
+}
