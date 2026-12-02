@@ -1801,11 +1801,11 @@ sobre-mi-pestanas .gap{
     min-width: 0;
     padding: 7px clamp(7px, 0.6vw, 10px);
     box-sizing: border-box;
-    border: clamp(1px, calc(0.38 * 1px + 0.05vw), 1.25px) solid rgb(255 255 255 / 0%);
+    border: 2px var(--black) solid;
     border-radius: 999px;
-    background: rgba(0, 0, 0, 0.08);
+    background: var(--cream);
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.22), inset 0 1px 1px rgba(255, 255, 255, 0.2);
-    color: #fff;
+    color: black;
     font: 500 clamp(11px, 0.82vw, 13px)/1.15 "Outfit", sans-serif;
     text-decoration: none;
     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.82);
