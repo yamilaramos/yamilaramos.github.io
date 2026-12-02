@@ -1559,12 +1559,13 @@ sobre-mi-pestanas .gap{
     width: 100%;
     margin: 0;
     color: #fff;
-    font: 700 clamp(36px, 2.35vw, 45px)/0.96 "Playfair Display", serif;
+    font: 600 clamp(36px, 2.35vw, 45px)/0.96 "Outfit", serif;
     letter-spacing: -0.045em;
     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.82);
 }
 
 #inspiracion #sobre-mi-inspiracion-titulo em {
+    font: 700 clamp(36px, 2.35vw, 45px)/0.96 "Playfair Display", serif; 
     color: #fff;
     font-style: italic;
 }
