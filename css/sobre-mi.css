@@ -1822,7 +1822,6 @@ sobre-mi-pestanas .gap{
     flex: 0 0 14px;
     width: 14px;
     height: 14px;
-    filter: brightness(0) invert(1);
 }
 
 @media screen and (max-width: 768px) {
