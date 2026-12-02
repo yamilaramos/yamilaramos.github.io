@@ -371,7 +371,6 @@ sobre-mi-pestanas .gap{
     padding: 8px 12px;
     border-radius: 999px;
     color: var(--cream);
-    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.82);
     font: 500 clamp(14px, 1vw, 16px)/1 "Outfit", sans-serif;
     text-decoration: none;
     background: rgba(0, 0, 0, 0.08);
@@ -1799,7 +1798,7 @@ sobre-mi-pestanas .gap{
     min-width: 0;
     padding: 7px clamp(7px, 0.6vw, 10px);
     box-sizing: border-box;
-    border: 2px var(--black) solid;
+    border: 1px var(--black) solid;
     border-radius: 999px;
     background: var(--cream);
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.22), inset 0 1px 1px rgba(255, 255, 255, 0.2);
