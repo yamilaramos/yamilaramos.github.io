@@ -4327,7 +4327,8 @@ header.scrolled.scroll-hidden {
 }
 
 #inicio .hero-meta__email {
-    position: relative;
+    position: absolute;
+    right: 0%;
     display: inline-flex;
     appearance: none;
     align-items: center;
