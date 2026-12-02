@@ -1567,7 +1567,6 @@ sobre-mi-pestanas .gap{
 #inspiracion #sobre-mi-inspiracion-titulo span {
     font: 700 clamp(36px, 2.35vw, 45px)/0.96 "Playfair Display", serif; 
     color: #fff;
-    font-style: italic;
 }
 
 #inspiracion .sobre-mi-inspiracion__card--image-top { grid-area: image-top; }
