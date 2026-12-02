@@ -1780,10 +1780,8 @@ sobre-mi-pestanas .gap{
 
 #inspiracion .sobre-mi-inspiracion__card--resources ul {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
     align-items: start;
     gap: clamp(6px, 0.55vw, 9px);
-    width: 100%;
     margin: 0;
     padding: 0;
     list-style: none;
@@ -1791,11 +1789,7 @@ sobre-mi-pestanas .gap{
 
 #inspiracion .sobre-mi-inspiracion__card--resources li {
     display: flex;
-    min-width: 0;
-}
-
-#inspiracion .sobre-mi-inspiracion__card--resources li:nth-child(n + 3) {
-    grid-column: 1 / -1;
+    width: fit-content;
 }
 
 #inspiracion .sobre-mi-inspiracion__card--resources li a {
