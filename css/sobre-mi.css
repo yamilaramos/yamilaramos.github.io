@@ -1894,7 +1894,7 @@ sobre-mi-pestanas .gap{
 /* Mantener el tamaño uniforme también en el título, que tiene reglas más específicas. */
 #inspiracion #sobre-mi-inspiracion-titulo,
 #inspiracion #sobre-mi-inspiracion-titulo * {
-    font-size: clamp(19.4px, 1.27vw, 24.3px);
+    font-size: clamp(36px, 2.35vw, 45px);
 }
 
 
