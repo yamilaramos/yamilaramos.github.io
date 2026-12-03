@@ -1941,3 +1941,11 @@ sobre-mi-pestanas .gap{
 #inspiracion .sobre-mi-inspiracion__card--resources li:nth-child(n + 3) {
     grid-column: auto;
 }
+
+
+/* Acercar las cards al título de la composición. */
+@media screen and (min-width: 769px) {
+    #inspiracion .sobre-mi-inspiracion__cards {
+        row-gap: clamp(4px, 0.45vw, 8px);
+    }
+}
