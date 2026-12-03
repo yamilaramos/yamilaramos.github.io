@@ -4460,3 +4460,9 @@ header.scrolled.scroll-hidden {
     line-height: 0.95;
     white-space: nowrap;
 }
+
+
+/* Mantener "Soy Yamila" en redonda y conservar "¡Hola!" en cursiva. */
+#inicio .contenedorInicio > .titulo-text .titulo-text__nombre {
+    font-style: normal;
+}
