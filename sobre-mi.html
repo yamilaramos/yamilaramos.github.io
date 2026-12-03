@@ -90,36 +90,8 @@
 
             <div class="sobre-mi-vista sobre-mi-vista--sobre-mi is-active" id="panel-sobre-mi" role="tabpanel" aria-labelledby="pestana-sobre-mi" tabindex="0">
                 <section class="sobre-mi-inspiracion h-100vh" id="inspiracion" aria-labelledby="sobre-mi-inspiracion-titulo">
-
-                     
-                 
                     
                 <div class="sobre-mi-inspiracion__composicion">
-                    <svg class="sobre-mi-inspiracion__filtros" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
-                        <defs>
-                            <filter id="camara-contorno-solido" x="-8%" y="-8%" width="116%" height="116%" color-interpolation-filters="sRGB">
-                                <feMorphology in="SourceAlpha" operator="dilate" radius="6" result="silueta-expandida"/>
-                                <feFlood flood-color="#fff" result="blanco"/>
-                                <feComposite in="blanco" in2="silueta-expandida" operator="in" result="forma-blanca"/>
-                                <feComposite in="forma-blanca" in2="SourceAlpha" operator="out" result="contorno"/>
-                                <feMerge>
-                                    <feMergeNode in="contorno"/>
-                                    <feMergeNode in="SourceGraphic"/>
-                                </feMerge>
-                            </filter>
-                        </defs>
-                    </svg>
-                    <figure class="d-flex align-items-center w-40 sobre-mi-inspiracion__camara-figura">
-                        <div class="sobre-mi-inspiracion__camara-escena" data-sobre-mi-camara data-parallax-depth="12">
-                            <div class="sobre-mi-inspiracion__camara-pantalla">
-                                <img src="/img/fondo-1.png" alt="Fotografía que acompaña mi proceso creativo." data-camara-imagen>
-                            </div>
-                            <img class="sobre-mi-inspiracion__camara" src="/img/camara-sobremi.png" alt="Cámara digital vista desde atrás." loading="eager" draggable="false">
-                            <button class="sobre-mi-inspiracion__camara-control sobre-mi-inspiracion__camara-control--anterior" type="button" aria-label="Foto anterior" data-camara-anterior></button>
-                            <button class="sobre-mi-inspiracion__camara-control sobre-mi-inspiracion__camara-control--siguiente" type="button" aria-label="Foto siguiente" data-camara-siguiente></button>
-                        </div>
-                    </figure>
-
                     <div class="sobre-mi-inspiracion__copy-column">
                         <div class="sobre-mi-inspiracion__cards">
                             <article class="sobre-mi-inspiracion__card sobre-mi-inspiracion__card--intro">
@@ -162,7 +134,31 @@
                             </article>
                         </div>
                     </div>
-                    
+
+                    <svg class="sobre-mi-inspiracion__filtros" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <filter id="camara-contorno-solido" x="-8%" y="-8%" width="116%" height="116%" color-interpolation-filters="sRGB">
+                                <feMorphology in="SourceAlpha" operator="dilate" radius="6" result="silueta-expandida"/>
+                                <feFlood flood-color="#fff" result="blanco"/>
+                                <feComposite in="blanco" in2="silueta-expandida" operator="in" result="forma-blanca"/>
+                                <feComposite in="forma-blanca" in2="SourceAlpha" operator="out" result="contorno"/>
+                                <feMerge>
+                                    <feMergeNode in="contorno"/>
+                                    <feMergeNode in="SourceGraphic"/>
+                                </feMerge>
+                            </filter>
+                        </defs>
+                    </svg>
+                    <figure class="d-flex align-items-center w-40 sobre-mi-inspiracion__camara-figura">
+                        <div class="sobre-mi-inspiracion__camara-escena" data-sobre-mi-camara data-parallax-depth="12">
+                            <div class="sobre-mi-inspiracion__camara-pantalla">
+                                <img src="/img/fondo-1.png" alt="Fotografía que acompaña mi proceso creativo." data-camara-imagen>
+                            </div>
+                            <img class="sobre-mi-inspiracion__camara" src="/img/camara-sobremi.png" alt="Cámara digital vista desde atrás." loading="eager" draggable="false">
+                            <button class="sobre-mi-inspiracion__camara-control sobre-mi-inspiracion__camara-control--anterior" type="button" aria-label="Foto anterior" data-camara-anterior></button>
+                            <button class="sobre-mi-inspiracion__camara-control sobre-mi-inspiracion__camara-control--siguiente" type="button" aria-label="Foto siguiente" data-camara-siguiente></button>
+                        </div>
+                    </figure>
                 </div>
 
 
