@@ -1974,3 +1974,40 @@ sobre-mi-pestanas .gap{
     width: fit-content;
     max-width: 100%;
 }
+
+
+/* Sin cámara: extender la columna de contenido a todo el contenedor. */
+#inspiracion .sobre-mi-inspiracion__composicion {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto;
+    grid-template-areas: "contenido";
+    gap: 0;
+}
+
+#inspiracion .sobre-mi-inspiracion__copy-column {
+    grid-area: contenido;
+    grid-column: 1 / -1;
+    grid-row: 1;
+    width: 100%;
+    max-width: none;
+}
+
+#inspiracion .sobre-mi-inspiracion__cards {
+    width: 100%;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--resources ul {
+    justify-items: start;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--resources li {
+    justify-content: flex-start;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--resources li a {
+    margin-inline: 0;
+}
+
+#inspiracion .sobre-mi-inspiracion__cards h3 {
+    color: var(--bright-yellow);
+}
