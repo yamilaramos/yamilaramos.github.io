@@ -4452,12 +4452,13 @@ header.scrolled.scroll-hidden {
 #inicio .contenedorInicio > .titulo-text {
     display: block;
     margin-top: 0;
-    margin-bottom: 0;
+    margin-bottom: clamp(12px, 1.04vw, 20px);
     color: var(--inicio-cream);
     font-family: "Playfair Display", serif;
     font-style: italic;
     font-weight: 700;
     line-height: 0.95;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.82);
     white-space: nowrap;
 }
 
