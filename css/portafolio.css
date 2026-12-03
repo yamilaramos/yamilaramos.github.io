@@ -4458,7 +4458,7 @@ header.scrolled.scroll-hidden {
     font-style: italic;
     font-weight: 700;
     line-height: 0.95;
-    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.72);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.55);
     white-space: nowrap;
 }
 
