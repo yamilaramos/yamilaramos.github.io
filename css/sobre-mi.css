@@ -2106,3 +2106,13 @@ sobre-mi-pestanas .gap{
     color: var(--black);
     opacity: 1;
 }
+
+
+/* Engrosar sutilmente el trazo de los iconos externos de Recursos sin cambiar su tamaño. */
+#inspiracion .sobre-mi-inspiracion__card--resources .outgoing-link {
+    filter:
+        drop-shadow(0.45px 0 0 var(--bright-yellow))
+        drop-shadow(-0.45px 0 0 var(--bright-yellow))
+        drop-shadow(0 0.45px 0 var(--bright-yellow))
+        drop-shadow(0 -0.45px 0 var(--bright-yellow));
+}
