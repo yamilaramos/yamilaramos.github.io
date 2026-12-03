@@ -1949,3 +1949,12 @@ sobre-mi-pestanas .gap{
         row-gap: clamp(4px, 0.45vw, 8px);
     }
 }
+
+
+/* El título ocupa solo su altura y las cards comienzan inmediatamente debajo. */
+@media screen and (min-width: 769px) {
+    #inspiracion .sobre-mi-inspiracion__cards {
+        grid-template-rows: max-content minmax(0, 1fr) minmax(0, 1fr);
+        row-gap: 0;
+    }
+}
