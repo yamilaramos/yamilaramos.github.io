@@ -411,7 +411,6 @@ sobre-mi-pestanas .gap{
 }
 
 .sobre-mi-galeria__encabezado > p:last-child {
-    max-width: 880px;
     margin: 0;
     color: var(--cream);
     font: 400 clamp(17px, 1.3vw, 21px)/1.55 "Outfit", sans-serif;
