@@ -1931,3 +1931,13 @@ sobre-mi-pestanas .gap{
         grid-row: 1 / 3;
     }
 }
+
+
+/* Mantener todos los recursos en una sola columna. */
+#inspiracion .sobre-mi-inspiracion__card--resources ul {
+    grid-template-columns: minmax(0, 1fr);
+}
+
+#inspiracion .sobre-mi-inspiracion__card--resources li:nth-child(n + 3) {
+    grid-column: auto;
+}
