@@ -1514,7 +1514,7 @@ sobre-mi-pestanas .gap{
     grid-template-areas:
         "intro intro intro"
         "image-bottom image-top resources"
-        "bio experience resources";
+        "bio education experience resources";
     gap: clamp(8px, 0.9vw, 14px);
     width: 100%;
     height: clamp(440px, 70vh, 600px);
@@ -1582,6 +1582,14 @@ sobre-mi-pestanas .gap{
 
 #inspiracion .sobre-mi-inspiracion__card--experience {
     grid-area: experience;
+    align-self: stretch;
+    padding: clamp(12px, 1.05vw, 18px);
+    background: var(--cream);
+    color: var(--black);
+}
+
+#inspiracion .sobre-mi-inspiracion__card--education {
+    grid-area: education;
     align-self: stretch;
     padding: clamp(12px, 1.05vw, 18px);
     background: var(--cream);
