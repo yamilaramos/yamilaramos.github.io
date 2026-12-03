@@ -2026,3 +2026,12 @@ sobre-mi-pestanas .gap{
 #inspiracion .sobre-mi-inspiracion__card--resources ul {
     row-gap: clamp(8px, 0.9vw, 14px);
 }
+
+
+/* Igualar los textos de formación complementaria e Inglés B2 a las listas. */
+#inspiracion .sobre-mi-inspiracion__card--education p,
+#inspiracion .sobre-mi-inspiracion__card--education p *,
+#inspiracion .sobre-mi-inspiracion__card--experience p,
+#inspiracion .sobre-mi-inspiracion__card--experience p * {
+    font-size: clamp(15.625px, 1.02vw, 19.5px);
+}
