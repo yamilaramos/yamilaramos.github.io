@@ -1889,3 +1889,10 @@ sobre-mi-pestanas .gap{
         grid-column: 1 / -1;
     }
 }
+
+
+/* Mantener el tamaño uniforme también en el título, que tiene reglas más específicas. */
+#inspiracion #sobre-mi-inspiracion-titulo,
+#inspiracion #sobre-mi-inspiracion-titulo * {
+    font-size: clamp(19.4px, 1.27vw, 24.3px);
+}
