@@ -1958,3 +1958,19 @@ sobre-mi-pestanas .gap{
         row-gap: 0;
     }
 }
+
+
+/* Dar más espacio a las cards y reducir la columna de la cámara. */
+@media screen and (min-width: 769px) {
+    #inspiracion .sobre-mi-inspiracion__composicion {
+        grid-template-columns: minmax(0, 1.55fr) minmax(260px, 0.65fr);
+    }
+}
+
+/* Las pastillas de Recursos ocupan solo el ancho de su contenido. */
+#inspiracion .sobre-mi-inspiracion__card--resources li a {
+    display: inline-flex;
+    justify-content: flex-start;
+    width: fit-content;
+    max-width: 100%;
+}
