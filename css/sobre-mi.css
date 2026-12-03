@@ -1896,3 +1896,9 @@ sobre-mi-pestanas .gap{
 #inspiracion #sobre-mi-inspiracion-titulo * {
     font-size: clamp(19.4px, 1.27vw, 24.3px);
 }
+
+
+/* Aplicar el mismo tamaño a los enlaces de la tarjeta Recursos. */
+#inspiracion .sobre-mi-inspiracion__card--resources li a {
+    font-size: clamp(19.4px, 1.27vw, 24.3px);
+}
