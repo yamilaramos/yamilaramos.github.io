@@ -1621,7 +1621,6 @@ sobre-mi-pestanas .gap{
 }
 
 #inspiracion .sobre-mi-inspiracion__card--bio {
-    grid-area: bio;
     position: relative;
     inset: auto;
     align-self: stretch;
