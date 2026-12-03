@@ -4446,3 +4446,17 @@ header.scrolled.scroll-hidden {
 #sobremi .hero-sobremi {
     background-position: center calc(50% + var(--parallax-y, 0px));
 }
+
+
+/* Tratamiento tipográfico para el saludo que reemplaza la imagen del Index. */
+#inicio .contenedorInicio > .titulo-text {
+    display: block;
+    margin-top: 0;
+    margin-bottom: 0;
+    color: var(--inicio-cream);
+    font-family: "Playfair Display", serif;
+    font-style: italic;
+    font-weight: 700;
+    line-height: 0.95;
+    white-space: nowrap;
+}
