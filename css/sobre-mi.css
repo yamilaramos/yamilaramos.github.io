@@ -1911,3 +1911,23 @@ sobre-mi-pestanas .gap{
 #inspiracion .sobre-mi-inspiracion__card--experience li * {
     font-size: clamp(15.625px, 1.02vw, 19.5px);
 }
+
+
+/* En desktop, dejar la cámara a la derecha y ampliar el contenido a su izquierda. */
+@media screen and (min-width: 769px) {
+    #inspiracion .sobre-mi-inspiracion__composicion {
+        grid-template-columns: minmax(0, 1.35fr) minmax(320px, 0.85fr);
+    }
+
+    #inspiracion .sobre-mi-inspiracion__copy-column {
+        grid-column: 1;
+        grid-row: 1 / 3;
+        width: 100%;
+        max-width: none;
+    }
+
+    #inspiracion .sobre-mi-inspiracion__composicion > .sobre-mi-inspiracion__camara-figura {
+        grid-column: 2;
+        grid-row: 1 / 3;
+    }
+}
