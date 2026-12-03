@@ -2035,3 +2035,23 @@ sobre-mi-pestanas .gap{
 #inspiracion .sobre-mi-inspiracion__card--experience p * {
     font-size: clamp(15.625px, 1.02vw, 19.5px);
 }
+
+
+/* Separación uniforme entre cards; el rectángulo de Recursos se ajusta al texto. */
+@media screen and (min-width: 769px) {
+    #inspiracion .sobre-mi-inspiracion__cards {
+        column-gap: clamp(8px, 0.9vw, 14px);
+        row-gap: clamp(8px, 0.9vw, 14px);
+    }
+
+    #inspiracion .sobre-mi-inspiracion__card--resources {
+        grid-row: 2;
+        height: auto;
+        align-self: start;
+    }
+}
+
+/* Mantener el espaciado original entre links dentro del rectángulo. */
+#inspiracion .sobre-mi-inspiracion__card--resources ul {
+    gap: clamp(6px, 0.55vw, 9px);
+}
