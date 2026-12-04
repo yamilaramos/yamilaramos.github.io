@@ -988,18 +988,18 @@
 
 
 /* Herramientas en una sección aparte, con el mismo ancho que su contenedor anterior. */
-#panel-sobre-mi > .sobre-mi-herramientas {
+#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-herramientas {
     width: min(90%, 1600px);
     margin: clamp(16px, 2.5vh, 28px) auto 0;
 }
 
 @media screen and (max-width: 768px) {
-    #panel-sobre-mi > .sobre-mi-herramientas {
+    #inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-herramientas {
         width: 100%;
     }
 }
 
-#panel-sobre-mi > .sobre-mi-herramientas .sobre-mi-inspiracion__herramientas {
+#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-herramientas .sobre-mi-inspiracion__herramientas {
     position: relative;
     z-index: 4;
     display: grid;
@@ -1013,7 +1013,7 @@
     box-sizing: border-box;
 }
 
-#panel-sobre-mi > .sobre-mi-herramientas .sobre-mi-inspiracion__herramientas .sobre-mi-inspiracion__herramienta {
+#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-herramientas .sobre-mi-inspiracion__herramientas .sobre-mi-inspiracion__herramienta {
     display: flex;
     min-width: 0;
     flex-direction: column;
@@ -1021,7 +1021,7 @@
     gap: clamp(8px, 0.9vw, 12px);
 }
 
-#panel-sobre-mi > .sobre-mi-herramientas .sobre-mi-inspiracion__herramientas .sobre-mi-inspiracion__herramienta .objeto-proceso {
+#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-herramientas .sobre-mi-inspiracion__herramientas .sobre-mi-inspiracion__herramienta .objeto-proceso {
     position: relative;
     inset: auto;
     display: flex;
@@ -1036,7 +1036,7 @@
     --inclinacion: 0deg;
 }
 
-#panel-sobre-mi > .sobre-mi-herramientas .sobre-mi-inspiracion__herramientas .sobre-mi-inspiracion__herramienta .objeto-proceso img {
+#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-herramientas .sobre-mi-inspiracion__herramientas .sobre-mi-inspiracion__herramienta .objeto-proceso img {
     display: block;
     width: 100%;
     height: 100%;
@@ -1044,7 +1044,7 @@
     object-fit: contain;
 }
 
-#panel-sobre-mi > .sobre-mi-herramientas .sobre-mi-inspiracion__herramientas .sobre-mi-inspiracion__herramienta .etiqueta-objeto {
+#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-herramientas .sobre-mi-inspiracion__herramientas .sobre-mi-inspiracion__herramienta .etiqueta-objeto {
     position: relative;
     inset: auto;
     display: block;
@@ -1054,7 +1054,7 @@
     margin: 0 auto;
 }
 
-#panel-sobre-mi > .sobre-mi-herramientas .sobre-mi-inspiracion__herramientas .sobre-mi-inspiracion__herramienta .etiqueta-objeto::after {
+#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-herramientas .sobre-mi-inspiracion__herramientas .sobre-mi-inspiracion__herramienta .etiqueta-objeto::after {
     top: 0;
     right: auto;
     bottom: auto;
@@ -1063,17 +1063,17 @@
 }
 
 @media screen and (max-width: 768px) {
-    #panel-sobre-mi > .sobre-mi-herramientas .sobre-mi-inspiracion__herramientas {
+    #inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-herramientas .sobre-mi-inspiracion__herramientas {
         gap: 6px;
         padding-inline: 2px;
         margin-top: 18px;
     }
 
-    #panel-sobre-mi > .sobre-mi-herramientas .sobre-mi-inspiracion__herramientas .sobre-mi-inspiracion__herramienta {
+    #inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-herramientas .sobre-mi-inspiracion__herramientas .sobre-mi-inspiracion__herramienta {
         gap: 7px;
     }
 
-    #panel-sobre-mi > .sobre-mi-herramientas .sobre-mi-inspiracion__herramientas .sobre-mi-inspiracion__herramienta .objeto-proceso {
+    #inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-herramientas .sobre-mi-inspiracion__herramientas .sobre-mi-inspiracion__herramienta .objeto-proceso {
         width: clamp(48px, 12vw, 72px);
         height: clamp(48px, 12vw, 72px);
     }
@@ -1713,4 +1713,63 @@
 #inspiracion .sobre-mi-inspiracion__card--education,
 #inspiracion .sobre-mi-inspiracion__card--education * {
     text-shadow: none;
+}
+
+
+/* La fila de objetos es la última fila de la grid de Presentación. */
+#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-herramientas {
+    grid-area: herramientas;
+    grid-column: 1 / -1;
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+}
+
+@media screen and (min-width: 769px) {
+    #panel-sobre-mi {
+        height: auto;
+        min-height: 88vh;
+    }
+
+    #inspiracion {
+        height: auto;
+        min-height: 88vh;
+        overflow: visible;
+    }
+
+    #inspiracion .sobre-mi-inspiracion__composicion {
+        height: auto;
+    }
+
+    #inspiracion .sobre-mi-inspiracion__cards {
+        height: auto;
+        min-height: clamp(440px, 70vh, 600px);
+        grid-template-rows: max-content auto auto auto;
+        grid-template-areas:
+            "intro intro intro"
+            "bio bio resources"
+            "education experience resources"
+            "herramientas herramientas herramientas";
+    }
+}
+
+@media screen and (max-width: 768px) {
+    #inspiracion .sobre-mi-inspiracion__cards {
+        height: auto;
+        min-height: 0;
+        grid-template-rows: auto auto auto auto auto auto;
+        grid-template-areas:
+            "intro intro"
+            "bio bio"
+            "education education"
+            "experience experience"
+            "resources resources"
+            "herramientas herramientas";
+    }
+}
+
+@media screen and (max-width: 560px) {
+    #inspiracion .sobre-mi-inspiracion__cards {
+        grid-template-rows: auto auto auto auto auto auto;
+    }
 }
