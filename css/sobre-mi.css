@@ -1187,7 +1187,8 @@
 #inspiracion .sobre-mi-inspiracion__card--bio {
     position: relative;
     inset: auto;
-    align-self: stretch;
+    align-self: start;
+    height: fit-content;
     width: auto;
     max-width: none;
     padding: clamp(14px, 1.35vw, 22px);
