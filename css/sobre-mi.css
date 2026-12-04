@@ -1728,29 +1728,42 @@
 
 @media screen and (min-width: 769px) {
     #panel-sobre-mi {
-        height: auto;
-        min-height: 88vh;
+        height: 88vh;
+        min-height: 620px;
     }
 
     #inspiracion {
-        height: auto;
-        min-height: 88vh;
-        overflow: visible;
+        height: 100%;
+        min-height: 0;
+        overflow: hidden;
     }
 
     #inspiracion .sobre-mi-inspiracion__composicion {
-        height: auto;
+        height: 100%;
     }
 
     #inspiracion .sobre-mi-inspiracion__cards {
-        height: auto;
-        min-height: clamp(440px, 70vh, 600px);
-        grid-template-rows: max-content auto auto auto;
+        height: clamp(440px, 70vh, 600px);
+        min-height: 0;
+        grid-template-rows: max-content minmax(0, 1fr) minmax(0, 1fr);
         grid-template-areas:
             "intro intro intro"
             "bio bio resources"
-            "education experience resources"
-            "herramientas herramientas herramientas";
+            "education experience resources";
+    }
+}
+
+@media screen and (max-width: 768px) {
+    #inspiracion .sobre-mi-inspiracion__cards {
+        height: auto;
+        min-height: 0;
+        grid-template-rows: auto auto auto auto auto;
+        grid-template-areas:
+            "intro intro"
+            "bio bio"
+            "education education"
+            "experience experience"
+            "resources resources";
     }
 }
 
@@ -1822,7 +1835,7 @@
     left: 0;
     bottom: -4px;
     width: 5%;
-    height: 3px;
+    height: 2px;
     background: var(--yellow);
     border-radius: 10px;
 }
@@ -1939,8 +1952,21 @@
     width: 5% !important;
     min-width: 0 !important;
     max-width: none !important;
-    height: 3px !important;
-    min-height: 3px !important;
-    max-height: 3px !important;
+    height: 2px !important;
+    min-height: 2px !important;
+    max-height: 2px !important;
     transform: none !important;
+}
+
+
+@media screen and (max-width: 560px) {
+    #inspiracion .sobre-mi-inspiracion__cards {
+        grid-template-rows: auto auto auto auto auto;
+        grid-template-areas:
+            "intro"
+            "bio"
+            "education"
+            "experience"
+            "resources";
+    }
 }
