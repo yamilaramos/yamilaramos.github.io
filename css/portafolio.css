@@ -4179,12 +4179,7 @@ header.scrolled.scroll-hidden {
 
 #reconocimiento .recognition-reveal--copy.show {
     transition-delay: 0.3s;
-    transition-duration: 0.65s;
-}
-
-#reconocimiento .recognition-reveal--button.show {
-    transition-delay: 0.3s;
-    transition-duration: 0.65s;
+    transition-duration: 0.9s;
 }
 
 @media (prefers-reduced-motion: reduce) {
