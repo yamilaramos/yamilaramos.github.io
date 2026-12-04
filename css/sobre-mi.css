@@ -1887,3 +1887,50 @@
     transform: translateY(-2px) rotate(var(--inclinacion)) scale(1.015);
     z-index: 5;
 }
+
+
+/* Línea de tiempo vertical junto a los roles de Experiencia laboral. */
+#inspiracion .sobre-mi-inspiracion__card--experience .sobre-mi-inspiracion__timeline {
+    position: relative;
+    gap: 6px;
+    padding-left: 18px;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--experience .sobre-mi-inspiracion__timeline::before {
+    content: "";
+    position: absolute;
+    top: 0.5em;
+    bottom: 0.5em;
+    left: 3px;
+    width: 2.5px;
+    border-radius: 999px;
+    background: linear-gradient(
+        to bottom,
+        rgb(242 169 0 / 0%) 0%,
+        rgb(242 169 0 / 45%) 12%,
+        var(--yellow) 32%,
+        var(--yellow) 68%,
+        rgb(242 169 0 / 45%) 88%,
+        rgb(242 169 0 / 0%) 100%
+    );
+    box-shadow:
+        0 0 6px rgb(242 169 0 / 24%),
+        0 0 12px rgb(242 169 0 / 12%);
+}
+
+#inspiracion .sobre-mi-inspiracion__card--experience .sobre-mi-inspiracion__timeline li {
+    position: relative;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--experience .sobre-mi-inspiracion__timeline li::before {
+    content: "";
+    position: absolute;
+    top: 0.38em;
+    left: -18px;
+    width: 8px;
+    height: 8px;
+    border: 1px solid var(--cream);
+    border-radius: 50%;
+    background: var(--yellow);
+    box-shadow: 0 0 5px rgb(242 169 0 / 30%);
+}
