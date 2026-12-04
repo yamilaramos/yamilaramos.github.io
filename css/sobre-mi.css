@@ -1181,7 +1181,7 @@
 }
 
 #inspiracion .sobre-mi-inspiracion__card--experience h3:nth-of-type(2) {
-    margin-top: 8px;
+    margin-top: clamp(12px, 1vw, 16px);
 }
 
 #inspiracion .sobre-mi-inspiracion__card--bio {
@@ -1620,7 +1620,7 @@
 }
 
 #inspiracion .sobre-mi-inspiracion__card--education h3:nth-of-type(2) {
-    margin-top: 8px;
+    margin-top: clamp(12px, 1vw, 16px);
     margin-bottom: 6px;
     color: var(--yellow);
 }
@@ -1794,7 +1794,8 @@
         grid-row: 2 / 4;
         grid-column: 3;
         height: auto;
-        align-self: end;
+        align-self: stretch;
+        justify-content: flex-end;
     }
 }
 
@@ -1994,5 +1995,7 @@
 }
 
 #inspiracion .sobre-mi-inspiracion__card--resources {
-    align-self: end;
+    align-self: stretch;
+    justify-content: flex-end;
+    margin-bottom: 0;
 }
