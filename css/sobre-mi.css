@@ -1716,3 +1716,10 @@
 #inspiracion .sobre-mi-inspiracion__card--resources li:nth-child(-n + 2) a {
     justify-content: flex-start;
 }
+
+
+/* Quitar la sombra únicamente del texto de la card Bio. */
+#inspiracion .sobre-mi-inspiracion__cards .sobre-mi-inspiracion__card--bio p,
+#inspiracion .sobre-mi-inspiracion__cards .sobre-mi-inspiracion__card--bio p * {
+    text-shadow: none;
+}
