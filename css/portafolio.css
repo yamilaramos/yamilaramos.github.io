@@ -503,6 +503,10 @@ button:hover { color: var(--black); transition: ease;}
     transform 0.35s cubic-bezier(0.19, 1, 0.22, 1);
 }
 
+#certLogos {
+  transition-duration: 0.22s;
+}
+
 #certDescripcion {
     width: 80%;
     height: auto;
