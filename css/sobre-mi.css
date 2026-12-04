@@ -1974,7 +1974,6 @@
 
 
 /* Espacio uniforme debajo de los títulos de Presentación y Galería. */
-#inspiracion #sobre-mi-inspiracion-titulo,
 #panel-lab #galeria-titulo {
     margin-bottom: clamp(15px, 1.23vw, 21px);
 }
