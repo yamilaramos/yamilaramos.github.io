@@ -2110,3 +2110,11 @@ sobre-mi-pestanas .gap{
 }
 
 
+
+
+/* Mantener las cards inferiores por encima de las sombras de las cards superiores. */
+#inspiracion .sobre-mi-inspiracion__card--education,
+#inspiracion .sobre-mi-inspiracion__card--experience {
+    position: relative;
+    z-index: 2;
+}
