@@ -2088,7 +2088,8 @@ sobre-mi-pestanas .gap{
 
 /* Colores solicitados para los títulos de Formación y Experiencia. */
 #inspiracion .sobre-mi-inspiracion__card--education h3:first-of-type {
-    color: var(--bright-yellow);
+    margin-bottom: 6px;
+    color: #fff;
 }
 
 #inspiracion .sobre-mi-inspiracion__card--education h3:nth-of-type(2) {
