@@ -1205,7 +1205,8 @@
     letter-spacing: normal;
 
     margin: 0;
-    padding: 0;}
+    padding: 0;
+}
 
 @media screen and (min-width: 769px) {
     #inspiracion .sobre-mi-inspiracion__copy-column {
