@@ -1790,3 +1790,19 @@
     color: #fff;
     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.82);
 }
+
+
+/* Galería usa fondo crema y texto oscuro, sin el fondo ilustrado del hero. */
+.sobre-mi-paginas:has(#panel-lab:not([hidden])) {
+    background-color: var(--cream);
+    background-image: none;
+}
+
+.sobre-mi-paginas:has(#panel-lab:not([hidden])) #panel-lab {
+    background-color: var(--cream);
+}
+
+#panel-lab .sobre-mi-galeria__encabezado > p:last-child {
+    color: #000;
+    text-shadow: none;
+}
