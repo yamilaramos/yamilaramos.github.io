@@ -1983,3 +1983,7 @@
 #panel-lab #galeria-titulo {
     margin-bottom: clamp(15px, 1.23vw, 21px);
 }
+
+#inspiracion .sobre-mi-inspiracion__card--bio {
+    padding-block: clamp(7px, 0.675vw, 11px);
+}
