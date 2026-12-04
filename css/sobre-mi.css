@@ -1934,3 +1934,21 @@
     background: var(--yellow);
     box-shadow: 0 0 5px rgb(242 169 0 / 30%);
 }
+
+
+/* Forzar las mismas medidas en las dos decor line de Formación. */
+#inspiracion .sobre-mi-inspiracion__card--education h3.decor-line {
+    display: block !important;
+    width: 100% !important;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--education h3.decor-line::after {
+    box-sizing: border-box !important;
+    width: 5% !important;
+    min-width: 0 !important;
+    max-width: none !important;
+    height: 3px !important;
+    min-height: 3px !important;
+    max-height: 3px !important;
+    transform: none !important;
+}
