@@ -1571,7 +1571,7 @@
 }
 
 #inspiracion .sobre-mi-inspiracion__card--resources ul {
-    row-gap: clamp(5px, 0.55vw, 9px);
+    row-gap: clamp(8px, 0.9vw, 14px);
 }
 
 
@@ -1588,7 +1588,7 @@
 @media screen and (min-width: 769px) {
     #inspiracion .sobre-mi-inspiracion__cards {
         column-gap: clamp(5px, 0.55vw, 9px);
-        row-gap: clamp(8px, 0.9vw, 14px);
+        row-gap: clamp(5px, 0.55vw, 9px);
     }
 
     #inspiracion .sobre-mi-inspiracion__card--resources {
