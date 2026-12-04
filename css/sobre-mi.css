@@ -1190,7 +1190,7 @@
     align-self: stretch;
     width: auto;
     max-width: none;
-    padding: clamp(14px, 1.25vw, 20px);
+    padding: clamp(14px, 1.35vw, 22px);
     color: var(--black);
 }
 
@@ -1203,7 +1203,9 @@
 #inspiracion .sobre-mi-inspiracion__card--bio p {
     font: 400 clamp(13px, 0.96vw, 16px)/1.24 "Outfit", sans-serif;
     letter-spacing: normal;
-}
+
+    margin: 0;
+    padding: 0;}
 
 @media screen and (min-width: 769px) {
     #inspiracion .sobre-mi-inspiracion__copy-column {
