@@ -2102,3 +2102,9 @@ sobre-mi-pestanas .gap{
     position: relative;
     z-index: 2;
 }
+
+
+/* Contorno oscuro y sutil para separar los iconos outgoing del fondo. */
+#inspiracion .sobre-mi-inspiracion__card--resources .outgoing-link {
+    filter: drop-shadow(0 0 0.45px rgba(0, 0, 0, 0.28));
+}
