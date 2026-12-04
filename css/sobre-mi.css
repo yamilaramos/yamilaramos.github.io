@@ -1501,7 +1501,7 @@
 /* El título ocupa solo su altura y las cards comienzan inmediatamente debajo. */
 @media screen and (min-width: 769px) {
     #inspiracion .sobre-mi-inspiracion__cards {
-        grid-template-rows: max-content minmax(0, 1fr) minmax(0, 1fr);
+        grid-template-rows: max-content minmax(0, 1fr) max-content;
         row-gap: 0;
     }
 }
@@ -1744,7 +1744,7 @@
     #inspiracion .sobre-mi-inspiracion__cards {
         height: clamp(440px, 70vh, 600px);
         min-height: 0;
-        grid-template-rows: max-content minmax(0, 1fr) minmax(0, 1fr);
+        grid-template-rows: max-content minmax(0, 1fr) max-content;
         grid-template-areas:
             "intro intro intro"
             "bio bio resources"
