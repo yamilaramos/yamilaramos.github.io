@@ -1,62 +1,4 @@
-.sobre-mi-presentacion {
-    min-height: 90vh;
-    padding: clamp(42px, 6vw, 92px) 5%;
-    display: grid;
-    place-items: center;
-    background: var(--cream) url("../img/hero-final.png") center / cover no-repeat;
-}
 
-.sobre-mi-presentacion__panel {
-    display: grid;
-    grid-template-columns: minmax(0, 1.2fr) minmax(260px, 0.8fr);
-    width: min(100%, 1500px);
-    min-height: min(76vh, 900px);
-    margin: 0 auto;
-    overflow: hidden;
-    border: 2px solid var(--black);
-    border-radius: clamp(24px, 2.62vw, 40px);
-    background: var(--cream);
-}
-
-.sobre-mi-presentacion__copy {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    padding: clamp(28px, 4.6vw, 70px);
-}
-
-.sobre-mi-presentacion__kicker,
-.sobre-mi-galeria__kicker {
-    margin: 0 0 14px;
-    color: var(--yellow);
-    font: 700 clamp(13px, 0.9vw, 16px)/1.3 "Outfit", sans-serif;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-}
-
-.sobre-mi-presentacion__copy h1 {
-    margin: 0 0 clamp(20px, 2vw, 30px);
-    color: var(--black);
-    font: 700 clamp(34px, 4.2vw, 64px)/1.04 "Outfit", sans-serif;
-    letter-spacing: -0.035em;
-}
-
-.sobre-mi-presentacion__texto {
-    display: grid;
-    gap: clamp(12px, 1.15vw, 18px);
-}
-
-.sobre-mi-presentacion__texto p {
-    margin: 0;
-    color: var(--black);
-    font: 400 clamp(16px, 1.2vw, 20px)/1.58 "Outfit", sans-serif;
-}
-
-.sobre-mi-presentacion__visual {
-    min-height: 100%;
-    border-left: 2px solid var(--black);
-    background: url("../img/hero-sobremi2.png") center / cover no-repeat;
-}
 
 .sobre-mi-paginas {
     --sobre-mi-pestanas-espacio: clamp(68px, 8vh, 88px);
@@ -91,10 +33,6 @@
     border-radius: 999px;
     background: var(--cream);
     border: 2px solid black;
-}
-
-sobre-mi-pestanas .gap{
-    gap: 5%;
 }
 
 .sobre-mi-pestanas__boton {
@@ -203,49 +141,6 @@ sobre-mi-pestanas .gap{
     margin: 0 auto;
 }
 
-.sobre-mi-inspiracion__imagen {
-    position: absolute;
-    z-index: 1;
-    overflow: hidden;
-    margin: 0;
-    border: 1.5px solid var(--black);
-    border-radius: 15px;
-    background: var(--bg-yellow);
-}
-
-
-.sobre-mi-inspiracion__filtros {
-    position: absolute;
-    width: 0;
-    height: 0;
-    overflow: hidden;
-    pointer-events: none;
-}
-.sobre-mi-inspiracion__camara {
-    display: block;
-    border: 0;
-    border-radius: 0;
-    box-shadow: none;
-    filter: url("#camara-contorno-solido") sepia(0.22) saturate(0.82) brightness(0.97) contrast(1.18);
-}
-
-.sobre-mi-inspiracion__imagen img {
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    border-radius: inherit;
-    transform: translate3d(0, var(--parallax-y, 0px), 0) scale(1.08);
-    will-change: transform;
-}
-
-.sobre-mi-inspiracion__imagen--principal {
-    top: 6%;
-    left: 1%;
-    width: 30%;
-    height: 87%;
-}
-
 .sobre-mi-inspiracion__cuadrado {
     position: absolute;
     top: 65%;
@@ -262,75 +157,12 @@ sobre-mi-pestanas .gap{
     border-radius: clamp(13px, 1.4vw, 24px) clamp(25px, calc(9.59 * 1px + 1.13vw), 31.25px) clamp(25px, calc(9.59 * 1px + 1.13vw), 31.25px) 0;
 }
 
-.sobre-mi-inspiracion__imagen--retrato {
-    top: 7%;
-    right: 1%;
-    width: 30%;
-    height: 67%;
-}
-
-.sobre-mi-inspiracion__imagen--retrato::after {
-    position: absolute;
-    inset: 38% 0 0;
-    background: linear-gradient(transparent, rgb(0 0 0 / 62%));
-    content: "";
-}
-
-.sobre-mi-inspiracion__imagen--retrato figcaption {
-    position: absolute;
-    right: clamp(16px, 2vw, 28px);
-    bottom: clamp(18px, 2.5vw, 36px);
-    left: clamp(16px, 2vw, 28px);
-    z-index: 1;
-}
-
-.sobre-mi-inspiracion__imagen--retrato figcaption p, .sobre-mi-inspiracion__cuadrado p{
+.sobre-mi-inspiracion__cuadrado p {
     margin: 0;
     color: var(--cream);
     font: 400 clamp(19.4px, 1.27vw, 24.3px)/clamp(27.5px, 1.80vw, 34.4px) "Outfit", sans-serif;
     letter-spacing: normal;
     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.82);
-}
-
-.sobre-mi-inspiracion__encabezado {
-    position: absolute;
-    top: 8%;
-    left: 35%;
-    z-index: 2;
-    width: 29%;
-}
-
-.sobre-mi-inspiracion__kicker {
-    width: max-content;
-    max-width: 100%;
-    margin: 0 0 clamp(10px, 1vw, 16px) auto;
-    color: white;
-    font: 500 clamp(13px, 1vw, 16px)/1.16 "Outfit", sans-serif;
-    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.82);
-    font-weight: bold;    
-}
-
-
-.sobre-mi-inspiracion__encabezado h2 {
-    margin: 0;
-    color: var(--cream);
-    font: 600 clamp(36px, 2.35vw, 45px)/0.96 "Outfit", serif;
-    letter-spacing: -0.045em;
-    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.82);
-}
-
-.sobre-mi-inspiracion__encabezado h2 span {
-    color: var(--cream);
-    font-style: italic;
-}
-
-.sobre-mi-inspiracion__imagen--detalle {
-    top: 53%;
-    left: 48%;
-    z-index: 4;
-    width: 17%;
-    height: 27%;
-    transform: rotate(2deg);
 }
 
 .sobre-mi-inspiracion__recursos {
@@ -586,35 +418,6 @@ sobre-mi-pestanas .gap{
         padding: 9px 12px;
     }
 
-    .sobre-mi-presentacion {
-        min-height: 0;
-        padding: 32px 0 48px;
-    }
-
-    .sobre-mi-presentacion__panel {
-        width: 90%;
-        grid-template-columns: 1fr;
-        min-height: 0;
-    }
-
-    .sobre-mi-presentacion__copy {
-        padding: clamp(24px, 7vw, 38px);
-    }
-
-    .sobre-mi-presentacion__copy h1 {
-        font-size: clamp(34px, 9vw, 48px);
-    }
-
-    .sobre-mi-presentacion__texto p {
-        font-size: clamp(16px, 4.1vw, 18px);
-    }
-
-    .sobre-mi-presentacion__visual {
-        min-height: clamp(220px, 62vw, 360px);
-        border-top: 2px solid var(--black);
-        border-left: 0;
-    }
-
     .sobre-mi-vista {
         height: auto;
         min-height: 0;
@@ -640,8 +443,6 @@ sobre-mi-pestanas .gap{
         height: auto;
     }
 
-    .sobre-mi-inspiracion__imagen,
-    .sobre-mi-inspiracion__encabezado,
     .sobre-mi-inspiracion__recursos {
         position: relative;
         inset: auto;
@@ -673,39 +474,6 @@ sobre-mi-pestanas .gap{
 
     .sobre-mi-inspiracion__recursos li a {
         font-size: 15px;
-    }
-
-    .sobre-mi-inspiracion__imagen--principal {
-        grid-area: principal;
-        height: clamp(360px, 68vw, 560px);
-    }
-
-    .sobre-mi-inspiracion__encabezado {
-        grid-area: encabezado;
-        align-self: end;
-        padding-bottom: 8px;
-    }
-
-
-    .sobre-mi-inspiracion__encabezado h2 {
-        font-size: clamp(36px, 2.35vw, 45px);
-    }
-
-    .sobre-mi-inspiracion__imagen--retrato {
-        grid-area: retrato;
-        height: clamp(360px, 58vw, 460px);
-    }
-
-    .sobre-mi-inspiracion__imagen--retrato figcaption {
-        right: 16px;
-        bottom: 18px;
-        left: 16px;
-    }
-
-
-    .sobre-mi-inspiracion__imagen--detalle {
-        grid-area: detalle;
-        height: clamp(180px, 35vw, 270px);
     }
 
 
@@ -770,25 +538,6 @@ sobre-mi-pestanas .gap{
     .sobre-mi-inspiracion__cuadrado {
         width: clamp(82px, 25vw, 118px);
         margin: 0 14px 14px 0;
-    }
-
-    .sobre-mi-inspiracion__encabezado {
-        width: 100%;
-        padding: 0 2px;
-    }
-
-    .sobre-mi-inspiracion__imagen--principal {
-        height: min(112vw, 480px);
-    }
-
-    .sobre-mi-inspiracion__imagen--retrato {
-        height: clamp(380px, 100vw, 520px);
-    }
-
-    .sobre-mi-inspiracion__imagen--detalle {
-        width: 68%;
-        height: min(70vw, 290px);
-        justify-self: center;
     }
 
 }
@@ -896,24 +645,6 @@ sobre-mi-pestanas .gap{
         margin: 0;
     }
 
-    #inspiracion .sobre-mi-inspiracion__camara {
-        width: min(100%, clamp(420px, 44vw, 680px));
-        max-width: 100%;
-        max-height: 76vh;
-        height: auto;
-        object-fit: contain;
-        object-position: center;
-    }
-
-    #inspiracion .sobre-mi-inspiracion__encabezado {
-        position: static;
-        grid-column: 2;
-        grid-row: 1;
-        align-self: end;
-        width: 100%;
-        margin: 0 0 clamp(12px, 1.4vw, 20px);
-    }
-
     #inspiracion .sobre-mi-inspiracion__cuadrado {
         position: relative;
         top: auto;
@@ -927,96 +658,14 @@ sobre-mi-pestanas .gap{
     }
 }
 
-/* Carrusel interactivo integrado en la pantalla de la cámara */
-#inspiracion .sobre-mi-inspiracion__camara-escena {
-    position: relative;
-    flex: 0 1 auto;
-    width: min(100%, clamp(420px, 44vw, 680px), 114vh);
-    aspect-ratio: 1538 / 1023;
-    transform: translate3d(0, calc(var(--parallax-y, 0px) + clamp(-72px, -6vh, -48px)), 0);
-    will-change: transform;
-}
-
-#inspiracion .sobre-mi-inspiracion__camara-escena > .sobre-mi-inspiracion__camara {
-    position: absolute;
-    inset: 0;
-    z-index: 1;
-    width: 100%;
-    height: 100%;
-    max-width: 100%;
-    max-height: none;
-    object-fit: contain;
-    pointer-events: none;
-}
-
-#inspiracion .sobre-mi-inspiracion__camara-pantalla {
-    position: absolute;
-    top: 38.3%;
-    left: 16.9%;
-    z-index: 2;
-    width: 46.3%;
-    height: 45%;
-    overflow: hidden;
-    border-radius: 2%;
-    background: #111;
-    pointer-events: none;
-}
-
-#inspiracion .sobre-mi-inspiracion__camara-pantalla img {
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    opacity: 1;
-    transition: opacity 180ms ease;
-}
-
-#inspiracion .sobre-mi-inspiracion__camara-control {
-    position: absolute;
-    top: 62.5%;
-    z-index: 3;
-    width: 7.2%;
-    height: 10%;
-    padding: 0;
-    border: 0;
-    border-radius: 50%;
-    background: transparent;
-    cursor: pointer;
-    transition: background-color 160ms ease, outline-color 160ms ease;
-}
-
-#inspiracion .sobre-mi-inspiracion__camara-control--anterior {
-    left: 69.9%;
-}
-
-#inspiracion .sobre-mi-inspiracion__camara-control--siguiente {
-    left: 80.1%;
-}
-
-#inspiracion .sobre-mi-inspiracion__camara-control:hover {
-    background: rgb(255 255 255 / 14%);
-}
-
-#inspiracion .sobre-mi-inspiracion__camara-control:focus-visible {
-    outline: 2px solid var(--bright-yellow);
-    outline-offset: -2px;
-    background: rgb(255 255 255 / 12%);
-}
-
 #inspiracion .sobre-mi-inspiracion__composicion.is-changing .sobre-mi-inspiracion__camara-pantalla img,
 #inspiracion .sobre-mi-inspiracion__composicion.is-changing .sobre-mi-inspiracion__cuadrado p {
     opacity: 0.22;
 }
 
 @media (prefers-reduced-motion: reduce) {
-    #inspiracion .sobre-mi-inspiracion__camara-pantalla img,
-    #inspiracion .sobre-mi-inspiracion__cuadrado p,
-    #inspiracion .sobre-mi-inspiracion__camara-control {
+    #inspiracion .sobre-mi-inspiracion__cuadrado p {
         transition: none;
-    }
-
-    #inspiracion .sobre-mi-inspiracion__camara-escena {
-        will-change: auto;
     }
 }
 
@@ -1037,10 +686,6 @@ sobre-mi-pestanas .gap{
         height: 100%;
         min-width: 0;
         margin: 0;
-    }
-
-    #inspiracion .sobre-mi-inspiracion__camara-escena {
-        width: min(100%, clamp(260px, 42vw, 560px), 114vh);
     }
 
     #inspiracion .sobre-mi-inspiracion__cuadrado {
@@ -1073,10 +718,6 @@ sobre-mi-pestanas .gap{
         height: auto;
     }
 
-    #inspiracion .sobre-mi-inspiracion__camara-escena {
-        width: min(100%, clamp(250px, 86vw, 620px), 114vh);
-    }
-
     #inspiracion .sobre-mi-inspiracion__cuadrado {
         grid-column: 1;
         grid-row: 2;
@@ -1099,9 +740,6 @@ sobre-mi-pestanas .gap{
 }
 
 @media (max-width: 768px) {
-    #inspiracion .sobre-mi-inspiracion__camara-escena {
-        transform: translate3d(0, calc(var(--parallax-y, 0px) + clamp(-36px, -3vh, -20px)), 0);
-    }
 
     #inspiracion .sobre-mi-inspiracion__copy-column {
         grid-area: texto;
@@ -1240,57 +878,6 @@ sobre-mi-pestanas .gap{
         flex: 1 1 0;
         height: auto;
         min-height: 0;
-    }
-}
-
-.sobre-mi-inspiracion__recursos--shared {
-    position: relative;
-    inset: auto;
-    z-index: auto;
-    flex: 0 0 auto;
-    width: 100%;
-    max-width: none;
-    margin: 0;
-    padding: clamp(16px, 1.45vw, 22px);
-    box-sizing: border-box;
-    border-top: 1px solid rgb(0 0 0 / 16%);
-    background: var(--cream);
-}
-
-.sobre-mi-inspiracion__recursos--shared h3 {
-    color: var(--black);
-    text-shadow: none;
-}
-
-.sobre-mi-inspiracion__recursos--shared ul {
-    display: flex;
-    flex-wrap: nowrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: clamp(4px, 0.65vw, 10px);
-    width: 100%;
-}
-
-.sobre-mi-inspiracion__recursos--shared li {
-    display: flex;
-    flex: 0 1 auto;
-    min-width: 0;
-}
-
-.sobre-mi-inspiracion__recursos--shared li a {
-    width: fit-content;
-    max-width: 100%;
-    color: var(--black);
-    text-shadow: none;
-    background: rgb(255 255 255 / 28%);
-    border-color: rgb(0 0 0 / 16%);
-    box-shadow: 0 4px 14px rgb(0 0 0 / 8%);
-}
-
-@media (max-width: 768px) {
-    .sobre-mi-inspiracion__recursos--shared ul {
-        flex-wrap: wrap;
-        justify-content: flex-start;
     }
 }
 
@@ -1500,13 +1087,6 @@ sobre-mi-pestanas .gap{
     }
 }
 
-
-/* Collage de cards junto a la cámara en la presentación de Sobre mí. */
-#inspiracion .sobre-mi-inspiracion__cards-column {
-    width: 100%;
-    max-width: none;
-}
-
 #inspiracion .sobre-mi-inspiracion__cards {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 0.95fr) minmax(0, 0.95fr);
@@ -1564,21 +1144,7 @@ sobre-mi-pestanas .gap{
     font: 700 clamp(36px, 2.35vw, 45px)/0.96 "Playfair Display", serif; 
     color: #fff;
 }
-
-#inspiracion .sobre-mi-inspiracion__card--image-top { grid-area: image-top; }
 #inspiracion .sobre-mi-inspiracion__card--resources { grid-area: resources; }
-#inspiracion .sobre-mi-inspiracion__card--image-bottom { grid-area: image-bottom; }
-
-#inspiracion .sobre-mi-inspiracion__card--image-top img,
-#inspiracion .sobre-mi-inspiracion__card--image-bottom img {
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-}
-
-#inspiracion .sobre-mi-inspiracion__card--image-top img { object-position: center 40%; }
-#inspiracion .sobre-mi-inspiracion__card--image-bottom img { object-position: center 55%; }
 
 #inspiracion .sobre-mi-inspiracion__card--experience {
     grid-area: experience;
@@ -1685,10 +1251,6 @@ sobre-mi-pestanas .gap{
         grid-row: 1;
         width: 100%;
         height: auto;
-    }
-
-    #inspiracion .sobre-mi-inspiracion__camara-escena {
-        width: min(100%, clamp(280px, 72vw, 560px), 114vh);
     }
 
     #inspiracion .sobre-mi-inspiracion__copy-column {
