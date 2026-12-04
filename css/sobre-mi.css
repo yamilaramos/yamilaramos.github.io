@@ -1788,4 +1788,5 @@
 /* Mantener blanco el texto resaltado de la biografía de Sobre mí. */
 #inspiracion .sobre-mi-inspiracion__card--bio p strong.highlight {
     color: #fff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.82);
 }
