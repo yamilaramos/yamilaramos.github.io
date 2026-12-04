@@ -1961,12 +1961,20 @@
 
 @media screen and (max-width: 560px) {
     #inspiracion .sobre-mi-inspiracion__cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         grid-template-rows: auto auto auto auto auto;
         grid-template-areas:
-            "intro"
-            "bio"
-            "education"
-            "experience"
-            "resources";
+            "intro intro"
+            "bio bio"
+            "education education"
+            "experience experience"
+            "resources resources";
     }
+}
+
+
+/* Espacio uniforme debajo de los títulos de Presentación y Galería. */
+#inspiracion #sobre-mi-inspiracion-titulo,
+#panel-lab #galeria-titulo {
+    margin-bottom: clamp(15px, 1.23vw, 21px);
 }
