@@ -1783,6 +1783,7 @@ sobre-mi-pestanas .gap{
     margin: 0;
     padding: 0;
     list-style: none;
+    justify-content: flex-start;
 }
 
 #inspiracion .sobre-mi-inspiracion__card--resources li {
