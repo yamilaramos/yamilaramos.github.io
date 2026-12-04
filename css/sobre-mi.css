@@ -1982,3 +1982,8 @@
 #inspiracion .sobre-mi-inspiracion__card--bio {
     padding-block: 0;
 }
+
+#inspiracion .sobre-mi-inspiracion__card--education,
+#inspiracion .sobre-mi-inspiracion__card--experience {
+    padding-block: 0;
+}
