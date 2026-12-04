@@ -1901,21 +1901,10 @@
     position: absolute;
     top: 0.5em;
     bottom: 0.5em;
-    left: 3px;
-    width: 2.5px;
+    left: 2px;
+    width: 1px;
     border-radius: 999px;
-    background: linear-gradient(
-        to bottom,
-        rgb(242 169 0 / 0%) 0%,
-        rgb(242 169 0 / 45%) 12%,
-        var(--yellow) 32%,
-        var(--yellow) 68%,
-        rgb(242 169 0 / 45%) 88%,
-        rgb(242 169 0 / 0%) 100%
-    );
-    box-shadow:
-        0 0 6px rgb(242 169 0 / 24%),
-        0 0 12px rgb(242 169 0 / 12%);
+    background: #000;
 }
 
 #inspiracion .sobre-mi-inspiracion__card--experience .sobre-mi-inspiracion__timeline li {
@@ -1925,16 +1914,14 @@
 #inspiracion .sobre-mi-inspiracion__card--experience .sobre-mi-inspiracion__timeline li::before {
     content: "";
     position: absolute;
-    top: 0.38em;
+    top: 0.48em;
     left: -18px;
-    width: 8px;
-    height: 8px;
-    border: 1px solid var(--cream);
+    width: 5px;
+    height: 5px;
+    border: 0;
     border-radius: 50%;
-    background: var(--yellow);
-    box-shadow: 0 0 5px rgb(242 169 0 / 30%);
+    background: #000;
 }
-
 
 /* Forzar las mismas medidas en las dos decor line de Formación. */
 #inspiracion .sobre-mi-inspiracion__card--education h3.decor-line {
