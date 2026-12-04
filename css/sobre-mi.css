@@ -1773,3 +1773,13 @@
         grid-template-rows: auto auto auto auto auto auto;
     }
 }
+
+
+@media screen and (min-width: 769px) {
+    #inspiracion .sobre-mi-inspiracion__card--resources {
+        grid-area: resources;
+        grid-row: 2 / 4;
+        grid-column: 3;
+        align-self: stretch;
+    }
+}
