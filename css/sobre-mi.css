@@ -2137,3 +2137,17 @@ sobre-mi-pestanas .gap{
 .sobre-mi-paginas {
     background-image: url("../img/hero-sobremi-section.png");
 }
+
+
+/* Cambiar solo el texto blanco de las cards a negro; preservar fondos y sombras. */
+#inspiracion .sobre-mi-inspiracion__cards #sobre-mi-inspiracion-titulo,
+#inspiracion .sobre-mi-inspiracion__cards #sobre-mi-inspiracion-titulo .playfair,
+#inspiracion .sobre-mi-inspiracion__cards .sobre-mi-inspiracion__card--resources h3,
+#inspiracion .sobre-mi-inspiracion__cards .sobre-mi-inspiracion__card--resources li a,
+#inspiracion .sobre-mi-inspiracion__cards .sobre-mi-inspiracion__card--bio p,
+#inspiracion .sobre-mi-inspiracion__cards .sobre-mi-inspiracion__card--bio p *,
+#inspiracion .sobre-mi-inspiracion__cards .sobre-mi-inspiracion__card--education h3,
+#inspiracion .sobre-mi-inspiracion__cards .sobre-mi-inspiracion__card--education li,
+#inspiracion .sobre-mi-inspiracion__cards .sobre-mi-inspiracion__card--education p {
+    color: #000;
+}
