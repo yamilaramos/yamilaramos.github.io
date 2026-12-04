@@ -1996,3 +1996,20 @@
     justify-content: flex-end;
     margin-bottom: 0;
 }
+
+#inspiracion .sobre-mi-inspiracion__card--education,
+#inspiracion .sobre-mi-inspiracion__card--experience {
+    padding-block: clamp(6px, 0.525vw, 9px);
+}
+
+@media screen and (max-width: 768px) {
+    #inspiracion .sobre-mi-inspiracion__card--experience {
+        padding-block: 8px;
+    }
+}
+
+@media screen and (max-width: 560px) {
+    #inspiracion .sobre-mi-inspiracion__card--experience {
+        padding-block: 7px;
+    }
+}
