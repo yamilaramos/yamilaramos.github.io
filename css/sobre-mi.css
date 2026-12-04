@@ -1598,7 +1598,7 @@ sobre-mi-pestanas .gap{
 
 #inspiracion .sobre-mi-inspiracion__card--experience h3 {
     margin: 0 0 6px;
-    color: var(--black);
+    color: var(--yellow);
     font: 600 clamp(13px, 0.93vw, 16px)/1.15 "Outfit", sans-serif;
     text-shadow: none;
 }
@@ -2085,7 +2085,6 @@ sobre-mi-pestanas .gap{
     }
 }
 
-
 /* Colores solicitados para los títulos de Formación y Experiencia. */
 #inspiracion .sobre-mi-inspiracion__card--education h3:first-of-type {
     margin-bottom: 6px;
@@ -2096,21 +2095,6 @@ sobre-mi-pestanas .gap{
     margin-top: 8px;
     color: #fff;
 }
-
-#inspiracion .sobre-mi-inspiracion__card--experience h3 {
-    color: #000;
-}
-
-
-/* Mostrar la misma pastilla activa al pasar por Galería, con fondo bg-yellow. */
-.sobre-mi-pestanas__boton--lab:hover {
-    background: var(--bg-yellow);
-    color: var(--black);
-    opacity: 1;
-}
-
-
-
 
 /* Mantener las cards inferiores por encima de las sombras de las cards superiores. */
 #inspiracion .sobre-mi-inspiracion__card--education,
