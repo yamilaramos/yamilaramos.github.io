@@ -2114,9 +2114,28 @@ sobre-mi-pestanas .gap{
 
 /* Cofolios y UX Portfolio Guide comparten la primera fila de Recursos. */
 #inspiracion .sobre-mi-inspiracion__card--resources ul {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: max-content max-content;
+    column-gap: clamp(2px, 0.2vw, 3px);
+    row-gap: clamp(6px, 0.55vw, 9px);
+    justify-content: start;
 }
 
 #inspiracion .sobre-mi-inspiracion__card--resources li:nth-child(n + 3) {
     grid-column: 1 / -1;
+}
+
+
+/* Clase propia para el hero de Sobre mí, manteniendo el fondo y el contenedor. */
+.hero-sobremi-section {
+    background-color: var(--cream);
+    background-image: url('../img/hero-final.png');
+    background-size: 100% auto;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-sobremi-section.contenedor {
+    margin: 0;
+    border: 0;
+    border-radius: 0;
 }
