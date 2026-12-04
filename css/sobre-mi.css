@@ -2010,11 +2010,6 @@ sobre-mi-pestanas .gap{
     margin-inline: 0;
 }
 
-#inspiracion .sobre-mi-inspiracion__cards h3 {
-    color: var(--bright-yellow);
-}
-
-
 /* Restaurar el título blanco y el ritmo vertical de la card rectangular. */
 #inspiracion .sobre-mi-inspiracion__card--resources {
     height: auto;
