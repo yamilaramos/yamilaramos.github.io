@@ -1983,10 +1983,7 @@
     padding-block: clamp(7px, 0.675vw, 11px);
 }
 
-#inspiracion .sobre-mi-inspiracion__card--education,
-#inspiracion .sobre-mi-inspiracion__card--experience {
-    padding-block: 0;
-}
+
 
 @media screen and (min-width: 769px) {
     #inspiracion .sobre-mi-inspiracion__cards {
