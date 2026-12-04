@@ -2151,3 +2151,9 @@ sobre-mi-pestanas .gap{
 #inspiracion .sobre-mi-inspiracion__cards .sobre-mi-inspiracion__card--education p {
     color: #000;
 }
+
+
+/* Alinear a la izquierda el contenido de las dos primeras pastillas. */
+#inspiracion .sobre-mi-inspiracion__card--resources li:nth-child(-n + 2) a {
+    justify-content: flex-start;
+}
