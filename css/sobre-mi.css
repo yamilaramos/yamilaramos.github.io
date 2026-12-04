@@ -1598,7 +1598,7 @@ sobre-mi-pestanas .gap{
 
 #inspiracion .sobre-mi-inspiracion__card--experience h3 {
     margin: 0 0 6px;
-    color: var(--yellow);
+    color: black;
     font: 600 clamp(13px, 0.93vw, 16px)/1.15 "Outfit", sans-serif;
     text-shadow: none;
 }
