@@ -1871,7 +1871,7 @@
     width: 10px;
     height: 10px;
     border-radius: 1px;
-    background: var(--bg-yellow);
+    background: var(--yellow);
     transform: translate(-50%, -50%) rotate(45deg);
 }
 
