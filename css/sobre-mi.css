@@ -988,18 +988,18 @@
 
 
 /* Herramientas en una sección aparte, con el mismo ancho que su contenedor anterior. */
-.sobre-mi-main > .sobre-mi-herramientas {
+#panel-sobre-mi > .sobre-mi-herramientas {
     width: min(90%, 1600px);
-    margin: 0 auto;
+    margin: clamp(16px, 2.5vh, 28px) auto 0;
 }
 
 @media screen and (max-width: 768px) {
-    .sobre-mi-main > .sobre-mi-herramientas {
+    #panel-sobre-mi > .sobre-mi-herramientas {
         width: 100%;
     }
 }
 
-.sobre-mi-main > .sobre-mi-herramientas .sobre-mi-inspiracion__herramientas {
+#panel-sobre-mi > .sobre-mi-herramientas .sobre-mi-inspiracion__herramientas {
     position: relative;
     z-index: 4;
     display: grid;
@@ -1013,7 +1013,7 @@
     box-sizing: border-box;
 }
 
-.sobre-mi-main > .sobre-mi-herramientas .sobre-mi-inspiracion__herramientas .sobre-mi-inspiracion__herramienta {
+#panel-sobre-mi > .sobre-mi-herramientas .sobre-mi-inspiracion__herramientas .sobre-mi-inspiracion__herramienta {
     display: flex;
     min-width: 0;
     flex-direction: column;
@@ -1021,7 +1021,7 @@
     gap: clamp(8px, 0.9vw, 12px);
 }
 
-.sobre-mi-main > .sobre-mi-herramientas .sobre-mi-inspiracion__herramientas .sobre-mi-inspiracion__herramienta .objeto-proceso {
+#panel-sobre-mi > .sobre-mi-herramientas .sobre-mi-inspiracion__herramientas .sobre-mi-inspiracion__herramienta .objeto-proceso {
     position: relative;
     inset: auto;
     display: flex;
@@ -1036,7 +1036,7 @@
     --inclinacion: 0deg;
 }
 
-.sobre-mi-main > .sobre-mi-herramientas .sobre-mi-inspiracion__herramientas .sobre-mi-inspiracion__herramienta .objeto-proceso img {
+#panel-sobre-mi > .sobre-mi-herramientas .sobre-mi-inspiracion__herramientas .sobre-mi-inspiracion__herramienta .objeto-proceso img {
     display: block;
     width: 100%;
     height: 100%;
@@ -1044,7 +1044,7 @@
     object-fit: contain;
 }
 
-.sobre-mi-main > .sobre-mi-herramientas .sobre-mi-inspiracion__herramientas .sobre-mi-inspiracion__herramienta .etiqueta-objeto {
+#panel-sobre-mi > .sobre-mi-herramientas .sobre-mi-inspiracion__herramientas .sobre-mi-inspiracion__herramienta .etiqueta-objeto {
     position: relative;
     inset: auto;
     display: block;
@@ -1054,7 +1054,7 @@
     margin: 0 auto;
 }
 
-.sobre-mi-main > .sobre-mi-herramientas .sobre-mi-inspiracion__herramientas .sobre-mi-inspiracion__herramienta .etiqueta-objeto::after {
+#panel-sobre-mi > .sobre-mi-herramientas .sobre-mi-inspiracion__herramientas .sobre-mi-inspiracion__herramienta .etiqueta-objeto::after {
     top: 0;
     right: auto;
     bottom: auto;
@@ -1063,17 +1063,17 @@
 }
 
 @media screen and (max-width: 768px) {
-    .sobre-mi-main > .sobre-mi-herramientas .sobre-mi-inspiracion__herramientas {
+    #panel-sobre-mi > .sobre-mi-herramientas .sobre-mi-inspiracion__herramientas {
         gap: 6px;
         padding-inline: 2px;
         margin-top: 18px;
     }
 
-    .sobre-mi-main > .sobre-mi-herramientas .sobre-mi-inspiracion__herramientas .sobre-mi-inspiracion__herramienta {
+    #panel-sobre-mi > .sobre-mi-herramientas .sobre-mi-inspiracion__herramientas .sobre-mi-inspiracion__herramienta {
         gap: 7px;
     }
 
-    .sobre-mi-main > .sobre-mi-herramientas .sobre-mi-inspiracion__herramientas .sobre-mi-inspiracion__herramienta .objeto-proceso {
+    #panel-sobre-mi > .sobre-mi-herramientas .sobre-mi-inspiracion__herramientas .sobre-mi-inspiracion__herramienta .objeto-proceso {
         width: clamp(48px, 12vw, 72px);
         height: clamp(48px, 12vw, 72px);
     }
@@ -1663,7 +1663,7 @@
     display: flex;
     flex-wrap: wrap;
     align-items: flex-start;
-    column-gap: 3px;
+    column-gap: clamp(8px, 0.8vw, 12px);
     row-gap: clamp(6px, 0.55vw, 9px);
 }
 
@@ -1717,5 +1717,12 @@
 #inspiracion .sobre-mi-inspiracion__cards .sobre-mi-inspiracion__card--education li *,
 #inspiracion .sobre-mi-inspiracion__cards .sobre-mi-inspiracion__card--education p,
 #inspiracion .sobre-mi-inspiracion__cards .sobre-mi-inspiracion__card--education p * {
+    text-shadow: none;
+}
+
+
+/* Mantener limpios los textos de Formación Académica y Complementario. */
+#inspiracion .sobre-mi-inspiracion__card--education,
+#inspiracion .sobre-mi-inspiracion__card--education * {
     text-shadow: none;
 }
