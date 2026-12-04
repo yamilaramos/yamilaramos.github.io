@@ -2093,6 +2093,7 @@ sobre-mi-pestanas .gap{
 }
 
 #inspiracion .sobre-mi-inspiracion__card--education h3:nth-of-type(2) {
+    margin-top: 8px;
     color: #fff;
 }
 
