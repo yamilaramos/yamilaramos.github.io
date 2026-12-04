@@ -1087,7 +1087,7 @@
         "intro intro intro"
         "bio bio resources"
         "education experience resources";
-    gap: clamp(8px, 0.9vw, 14px);
+    gap: clamp(5px, 0.55vw, 9px);
     width: 100%;
     height: clamp(440px, 70vh, 600px);
 }
@@ -1262,7 +1262,7 @@
             "education education"
             "experience experience"
             "resources resources";
-        gap: 10px;
+        gap: 7px;
     }
 
     #inspiracion #sobre-mi-inspiracion-titulo {
@@ -1571,7 +1571,7 @@
 }
 
 #inspiracion .sobre-mi-inspiracion__card--resources ul {
-    row-gap: clamp(8px, 0.9vw, 14px);
+    row-gap: clamp(5px, 0.55vw, 9px);
 }
 
 
@@ -1587,14 +1587,14 @@
 /* Separación uniforme entre cards; el rectángulo de Recursos se ajusta al texto. */
 @media screen and (min-width: 769px) {
     #inspiracion .sobre-mi-inspiracion__cards {
-        column-gap: clamp(8px, 0.9vw, 14px);
+        column-gap: clamp(5px, 0.55vw, 9px);
         row-gap: clamp(8px, 0.9vw, 14px);
     }
 
     #inspiracion .sobre-mi-inspiracion__card--resources {
-        grid-row: 2;
+        grid-row: 2 / 4;
         height: auto;
-        align-self: start;
+        align-self: end;
     }
 }
 
@@ -1798,7 +1798,8 @@
         grid-area: resources;
         grid-row: 2 / 4;
         grid-column: 3;
-        align-self: stretch;
+        height: auto;
+        align-self: end;
     }
 }
 
