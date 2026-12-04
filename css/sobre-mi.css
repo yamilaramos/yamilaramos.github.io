@@ -1450,13 +1450,8 @@
 }
 
 
-/* Aplicar el mismo tamaño a los enlaces de la tarjeta Recursos. */
-#inspiracion .sobre-mi-inspiracion__card--resources li a {
-    font-size: clamp(15.625px, 1.02vw, 19.5px);
-}
-
-
-/* Ajustar solo las listas de las cards claras de Formación y Experiencia. */
+/* Mismo tamaño para links de Recursos y listas de Formación y Experiencia. */
+#inspiracion .sobre-mi-inspiracion__card--resources li a,
 #inspiracion .sobre-mi-inspiracion__card--education li,
 #inspiracion .sobre-mi-inspiracion__card--education li *,
 #inspiracion .sobre-mi-inspiracion__card--experience li,
@@ -1985,5 +1980,5 @@
 }
 
 #inspiracion .sobre-mi-inspiracion__card--bio {
-    padding-block: clamp(7px, 0.675vw, 11px);
+    padding-block: 0;
 }
