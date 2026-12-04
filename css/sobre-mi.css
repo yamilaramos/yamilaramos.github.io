@@ -1642,7 +1642,7 @@
 /* Usar en los detalles de Formación el mismo gris que en Experiencia. */
 #inspiracion .sobre-mi-inspiracion__card--education li span,
 #inspiracion .sobre-mi-inspiracion__card--education p span {
-    color: #d3d3d3;
+    color: rgb(0 0 0 / 58%);
 }
 
 
@@ -1782,4 +1782,10 @@
         grid-column: 3;
         align-self: stretch;
     }
+}
+
+
+/* Mantener blanco el texto resaltado de la biografía de Sobre mí. */
+#inspiracion .sobre-mi-inspiracion__card--bio p strong.highlight {
+    color: #fff;
 }
