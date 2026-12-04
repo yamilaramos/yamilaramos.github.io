@@ -1170,7 +1170,7 @@
 #inspiracion .sobre-mi-inspiracion__card--experience li,
 #inspiracion .sobre-mi-inspiracion__card--experience p {
     margin: 0;
-    color: rgb(0 0 0 / 76%);
+    color: #000;
     font: 400 clamp(11px, 0.76vw, 13px)/1.18 "Outfit", sans-serif;
     text-shadow: none;
 }
