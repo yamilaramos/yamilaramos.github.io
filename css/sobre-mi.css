@@ -2108,5 +2108,5 @@ sobre-mi-pestanas .gap{
 /* Usar en los detalles de Formación el mismo gris que en Experiencia. */
 #inspiracion .sobre-mi-inspiracion__card--education li span,
 #inspiracion .sobre-mi-inspiracion__card--education p span {
-    color: rgb(0 0 0 / 58%);
+    color: #6b6b6b;
 }
