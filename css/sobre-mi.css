@@ -1807,3 +1807,21 @@
     color: #000;
     text-shadow: none;
 }
+
+
+/* Mostrar decor-line en los dos títulos de Formación también en escritorio. */
+#inspiracion .sobre-mi-inspiracion__card--education h3.decor-line {
+    position: relative;
+    display: inline-block;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--education h3.decor-line::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 20%;
+    height: 2px;
+    background: var(--yellow);
+    border-radius: 10px;
+}
