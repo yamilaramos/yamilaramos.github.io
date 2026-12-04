@@ -68,6 +68,17 @@ const items = [
   },
 ];
 
+// Precarga los iconos para que el cambio de certificación no espere la descarga.
+const logosCertificacionPrecargados = new Map();
+items.flatMap(item => item.logos.map(logo => logo.src))
+  .filter((src, index, sources) => sources.indexOf(src) === index)
+  .forEach(src => {
+    const imagen = new Image();
+    imagen.decoding = "async";
+    imagen.src = src;
+    logosCertificacionPrecargados.set(src, imagen);
+  });
+
 let activo = 0;
 
 const pista = document.getElementById("pista");
@@ -181,7 +192,7 @@ function render() {
     certDescripcion.classList.remove("cert-fade");
     certLogos.classList.remove("cert-fade");
 
-  }, 180);
+  }, 60);
 
 }
 
