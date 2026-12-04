@@ -1979,7 +1979,7 @@
 }
 
 #inspiracion .sobre-mi-inspiracion__card--bio {
-    padding-block: 0;
+    padding-block: clamp(7px, 0.675vw, 11px);
 }
 
 #inspiracion .sobre-mi-inspiracion__card--education,
