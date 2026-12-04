@@ -2108,3 +2108,10 @@ sobre-mi-pestanas .gap{
 #inspiracion .sobre-mi-inspiracion__card--resources .outgoing-link {
     filter: drop-shadow(0 0 0.45px rgba(0, 0, 0, 0.28));
 }
+
+
+/* Usar en los detalles de Formación el mismo gris que en Experiencia. */
+#inspiracion .sobre-mi-inspiracion__card--education li span,
+#inspiracion .sobre-mi-inspiracion__card--education p span {
+    color: rgb(0 0 0 / 58%);
+}
