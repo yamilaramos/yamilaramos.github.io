@@ -1137,7 +1137,6 @@
     color: #fff;
     font: 600 clamp(36px, 2.35vw, 45px)/0.96 "Outfit", serif;
     letter-spacing: -0.045em;
-    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.82);
 }
 
 #inspiracion #sobre-mi-inspiracion-titulo span {
