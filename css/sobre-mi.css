@@ -1708,3 +1708,14 @@
 #inspiracion .sobre-mi-inspiracion__cards .sobre-mi-inspiracion__card--bio p * {
     text-shadow: none;
 }
+
+
+/* Quitar la sombra de los títulos y textos de Formación y Complementario. */
+#inspiracion .sobre-mi-inspiracion__cards .sobre-mi-inspiracion__card--education h3,
+#inspiracion .sobre-mi-inspiracion__cards .sobre-mi-inspiracion__card--education h3 *,
+#inspiracion .sobre-mi-inspiracion__cards .sobre-mi-inspiracion__card--education li,
+#inspiracion .sobre-mi-inspiracion__cards .sobre-mi-inspiracion__card--education li *,
+#inspiracion .sobre-mi-inspiracion__cards .sobre-mi-inspiracion__card--education p,
+#inspiracion .sobre-mi-inspiracion__cards .sobre-mi-inspiracion__card--education p * {
+    text-shadow: none;
+}
