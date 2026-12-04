@@ -1986,3 +1986,13 @@
 #inspiracion .sobre-mi-inspiracion__card--experience {
     padding-block: 0;
 }
+
+@media screen and (min-width: 769px) {
+    #inspiracion .sobre-mi-inspiracion__cards {
+        align-content: center;
+    }
+}
+
+#inspiracion .sobre-mi-inspiracion__card--resources {
+    align-self: end;
+}
