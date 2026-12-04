@@ -1141,7 +1141,6 @@
 
 #inspiracion #sobre-mi-inspiracion-titulo span {
     font: 700 clamp(36px, 2.35vw, 45px)/0.96 "Playfair Display", serif; 
-    color: #fff;
 }
 #inspiracion .sobre-mi-inspiracion__card--resources { grid-area: resources; }
 
