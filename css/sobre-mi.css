@@ -1901,7 +1901,7 @@
     position: absolute;
     top: 0.5em;
     bottom: 0.5em;
-    left: 2px;
+    left: 3.5px;
     width: 1px;
     border-radius: 999px;
     background: #000;
@@ -1914,11 +1914,16 @@
 #inspiracion .sobre-mi-inspiracion__card--experience .sobre-mi-inspiracion__timeline li::before {
     content: "";
     position: absolute;
-    top: 0.48em;
+    z-index: 1;
+    top: 0.42em;
     left: -18px;
-    width: 5px;
-    height: 5px;
-    border: 0;
+    width: 8px;
+    height: 8px;
+    min-width: 8px;
+    min-height: 8px;
+    aspect-ratio: 1 / 1;
+    box-sizing: border-box;
+    border: 1px solid var(--cream);
     border-radius: 50%;
     background: #000;
 }
