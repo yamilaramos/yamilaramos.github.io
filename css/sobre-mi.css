@@ -2110,3 +2110,13 @@ sobre-mi-pestanas .gap{
 #inspiracion .sobre-mi-inspiracion__card--education p span {
     color: #d3d3d3;
 }
+
+
+/* Cofolios y UX Portfolio Guide comparten la primera fila de Recursos. */
+#inspiracion .sobre-mi-inspiracion__card--resources ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+#inspiracion .sobre-mi-inspiracion__card--resources li:nth-child(n + 3) {
+    grid-column: 1 / -1;
+}
