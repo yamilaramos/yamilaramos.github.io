@@ -1915,8 +1915,8 @@
     position: absolute;
     top: 0.5em;
     bottom: 0.5em;
-    left: 3px;
-    width: 2px;
+    left: 3.5px;
+    width: 1px;
     border-radius: 999px;
     background: #000;
 }
@@ -1930,11 +1930,11 @@
     position: absolute;
     z-index: 1;
     top: 0.42em;
-    left: -17px;
-    width: 6px;
-    height: 6px;
-    min-width: 6px;
-    min-height: 6px;
+    left: -18px;
+    width: 8px;
+    height: 8px;
+    min-width: 8px;
+    min-height: 8px;
     aspect-ratio: 1 / 1;
     box-sizing: border-box;
     border: 1px solid var(--cream);
