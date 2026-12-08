@@ -2013,3 +2013,253 @@
         padding-block: 7px;
     }
 }
+
+
+/* Tarjeta de reproducción actual de Spotify, ubicada sobre Recursos. */
+#inspiracion .sobre-mi-inspiracion__card--spotify {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-width: 0;
+    min-height: clamp(178px, 21vh, 220px);
+    padding: clamp(15px, 1.25vw, 20px);
+    overflow: hidden;
+    isolation: isolate;
+    border: 1px solid rgba(255, 255, 255, 0.58);
+    border-radius: clamp(22px, 1.8vw, 30px);
+    color: #fff;
+    background: linear-gradient(135deg, rgba(226, 202, 176, 0.96), rgba(129, 83, 54, 0.9) 58%, rgba(70, 43, 30, 0.96));
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.34);
+}
+
+#inspiracion .sobre-mi-inspiracion__spotify-backdrop {
+    position: absolute;
+    z-index: -2;
+    inset: -18px;
+    overflow: hidden;
+    opacity: 0;
+    transition: opacity 400ms ease;
+}
+
+#inspiracion .sobre-mi-inspiracion__spotify-backdrop img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: blur(24px) saturate(0.82);
+    transform: scale(1.12);
+}
+
+#inspiracion .sobre-mi-inspiracion__card--spotify.is-playing .sobre-mi-inspiracion__spotify-backdrop {
+    opacity: 0.7;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--spotify::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    background: linear-gradient(115deg, rgba(74, 45, 30, 0.6), rgba(44, 30, 23, 0.7));
+    pointer-events: none;
+}
+
+#inspiracion .sobre-mi-inspiracion__spotify-topline,
+#inspiracion .sobre-mi-inspiracion__spotify-body,
+#inspiracion .sobre-mi-inspiracion__spotify-link {
+    position: relative;
+    z-index: 1;
+}
+
+#inspiracion .sobre-mi-inspiracion__spotify-topline {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+#inspiracion .sobre-mi-inspiracion__spotify-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+    color: #fff;
+    font: 600 clamp(14px, 1vw, 16px)/1.2 "Outfit", sans-serif;
+}
+
+#inspiracion .sobre-mi-inspiracion__spotify-dot {
+    flex: 0 0 8px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #a9a49c;
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.12);
+}
+
+#inspiracion .sobre-mi-inspiracion__card--spotify.is-playing .sobre-mi-inspiracion__spotify-dot {
+    background: #8ee6a2;
+    box-shadow: 0 0 0 3px rgba(142, 230, 162, 0.2), 0 0 14px rgba(142, 230, 162, 0.58);
+}
+
+#inspiracion .sobre-mi-inspiracion__spotify-brand {
+    color: rgba(255, 255, 255, 0.82);
+    font: 600 clamp(12px, 0.85vw, 14px)/1 "Outfit", sans-serif;
+    letter-spacing: 0.04em;
+}
+
+#inspiracion .sobre-mi-inspiracion__spotify-body {
+    display: flex;
+    align-items: center;
+    gap: clamp(12px, 1vw, 16px);
+    min-width: 0;
+    margin-block: 12px;
+}
+
+#inspiracion .sobre-mi-inspiracion__spotify-cover-shell {
+    position: relative;
+    flex: 0 0 clamp(64px, 6vw, 82px);
+    width: clamp(64px, 6vw, 82px);
+    aspect-ratio: 1;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    border-radius: 16px;
+    background: linear-gradient(145deg, rgba(255, 255, 255, 0.34), rgba(255, 255, 255, 0.08));
+    box-shadow: 0 8px 20px rgba(24, 15, 9, 0.2);
+}
+
+#inspiracion .sobre-mi-inspiracion__spotify-cover,
+#inspiracion .sobre-mi-inspiracion__spotify-placeholder {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+#inspiracion .sobre-mi-inspiracion__spotify-cover {
+    object-fit: cover;
+}
+
+#inspiracion .sobre-mi-inspiracion__spotify-placeholder {
+    display: grid;
+    place-items: center;
+    color: rgba(255, 255, 255, 0.9);
+    font: 400 36px/1 "Outfit", sans-serif;
+    background: radial-gradient(circle at 30% 25%, rgba(255, 255, 255, 0.32), transparent 42%);
+}
+
+#inspiracion .sobre-mi-inspiracion__card--spotify.is-playing .sobre-mi-inspiracion__spotify-placeholder {
+    display: none;
+}
+
+#inspiracion .sobre-mi-inspiracion__spotify-track {
+    min-width: 0;
+    flex: 1 1 auto;
+}
+
+#inspiracion .sobre-mi-inspiracion__spotify-track h4 {
+    margin: 0 0 3px;
+    overflow: hidden;
+    color: #fff;
+    font: 650 clamp(16px, 1.16vw, 19px)/1.18 "Outfit", sans-serif;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+#inspiracion .sobre-mi-inspiracion__spotify-track p {
+    margin: 0;
+    overflow: hidden;
+    color: rgba(255, 255, 255, 0.88);
+    font: 450 clamp(13px, 0.94vw, 15px)/1.3 "Outfit", sans-serif;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+#inspiracion .sobre-mi-inspiracion__spotify-track .sobre-mi-inspiracion__spotify-album {
+    color: rgba(255, 255, 255, 0.68);
+    font-size: clamp(12px, 0.82vw, 13px);
+}
+
+#inspiracion .sobre-mi-inspiracion__spotify-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    align-self: flex-start;
+    width: fit-content;
+    max-width: 100%;
+    padding: 8px 12px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 999px;
+    color: #fff;
+    background: rgba(255, 255, 255, 0.14);
+    font: 600 clamp(13px, 0.9vw, 15px)/1.1 "Outfit", sans-serif;
+    text-decoration: none;
+    backdrop-filter: blur(14px);
+    transition: color 220ms ease, background-color 220ms ease, border-color 220ms ease, transform 220ms ease;
+}
+
+#inspiracion .sobre-mi-inspiracion__spotify-link:hover,
+#inspiracion .sobre-mi-inspiracion__spotify-link:focus-visible {
+    transform: translateY(-2px);
+    border-color: rgba(255, 255, 255, 0.76);
+    color: #fff;
+    background: rgba(255, 255, 255, 0.24);
+}
+
+#inspiracion .sobre-mi-inspiracion__spotify-arrow {
+    font-size: 1.2em;
+    line-height: 0.8;
+}
+
+@media screen and (min-width: 769px) {
+    #inspiracion .sobre-mi-inspiracion__cards {
+        grid-template-rows: max-content minmax(178px, max-content) max-content;
+        grid-template-areas:
+            "intro intro intro"
+            "bio bio spotify"
+            "education experience resources";
+    }
+
+    #inspiracion .sobre-mi-inspiracion__card--spotify {
+        grid-area: spotify;
+        grid-column: 3;
+        grid-row: 2;
+        align-self: stretch;
+    }
+
+    #inspiracion .sobre-mi-inspiracion__card--resources {
+        grid-area: resources;
+        grid-column: 3;
+        grid-row: 3;
+        align-self: stretch;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    #inspiracion .sobre-mi-inspiracion__cards {
+        grid-template-rows: auto auto auto auto auto auto auto;
+        grid-template-areas:
+            "intro intro"
+            "bio bio"
+            "education education"
+            "experience experience"
+            "spotify spotify"
+            "resources resources"
+            "herramientas herramientas";
+    }
+
+    #inspiracion .sobre-mi-inspiracion__card--spotify {
+        grid-area: spotify;
+        min-height: 190px;
+    }
+
+    #inspiracion .sobre-mi-inspiracion__card--resources {
+        grid-area: resources;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #inspiracion .sobre-mi-inspiracion__spotify-backdrop,
+    #inspiracion .sobre-mi-inspiracion__spotify-link {
+        transition: none;
+    }
+}
