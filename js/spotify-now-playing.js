@@ -8,8 +8,6 @@
     const album = card.querySelector("[data-now-playing-album]");
     const cover = card.querySelector("[data-now-playing-cover]");
     const backdrop = card.querySelector("[data-now-playing-backdrop]");
-    const link = card.querySelector("[data-now-playing-link]");
-    const linkText = card.querySelector("[data-now-playing-link-text]");
     const endpoint = card.dataset.endpoint || "/data/spotify-now-playing.json";
 
     const showOffline = () => {
@@ -22,20 +20,8 @@
         backdrop.hidden = true;
         cover.removeAttribute("src");
         backdrop.removeAttribute("src");
-        link.href = "https://open.spotify.com/";
-        linkText.textContent = "Escuchar en Spotify";
     };
 
-    const safeSpotifyUrl = (value) => {
-        try {
-            const url = new URL(value);
-            return url.protocol === "https:" && url.hostname === "open.spotify.com"
-                ? url.href
-                : "https://open.spotify.com/";
-        } catch {
-            return "https://open.spotify.com/";
-        }
-    };
 
     const showTrack = (track) => {
         if (!track || !track.title || !track.coverUrl) {
@@ -53,8 +39,6 @@
         cover.alt = "Portada del álbum " + (track.album || "actual");
         cover.hidden = false;
         backdrop.hidden = false;
-        link.href = safeSpotifyUrl(track.spotifyUrl);
-        linkText.textContent = "Abrir en Spotify";
     };
 
     const refresh = async () => {
