@@ -2065,11 +2065,6 @@
 
 #inspiracion .sobre-mi-inspiracion__spotify-topline,
 #inspiracion .sobre-mi-inspiracion__spotify-body,
-#inspiracion .sobre-mi-inspiracion__spotify-link {
-    position: relative;
-    z-index: 1;
-}
-
 #inspiracion .sobre-mi-inspiracion__spotify-topline {
     display: flex;
     align-items: center;
@@ -2177,34 +2172,6 @@
     color: rgba(255, 255, 255, 0.68);
     font-size: clamp(12px, 0.82vw, 13px);
 }
-
-#inspiracion .sobre-mi-inspiracion__spotify-link {
-    display: inline-flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 14px;
-    align-self: flex-start;
-    width: fit-content;
-    max-width: 100%;
-    padding: 8px 12px;
-    border: 1px solid rgba(255, 255, 255, 0.35);
-    border-radius: 999px;
-    color: #fff;
-    background: rgba(255, 255, 255, 0.14);
-    font: 600 clamp(13px, 0.9vw, 15px)/1.1 "Outfit", sans-serif;
-    text-decoration: none;
-    backdrop-filter: blur(14px);
-    transition: color 220ms ease, background-color 220ms ease, border-color 220ms ease, transform 220ms ease;
-}
-
-#inspiracion .sobre-mi-inspiracion__spotify-link:hover,
-#inspiracion .sobre-mi-inspiracion__spotify-link:focus-visible {
-    transform: translateY(-2px);
-    border-color: rgba(255, 255, 255, 0.76);
-    color: #fff;
-    background: rgba(255, 255, 255, 0.24);
-}
-
 #inspiracion .sobre-mi-inspiracion__spotify-arrow {
     font-size: 1.2em;
     line-height: 0.8;
@@ -2259,9 +2226,6 @@
 
 @media (prefers-reduced-motion: reduce) {
     #inspiracion .sobre-mi-inspiracion__spotify-backdrop,
-    #inspiracion .sobre-mi-inspiracion__spotify-link {
-        transition: none;
-    }
 }
 
 
