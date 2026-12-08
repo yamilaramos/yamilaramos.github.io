@@ -2277,3 +2277,37 @@
     width: 92%;
     justify-self: center;
 }
+
+
+/* Presentación y galería en flujo continuo, sin selector de pestañas. */
+#panel-sobre-mi {
+    width: 100%;
+    height: 88vh;
+    min-height: 620px;
+}
+
+#panel-lab {
+    display: block;
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    background: var(--cream);
+}
+
+#panel-lab > .sobre-mi-galeria {
+    width: 100%;
+    min-height: 0;
+}
+
+@media screen and (max-width: 768px) {
+    #panel-sobre-mi {
+        height: auto;
+        min-height: 0;
+    }
+
+    #inspiracion {
+        height: auto;
+        min-height: 0;
+        overflow: visible;
+    }
+}
