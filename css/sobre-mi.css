@@ -2311,3 +2311,201 @@
         overflow: visible;
     }
 }
+
+
+/* Servicios de Sobre mí */
+.sobre-mi-servicios {
+    width: 100%;
+    padding: clamp(48px, 6.5vw, 96px) 0 clamp(56px, 7vw, 104px);
+    color: var(--black);
+    background: var(--cream);
+}
+
+.sobre-mi-servicios__inner {
+    width: min(90%, 1600px);
+    margin-inline: auto;
+}
+
+.sobre-mi-servicios__encabezado {
+    margin: 0 0 clamp(28px, 3.8vw, 54px);
+}
+
+.sobre-mi-servicios__encabezado h2 {
+    margin: 0;
+    color: var(--black);
+    font: 700 clamp(40px, 6vw, 84px)/0.98 "Outfit", sans-serif;
+    letter-spacing: -0.055em;
+}
+
+.sobre-mi-servicios__serif {
+    color: var(--black);
+    font-family: "Playfair Display", serif;
+    font-style: italic;
+    font-weight: 500;
+    letter-spacing: -0.045em;
+}
+
+.sobre-mi-servicios__punto {
+    color: var(--bright-yellow);
+}
+
+.sobre-mi-servicios__lista {
+    border-top: 1.5px solid rgb(0 0 0 / 48%);
+}
+
+.sobre-mi-servicios__item {
+    display: grid;
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+    align-items: center;
+    column-gap: clamp(24px, 5vw, 80px);
+    padding: clamp(18px, 2.1vw, 30px) 0;
+    border-bottom: 1.5px solid rgb(0 0 0 / 48%);
+}
+
+.sobre-mi-servicios__nombre {
+    display: flex;
+    min-width: 0;
+    align-items: center;
+    gap: clamp(14px, 1.7vw, 24px);
+}
+
+.sobre-mi-servicios__objeto {
+    display: grid;
+    flex: 0 0 clamp(48px, 5.1vw, 70px);
+    place-items: center;
+    width: clamp(48px, 5.1vw, 70px);
+    height: clamp(48px, 5.1vw, 70px);
+}
+
+.sobre-mi-servicios__objeto img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    filter: drop-shadow(0 5px 5px rgb(0 0 0 / 12%));
+    transition: transform 260ms cubic-bezier(0.2, 0.7, 0.25, 1);
+}
+
+.sobre-mi-servicios__item h3 {
+    margin: 0;
+    color: var(--black);
+    font: 600 clamp(23px, 2.2vw, 32px)/1.15 "Outfit", sans-serif;
+    letter-spacing: -0.035em;
+    transition: color 180ms ease;
+}
+
+.sobre-mi-servicios__item > p {
+    margin: 0;
+    color: rgb(0 0 0 / 72%);
+    font: 400 clamp(17px, 1.27vw, 21px)/1.45 "Outfit", sans-serif;
+}
+
+.sobre-mi-servicios__item:hover h3 {
+    color: var(--yellow);
+}
+
+.sobre-mi-servicios__item:hover .sobre-mi-servicios__objeto img {
+    transform: rotate(-4deg) scale(1.06);
+}
+
+.sobre-mi-servicios__cierre {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding-top: clamp(20px, 2.3vw, 32px);
+}
+
+.sobre-mi-servicios__cierre p {
+    margin: 0;
+    color: var(--black);
+    font: italic 500 clamp(27px, 3.2vw, 44px)/1.05 "Playfair Display", serif;
+}
+
+.sobre-mi-servicios__cierre a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    min-height: 48px;
+    padding: 11px 20px;
+    border: 1.5px solid var(--black);
+    border-radius: 999px;
+    color: var(--black);
+    background: var(--yellow);
+    font: 600 clamp(15px, 1vw, 18px)/1.1 "Outfit", sans-serif;
+    text-decoration: none;
+    transition: transform 180ms ease, color 180ms ease, background-color 180ms ease, gap 180ms ease;
+}
+
+.sobre-mi-servicios__cierre a:hover,
+.sobre-mi-servicios__cierre a:focus-visible {
+    gap: 16px;
+    color: var(--black);
+    background: var(--bright-yellow);
+    transform: translateY(-2px);
+}
+
+.sobre-mi-servicios__cierre a:focus-visible {
+    outline: 2px solid var(--black);
+    outline-offset: 3px;
+}
+
+@media screen and (max-width: 680px) {
+    .sobre-mi-servicios {
+        padding: 48px 0 60px;
+    }
+
+    .sobre-mi-servicios__encabezado {
+        margin-bottom: 22px;
+    }
+
+    .sobre-mi-servicios__encabezado h2 {
+        max-width: 12ch;
+        font-size: clamp(38px, 10vw, 56px);
+    }
+
+    .sobre-mi-servicios__item {
+        grid-template-columns: minmax(0, 1fr);
+        row-gap: 10px;
+        padding: 18px 0;
+    }
+
+    .sobre-mi-servicios__nombre {
+        gap: 13px;
+    }
+
+    .sobre-mi-servicios__objeto {
+        flex-basis: 48px;
+        width: 48px;
+        height: 48px;
+    }
+
+    .sobre-mi-servicios__item h3 {
+        font-size: clamp(21px, 5.7vw, 26px);
+    }
+
+    .sobre-mi-servicios__item > p {
+        padding-left: 61px;
+        font-size: clamp(16px, 4.25vw, 19px);
+    }
+
+    .sobre-mi-servicios__cierre {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 16px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .sobre-mi-servicios__objeto img,
+    .sobre-mi-servicios__item h3,
+    .sobre-mi-servicios__cierre a {
+        transition: none;
+    }
+
+    .sobre-mi-servicios__item:hover .sobre-mi-servicios__objeto img,
+    .sobre-mi-servicios__cierre a:hover {
+        transform: none;
+    }
+}
