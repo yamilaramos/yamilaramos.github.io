@@ -2509,3 +2509,15 @@
         transform: none;
     }
 }
+
+
+/* Mantener la galería alineada al ancho común del contenido. */
+#panel-lab > .sobre-mi-galeria {
+    width: min(90%, 1600px);
+    margin-inline: auto;
+}
+
+#panel-lab .sobre-mi-galeria__encabezado,
+#panel-lab .sobre-mi-galeria__wrap {
+    width: 100%;
+}
