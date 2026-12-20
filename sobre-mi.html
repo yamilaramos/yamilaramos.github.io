@@ -13,7 +13,7 @@
     <meta property="og:type" content="website">
     <link rel="stylesheet" href="./css/portafolio.css?v=highlight-delays-about-20261220">
     <link rel="stylesheet" href="./css/mobile.css?v=sobre-mi-process-page-20261120">
-    <link rel="stylesheet" href="./css/sobre-mi.css?v=services-index-carousel-20261228">
+    <link rel="stylesheet" href="./css/sobre-mi.css?v=services-yellow-bands-20261229">
     <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-v4-16x16.png?v=yr-favicon-v7-restored-20261220">
     <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-v4-32x32.png?v=yr-favicon-v7-restored-20261220">
     <link rel="icon" type="image/png" sizes="48x48" href="/img/favicon-v4-48x48.png?v=yr-favicon-v7-restored-20261220">
@@ -211,48 +211,59 @@
             </section>
 
             <section class="sobre-mi-servicios sectionCert" id="servicios" aria-labelledby="sobre-mi-servicios-titulo">
-                <div class="contenedorCert d-flex sobre-mi-servicios__inner w-80">
-                    <article class="d-flex align-items-center sobre-mi-servicios__layout">
-                        <div class="t-cert w-45 d-flex flex-direction-column m-auto c-black sobre-mi-servicios__copy">
-                            <h2 id="sobre-mi-servicios-titulo" class="tituloCertificaciones">¿Qué puedo hacer por vos<span class="punto-mobile">.</span></h2>
-                            <p id="servicios-descripcion" aria-live="polite">Diseño flujos, interfaces y prototipos que hacen cada interacción más clara y fácil de usar.</p>
-                            <div class="d-flex logosCert sobre-mi-servicios__selectores" role="group" aria-label="Elegir servicio">
-                                <button class="sobre-mi-servicios__selector is-active" type="button" data-servicio-select="0" aria-label="Diseño UX/UI" aria-pressed="true"><img src="/img/tableta.png" alt=""></button>
-                                <button class="sobre-mi-servicios__selector" type="button" data-servicio-select="1" aria-label="Desarrollo web" aria-pressed="false"><img src="/img/laptop.png" alt=""></button>
-                                <button class="sobre-mi-servicios__selector" type="button" data-servicio-select="2" aria-label="Dirección creativa" aria-pressed="false"><img src="/img/libreta.png" alt=""></button>
-                                <button class="sobre-mi-servicios__selector" type="button" data-servicio-select="3" aria-label="Contenido visual" aria-pressed="false"><img src="/img/camara.png" alt=""></button>
+                <div class="contenedorCert sobre-mi-servicios__inner">
+                    <div class="sobre-mi-servicios__contenido">
+                    <div class="sobre-mi-servicios__encabezado">
+                        <h2 id="sobre-mi-servicios-titulo">¿Qué puedo hacer por vos?</h2>
+                    </div>
+
+                    <div class="sobre-mi-servicios__lista">
+                        <article class="sobre-mi-servicios__item">
+                            <div class="sobre-mi-servicios__nombre">
+                                <span class="sobre-mi-servicios__objeto" aria-hidden="true"><img src="/img/tableta.png" alt="" loading="lazy"></span>
+                                <h3>Diseño UX/UI</h3>
                             </div>
-                            <div class="flechas d-flex sobre-mi-servicios__flechas">
-                                <button class="btnCert" id="servicioPrev" type="button" aria-label="Servicio anterior">
-                                    <svg class="flecha-dinamica" viewBox="0 0 32 32" aria-hidden="true"><path d="M10 9a1 1 0 0 1 0 1.42l-4.6 4.6h23.54a1 1 0 1 1 0 2H5.42l4.6 4.57A1 1 0 0 1 8.6 23l-6.36-6.36a.88.88 0 0 1 0-1.27L8.6 9A1 1 0 0 1 10 9Z" fill="currentColor"/></svg>
-                                </button>
-                                <button class="btnCert" id="servicioNext" type="button" aria-label="Servicio siguiente">
-                                    <svg class="flecha-dinamica" viewBox="0 0 32 32" aria-hidden="true"><path d="M22 9a1 1 0 0 0 0 1.42l4.6 4.6H3.06a1 1 0 1 0 0 2h23.52L22 21.59A1 1 0 0 0 22 23a1 1 0 0 0 1.41 0l6.36-6.36a.88.88 0 0 0 0-1.27L23.42 9A1 1 0 0 0 22 9Z" fill="currentColor"/></svg>
-                                </button>
+                            <p>Diseño flujos, interfaces y prototipos que hacen cada interacción más clara y fácil de usar.</p>
+                        </article>
+
+                        <article class="sobre-mi-servicios__item">
+                            <div class="sobre-mi-servicios__nombre">
+                                <span class="sobre-mi-servicios__objeto" aria-hidden="true"><img src="/img/laptop.png" alt="" loading="lazy"></span>
+                                <h3>Desarrollo web</h3>
                             </div>
-                            <div class="sobre-mi-servicios__cierre">
-                                <p>… y más</p>
-                                <a class="btn-hero d-flex c-white dec-none w-fit" href="#contacto">Contáctame
-                                    <svg class="flecha-dinamica" style="margin-top: 2px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" aria-hidden="true">
-                                        <path d="M22 9a1 1 0 0 0 0 1.42l4.6 4.6H3.06a1 1 0 1 0 0 2h23.52L22 21.59A1 1 0 0 0 22 23a1 1 0 0 0 1.41 0l6.36-6.36a.88.88 0 0 0 0-1.27L23.42 9A1 1 0 0 0 22 9Z" fill="currentColor"/>
-                                    </svg>
-                                </a>
+                            <p>Desarrollo sitios responsive que combinan claridad visual, accesibilidad y atención al detalle.</p>
+                        </article>
+
+                        <article class="sobre-mi-servicios__item">
+                            <div class="sobre-mi-servicios__nombre">
+                                <span class="sobre-mi-servicios__objeto" aria-hidden="true"><img src="/img/libreta.png" alt="" loading="lazy"></span>
+                                <h3>Dirección creativa</h3>
                             </div>
-                        </div>
-                        <div class="carrusel w-55 d-flex jcontent-center sobre-mi-servicios__carrusel">
-                            <div class="pista sobre-mi-servicios__pista" id="servicios-pista" role="group" aria-label="Servicios disponibles">
-                                <div class="slide servicio-slide activo" data-servicio-slide="0" aria-hidden="false"><img src="/img/tableta.png" alt="Ilustración de una tableta de diseño" loading="lazy"></div>
-                                <div class="slide servicio-slide next-1" data-servicio-slide="1" aria-hidden="true"><img src="/img/laptop.png" alt="Ilustración de una computadora portátil" loading="lazy"></div>
-                                <div class="slide servicio-slide oculto" data-servicio-slide="2" aria-hidden="true"><img src="/img/libreta.png" alt="Ilustración de una libreta creativa" loading="lazy"></div>
-                                <div class="slide servicio-slide oculto" data-servicio-slide="3" aria-hidden="true"><img src="/img/camara.png" alt="Ilustración de una cámara" loading="lazy"></div>
+                            <p>Defino el lenguaje visual de cada proyecto y cuido que el concepto se sostenga en cada pieza.</p>
+                        </article>
+
+                        <article class="sobre-mi-servicios__item">
+                            <div class="sobre-mi-servicios__nombre">
+                                <span class="sobre-mi-servicios__objeto" aria-hidden="true"><img src="/img/camara.png" alt="" loading="lazy"></span>
+                                <h3>Contenido visual</h3>
                             </div>
-                            <p class="caption sobre-mi-servicios__caption" id="servicios-caption" aria-live="polite">Diseño UX/UI — 01 / 04</p>
-                        </div>
-                    </article>
+                            <p>Creo piezas gráficas para redes y comunicación digital, alineadas con la identidad de cada marca.</p>
+                        </article>
+                    </div>
+
+                    <div class="sobre-mi-servicios__cierre">
+                        <p>… y más</p>
+                        <a class="btn-hero d-flex c-white dec-none w-fit" href="#contacto">Contáctame
+                            <svg class="flecha-dinamica" style="margin-top: 2px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" aria-hidden="true">
+                                <path d="M22 9a1 1 0 0 0 0 1.42l4.6 4.6H3.06a1 1 0 1 0 0 2h23.52L22 21.59A1 1 0 0 0 22 23a1 1 0 0 0 1.41 0l6.36-6.36a.88.88 0 0 0 0-1.27L23.42 9A1 1 0 0 0 22 9Z" fill="currentColor"/>
+                            </svg>
+                        </a>
+                    </div>
+                    </div>
                 </div>
             </section>
-
-            <section id="panel-lab" class="sobre-mi-galeria-pagina border-top-black h-100vh" aria-label="Galería personal">
+            
+<section id="panel-lab" class="sobre-mi-galeria-pagina border-top-black h-100vh" aria-label="Galería personal">
                 
 <section class="sobre-mi-galeria w-90 m-auto" id="galeria" aria-labelledby="galeria-titulo">
                 <div class="sobre-mi-galeria__encabezado">
@@ -378,7 +389,6 @@
     
     <script src="/js/spotify-now-playing.js?v=spotify-card-no-button-20261208" defer></script>
     <script src="/js/sobre-mi-galeria.js?v=horizontal-carousel-20261220" defer></script>
-        <script src="/js/sobre-mi-servicios.js?v=services-index-carousel-20261228" defer></script>
     </body>
 </html>
 
