@@ -587,7 +587,7 @@ button:hover { color: var(--black); transition: ease;}
         saturate(1)
         brightness(1);
 
-    opacity: 1;;
+    opacity: 1;
     z-index: 4;
     pointer-events: none;
 }
@@ -604,7 +604,7 @@ button:hover { color: var(--black); transition: ease;}
         saturate(1)
         brightness(1);
 
-    opacity: 1;;
+    opacity: 1;
     z-index: 4;
     pointer-events: none;
 }
