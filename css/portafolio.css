@@ -246,6 +246,11 @@
     background: transparent;
 }
 
+.hero-collage__card--left img {
+    top: 0;
+    height: calc(100% - clamp(30px, 2.6vw, 38px));
+}
+
 .hero-collage__card--bottom img {
     top: 0;
     height: calc(100% - clamp(30px, 2.6vw, 38px));
