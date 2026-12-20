@@ -4476,7 +4476,7 @@ header.scrolled.scroll-hidden {
 
 /* Fotografía de la card PUMM. */
 #reconocimiento .recognition-background--pumm {
-    background-image: url("/img/pumm-pitch.jpg");
+    background-image: url("/img/pumm-pitch-hq.jpg");
     background-position: left center;
 }
 
