@@ -3358,6 +3358,7 @@ footer p{
     width: 3.2px;
     background: var(--cream);
     content: "";
+    opacity: 0.9;
     transform: translateX(-50%);
 }
 
