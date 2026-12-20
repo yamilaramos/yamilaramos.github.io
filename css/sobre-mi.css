@@ -3050,3 +3050,31 @@ $190%;
 .sobre-mi-servicios__item h3 {
     font-size: clamp(22.5px, 1.47vw, 28.125px);
 }
+
+/* Pastilla de herramientas de diseño debajo de la presentación. */
+#inspiracion .sobre-mi-inspiracion__herramientas {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: clamp(8px, 0.8vw, 12px);
+    width: fit-content;
+    max-width: 100%;
+    margin-top: clamp(14px, 1.2vw, 20px);
+    padding: clamp(8px, 0.7vw, 11px) clamp(12px, 1vw, 16px);
+    border: 1px solid rgb(255 255 255 / 28%);
+    border-radius: 999px;
+    background: rgb(254 250 246 / 16%);
+    box-shadow:
+        0 10px 30px rgb(0 0 0 / 12%),
+        inset 0 1px 1px rgb(255 255 255 / 35%);
+    -webkit-backdrop-filter: blur(16px);
+    backdrop-filter: blur(16px);
+}
+
+#inspiracion .sobre-mi-inspiracion__herramientas img {
+    display: block;
+    flex: 0 0 auto;
+    width: clamp(24px, 2.1vw, 32px);
+    height: clamp(24px, 2.1vw, 32px);
+    object-fit: contain;
+}
