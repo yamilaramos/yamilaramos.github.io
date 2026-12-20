@@ -2837,3 +2837,28 @@ $190%;
 #inspiracion .sobre-mi-inspiracion__card--resources li {
     justify-content: flex-start;
 }
+
+
+/* Ajustar el ancho de Recursos a su contenido y anclarlo a la derecha. */
+#inspiracion .sobre-mi-inspiracion__card--resources {
+    box-sizing: border-box;
+    width: fit-content;
+    max-width: 100%;
+    justify-self: end;
+    margin-left: auto;
+    margin-right: 0;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--resources h3,
+#inspiracion .sobre-mi-inspiracion__card--resources ul {
+    width: 100%;
+    text-align: left;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--resources ul {
+    justify-content: flex-start;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--resources li {
+    justify-content: flex-start;
+}
