@@ -4556,4 +4556,5 @@ header.scrolled.scroll-hidden {
     background-size: 100% auto;
     transform: translate3d(0, var(--parallax-y, 0px), 0);
     transform-origin: right top;
+    filter: contrast(1.18) saturate(1.05);
 }
