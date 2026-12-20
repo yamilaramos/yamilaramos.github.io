@@ -2646,3 +2646,34 @@
     order: 1;
     flex-shrink: 0;
 }
+
+
+/* El nombre y la tarjeta de música comparten el inicio de la composición. */
+@media screen and (min-width: 769px) {
+    #inspiracion .sobre-mi-inspiracion__cards {
+        grid-template-areas:
+            "intro intro spotify"
+            "bio bio resources"
+            "education experience resources";
+    }
+
+    #inspiracion .sobre-mi-inspiracion__card--intro {
+        justify-content: flex-start;
+    }
+
+    #inspiracion .sobre-mi-inspiracion__card--spotify {
+        grid-area: spotify;
+        grid-column: 3;
+        grid-row: 1;
+        align-self: start;
+        margin-top: clamp(14px, 1.35vw, 22px);
+        z-index: 2;
+    }
+
+    #inspiracion .sobre-mi-inspiracion__card--resources {
+        grid-area: resources;
+        grid-column: 3;
+        grid-row: 2 / span 2;
+        align-self: stretch;
+    }
+}
