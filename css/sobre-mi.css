@@ -3085,12 +3085,13 @@ $190%;
     background: var(--yellow);
 }
 
-/* Alinear el inicio de la tarjeta de música con el título de Sobre mí. */
+/* Desplazar visualmente solo la tarjeta de música hacia el título, sin alterar el layout del texto. */
 @media (min-width: 769px) {
     #inspiracion .sobre-mi-inspiracion__card--spotify {
         grid-column: 3;
-        grid-row: 1;
-        align-self: start;
-        margin-top: calc(8% + clamp(14px, 1.35vw, 22px));
+        grid-row: 2;
+        align-self: stretch;
+        margin-top: 0;
+        transform: translateY(-clamp(88px, 15vh, 110px));
     }
 }
