@@ -2715,7 +2715,7 @@ $190%;
     position: relative;
     flex: 0 0 auto;
     height: clamp(240px, 34vh, 480px);
-    margin: 0;
+    margin: 2% 0;
     overflow: hidden;
     scroll-snap-align: start;
     border: 0;
@@ -3035,7 +3035,3 @@ $190%;
     }
 }
 
-/* Margin vertical solicitado para la galería. */
-#panel-lab > .sobre-mi-galeria {
-    margin: 2% auto;
-}
