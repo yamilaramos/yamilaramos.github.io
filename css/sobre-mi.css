@@ -3061,12 +3061,10 @@ $190%;
     max-width: 100%;
     margin-top: clamp(14px, 1.2vw, 20px);
     padding: clamp(8px, 0.7vw, 11px) clamp(12px, 1vw, 16px);
-    border: 1px solid rgb(255 255 255 / 28%);
+    border: clamp(2px, 0.15vw, 2.5px) solid var(--black);
     border-radius: 999px;
     background: rgb(254 250 246 / 16%);
-    box-shadow:
-        0 10px 30px rgb(0 0 0 / 12%),
-        inset 0 1px 1px rgb(255 255 255 / 35%);
+    box-shadow: none;
     -webkit-backdrop-filter: blur(16px);
     backdrop-filter: blur(16px);
 }
@@ -3074,9 +3072,12 @@ $190%;
 #inspiracion .sobre-mi-inspiracion__herramientas img {
     display: block;
     flex: 0 0 auto;
+    box-sizing: border-box;
     width: clamp(24px, 2.1vw, 32px);
     height: clamp(24px, 2.1vw, 32px);
     object-fit: contain;
+    border-radius: 5px;
+    background-color: var(--black);
 }
 
 /* Placeholder amarillo para las fotografías temporalmente retiradas. */
