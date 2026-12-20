@@ -2681,3 +2681,11 @@ $190%;
         margin-right: auto;
     }
 }
+
+/* Alinear a cero el padding izquierdo del contenido textual de Sobre mí. */
+#inspiracion .sobre-mi-inspiracion__card--intro,
+#inspiracion .sobre-mi-inspiracion__card--bio,
+#inspiracion .sobre-mi-inspiracion__card--education,
+#inspiracion .sobre-mi-inspiracion__card--experience {
+    padding-left: 0;
+}
