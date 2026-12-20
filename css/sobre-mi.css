@@ -2825,15 +2825,15 @@ $190%;
 }
 
 
-/* Alinear también el contenido interno de Recursos al borde derecho. */
+/* Mantener la tarjeta de Recursos a la derecha y alinear su contenido a la izquierda. */
 #inspiracion .sobre-mi-inspiracion__card--resources h3 {
-    text-align: right;
+    text-align: left;
 }
 
 #inspiracion .sobre-mi-inspiracion__card--resources ul {
-    justify-content: flex-end;
+    justify-content: flex-start;
 }
 
 #inspiracion .sobre-mi-inspiracion__card--resources li {
-    justify-content: flex-end;
+    justify-content: flex-start;
 }
