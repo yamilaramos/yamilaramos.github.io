@@ -3142,25 +3142,25 @@ $190%;
 #inspiracion .sobre-mi-inspiracion__card--bio .sobre-mi-bio-toggle {
     display: inline-grid;
     place-items: center;
-    width: clamp(26px, 1.7vw, 31px);
-    height: clamp(26px, 1.7vw, 31px);
+    width: 50px;
+    height: 48px;
     margin: 0 0 0 clamp(6px, 0.45vw, 8px);
     padding: 0;
-    border: 1px solid var(--black);
+    border: 2px solid var(--black);
     border-radius: 50%;
-    background: var(--black);
+    background: var(--grad-yellow);
     color: #fff !important;
     box-shadow: none;
-    font: 500 clamp(19px, 1.25vw, 23px)/1 "Outfit", sans-serif;
+    font: 500 30px/1 "Outfit", sans-serif;
     text-shadow: none !important;
     vertical-align: middle;
     cursor: pointer;
-    transition: transform 180ms ease, background-color 180ms ease;
+    transition: transform 180ms ease, color 180ms ease;
 }
 
 #inspiracion .sobre-mi-inspiracion__card--bio .sobre-mi-bio-toggle:hover {
-    background: #252525;
-    transform: scale(1.06);
+    color: var(--black) !important;
+    transform: scale(1.05);
 }
 
 #inspiracion .sobre-mi-inspiracion__card--bio .sobre-mi-bio-toggle:focus-visible {
