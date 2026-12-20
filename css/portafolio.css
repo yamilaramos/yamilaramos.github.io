@@ -4466,3 +4466,10 @@ header.scrolled.scroll-hidden {
 #inicio .contenedorInicio > .titulo-text .titulo-text__nombre {
     font-style: normal;
 }
+
+
+/* Fotografía de la card PUMM. */
+#reconocimiento .recognition-background--pumm {
+    background-image: url("/img/pumm-pitch.jpg");
+    background-position: center 45%;
+}

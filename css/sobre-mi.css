@@ -2659,5 +2659,13 @@
 
 /* Margen superior del título principal de Sobre mí. */
 #inspiracion #sobre-mi-inspiracion-titulo {
-    margin-top: 15%;
+    margin-top: 8%;
+}
+
+
+/* Los cargos de experiencia quedan negros, con las instituciones destacadas. */
+#inspiracion .sobre-mi-inspiracion__card--experience .sobre-mi-inspiracion__experiencia-rol {
+    color: var(--black) !important;
+    font-weight: 400;
+    text-shadow: none;
 }
