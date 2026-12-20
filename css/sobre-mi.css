@@ -3130,3 +3130,8 @@ $190%;
     margin-right: auto;
     text-align: center;
 }
+
+/* Padding vertical solicitado para la sección de galería. */
+#panel-lab > #galeria.sobre-mi-galeria {
+    padding: 5% 0;
+}
