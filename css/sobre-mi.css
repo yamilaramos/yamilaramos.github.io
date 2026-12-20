@@ -2849,3 +2849,50 @@ $190%;
 .sobre-mi-servicios__item:last-child {
     border-bottom: 0;
 }
+
+
+/* Igualar los controles de galería a los botones circulares de certificaciones. */
+#panel-lab .sobre-mi-galeria__controles {
+    gap: 10px;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    box-shadow: none;
+}
+
+#panel-lab .sobre-mi-galeria__flecha {
+    display: grid;
+    flex: 0 0 auto;
+    width: 50px;
+    height: 48px;
+    place-items: center;
+    padding: 0;
+    border: 2px solid var(--black);
+    border-radius: 50%;
+    color: white;
+    background: var(--grad-yellow);
+}
+
+#panel-lab .sobre-mi-galeria__flecha svg {
+    display: block;
+    width: 26px;
+    height: 26px;
+    margin: auto;
+}
+
+#panel-lab .sobre-mi-galeria__flecha:hover:not(:disabled) {
+    color: white;
+    background: var(--grad-yellow);
+}
+
+#panel-lab .sobre-mi-galeria__flecha:active:not(:disabled) {
+    transform: scale(0.94);
+}
+
+#panel-lab .sobre-mi-galeria__flecha:disabled {
+    opacity: 0.35;
+    cursor: default;
+}
