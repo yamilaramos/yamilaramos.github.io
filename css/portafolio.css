@@ -4492,7 +4492,8 @@ header.scrolled.scroll-hidden {
 
 /* Oscurecer un poco más las imágenes y retirar la capa al pasar el cursor. */
 #reconocimiento .recognition-background--pumm::after,
-#reconocimiento .recognition-background--code-for-good::after {
+#reconocimiento .recognition-background--code-for-good::after,
+#reconocimiento .recognition-background--main::after {
     content: "";
     position: absolute;
     z-index: 1;
@@ -4507,7 +4508,9 @@ header.scrolled.scroll-hidden {
 #reconocimiento .recognition-background--pumm:hover::after,
 #reconocimiento .recognition-background--pumm:focus-within::after,
 #reconocimiento .recognition-background--code-for-good:hover::after,
-#reconocimiento .recognition-background--code-for-good:focus-within::after {
+#reconocimiento .recognition-background--code-for-good:focus-within::after,
+#reconocimiento .recognition-background--main:hover::after,
+#reconocimiento .recognition-background--main:focus-within::after {
     opacity: 0;
 }
 
