@@ -2610,12 +2610,12 @@ $190%;
 }
 
 #inspiracion .sobre-mi-inspiracion__card--spotify .sobre-mi-inspiracion__spotify-track {
-    order: 0;
+    order: 1;
     text-align: left;
 }
 
 #inspiracion .sobre-mi-inspiracion__card--spotify .sobre-mi-inspiracion__spotify-cover-shell {
-    order: 1;
+    order: 0;
     flex-shrink: 0;
 }
 
