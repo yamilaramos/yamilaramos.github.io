@@ -2659,5 +2659,5 @@
 
 /* Margen superior del título principal de Sobre mí. */
 #inspiracion #sobre-mi-inspiracion-titulo {
-    margin-top: clamp(15px, 1.23vw, 21px);
+    margin-top: 15%;
 }
