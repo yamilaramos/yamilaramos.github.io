@@ -4549,23 +4549,34 @@ header.scrolled.scroll-hidden {
 }
 
 
-/* Enfocar la pantalla de Muestra Anual sin oscurecer la card. */
+/* Mostrar más de la foto de Muestra Anual y oscurecer solo el primer plano. */
 #reconocimiento .recognition-background--main {
     background-position: right center;
-    background-size: 120% auto;
+    background-size: 100% auto;
 }
 
 #reconocimiento .recognition-background--main::before {
     background-position: right center;
-    background-size: 120% auto;
+    background-size: 100% auto;
+    transform: translate3d(0, var(--parallax-y, 0px), 0);
     transform-origin: right top;
-    filter: brightness(0.55) contrast(1.12);
+    filter: brightness(1) contrast(1.05);
     transition: filter 300ms ease;
 }
 
 #reconocimiento .recognition-background--main::after {
-    background: transparent;
-    opacity: 0;
+    background: linear-gradient(
+        to bottom,
+        transparent 48%,
+        rgb(0 0 0 / 12%) 68%,
+        rgb(0 0 0 / 52%) 100%
+    );
+    opacity: 1;
+    transform: translate3d(0, var(--parallax-y, 0px), 0);
+}
+
+#reconocimiento .recognition-background--main > .creative-feature__intro-overlay {
+    z-index: 2;
 }
 
 #reconocimiento .recognition-background--main:hover::before,
