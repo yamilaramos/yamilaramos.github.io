@@ -3975,7 +3975,7 @@ header.scrolled.scroll-hidden {
 #reconocimiento .creative-feature__inner {
     position: relative;
     z-index: 1;
-    width: 85%;
+    width: 90%;
     max-width: none;
     margin-inline: auto;
 }
