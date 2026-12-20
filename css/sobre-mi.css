@@ -13,8 +13,6 @@
 
 .sobre-mi-paginas__contenedor {
     position: relative;
-    width: 84%;
-    max-width: none;
     min-height: 88vh;
     margin: 0 auto;
 }
