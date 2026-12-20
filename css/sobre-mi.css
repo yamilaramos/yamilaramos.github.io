@@ -2332,11 +2332,11 @@ $190%;
 }
 
 .sobre-mi-servicios__encabezado {
-    margin: 0 0 clamp(28px, 3.8vw, 54px);
+    margin: 0;
 }
 
 .sobre-mi-servicios__encabezado h2 {
-    margin: 0;
+    margin: 0 0 clamp(14px, 1.6vw, 24px);
     color: var(--black);
     font: 700 clamp(40px, 6vw, 84px)/0.98 "Outfit", sans-serif;
     letter-spacing: -0.055em;
@@ -2435,7 +2435,7 @@ $190%;
     }
 
     .sobre-mi-servicios__encabezado {
-        margin-bottom: 22px;
+        margin-bottom: 0;
     }
 
     .sobre-mi-servicios__encabezado h2 {
