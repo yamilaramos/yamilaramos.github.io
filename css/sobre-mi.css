@@ -3086,6 +3086,7 @@ $190%;
     box-sizing: border-box;
     width: clamp(24px, 2.1vw, 32px);
     height: clamp(24px, 2.1vw, 32px);
+    padding: clamp(4px, 0.35vw, 5px);
     object-fit: contain;
     border-radius: 5px;
     background-color: var(--black);
