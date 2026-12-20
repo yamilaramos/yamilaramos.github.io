@@ -2295,8 +2295,7 @@
     background: var(--cream);
 }
 
-#panel-lab > .sobre-mi-galeria {
-    width: 100%;
+$190%;
     min-height: 0;
 }
 
@@ -2514,8 +2513,7 @@
 
 
 /* Mantener la galería alineada al ancho común del contenido. */
-#panel-lab > .sobre-mi-galeria {
-    width: 100%;
+$190%;
     max-width: none;
     margin-inline: auto;
 }
@@ -2527,9 +2525,7 @@
 
 
 /* Galería estática de fotos con tarjetas de formato uniforme. */
-#panel-lab > .sobre-mi-galeria {
-    display: block;
-    width: 100%;
+$190%;
     max-width: none;
     height: auto;
     min-height: 0;
