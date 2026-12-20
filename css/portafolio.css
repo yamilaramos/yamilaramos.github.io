@@ -4521,3 +4521,10 @@ header.scrolled.scroll-hidden {
 .hero-collage__card--left img {
     object-position: top center;
 }
+
+
+/* Fotografía de fondo de Muestra Anual — Escuela Da Vinci 2026. */
+#reconocimiento .recognition-background--main {
+    background-image: url("/img/muestra-anual-da-vinci-2026.jpg");
+    background-position: center center;
+}
