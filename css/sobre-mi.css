@@ -3083,3 +3083,13 @@ $190%;
 #galeria .sobre-mi-galeria__slide {
     background: var(--yellow);
 }
+
+/* Alinear el inicio de la tarjeta de música con el título de Sobre mí. */
+@media (min-width: 769px) {
+    #inspiracion .sobre-mi-inspiracion__card--spotify {
+        grid-column: 3;
+        grid-row: 1;
+        align-self: start;
+        margin-top: clamp(14px, 1.35vw, 22px);
+    }
+}
