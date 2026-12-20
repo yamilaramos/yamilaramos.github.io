@@ -2931,3 +2931,54 @@ $190%;
         transform: translateX(clamp(12px, 1vw, 18px));
     }
 }
+
+/* Centrar el contenido de Lab y dar más altura a las fotos. */
+@media screen and (min-width: 769px) {
+    #panel-lab {
+        display: flex;
+        flex-direction: column;
+    }
+
+    #panel-lab > .sobre-mi-galeria {
+        display: flex;
+        flex: 1 1 auto;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    #panel-lab .sobre-mi-galeria__wrap,
+    #panel-lab .sobre-mi-galeria__marco {
+        flex: 0 1 auto;
+    }
+
+    #panel-lab .sobre-mi-galeria__slide {
+        height: clamp(340px, 45vh, 640px);
+    }
+}
+
+@media screen and (max-width: 768px) {
+    #panel-lab {
+        display: flex;
+        height: auto;
+        min-height: 100vh;
+        flex-direction: column;
+    }
+
+    #panel-lab > .sobre-mi-galeria {
+        display: flex;
+        flex: 1 1 auto;
+        min-height: 100vh;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    #panel-lab .sobre-mi-galeria__wrap,
+    #panel-lab .sobre-mi-galeria__marco {
+        flex: 0 1 auto;
+    }
+
+    #panel-lab .sobre-mi-galeria__slide {
+        height: clamp(280px, 68vw, 420px);
+    }
+}
+
