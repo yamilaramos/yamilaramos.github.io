@@ -4513,8 +4513,8 @@ header.scrolled.scroll-hidden {
     background: linear-gradient(
         to bottom,
         transparent 48%,
-        rgb(0 0 0 / 18%) 68%,
-        rgb(0 0 0 / 62%) 100%
+        rgb(0 0 0 / 22%) 68%,
+        rgb(0 0 0 / 68%) 100%
     );
     opacity: 1;
     transform: translate3d(0, var(--parallax-y, 0px), 0) scale(1.08);
