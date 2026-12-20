@@ -2289,7 +2289,7 @@
     height: 88vh;
     min-height: 620px;
     box-sizing: border-box;
-    border-bottom: clamp(2px, 0.15vw, 2.5px) solid var(--black);
+
 }
 
 #panel-lab {
