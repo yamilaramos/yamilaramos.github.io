@@ -4490,16 +4490,25 @@ header.scrolled.scroll-hidden {
     background-position: center center;
 }
 
-/* Oscurecer las imágenes de PUMM y Code For Good sin afectar sus textos. */
+/* Oscurecer un poco más las imágenes y retirar la capa al pasar el cursor. */
 #reconocimiento .recognition-background--pumm::after,
 #reconocimiento .recognition-background--code-for-good::after {
     content: "";
     position: absolute;
     z-index: 1;
     inset: -8% 0;
-    background: rgba(0, 0, 0, 0.40);
+    background: rgba(0, 0, 0, 0.45);
+    opacity: 1;
     transform: translate3d(0, var(--parallax-y, 0px), 0) scale(1.08);
+    transition: opacity 300ms ease;
     pointer-events: none;
+}
+
+#reconocimiento .recognition-background--pumm:hover::after,
+#reconocimiento .recognition-background--pumm:focus-within::after,
+#reconocimiento .recognition-background--code-for-good:hover::after,
+#reconocimiento .recognition-background--code-for-good:focus-within::after {
+    opacity: 0;
 }
 
 #reconocimiento .recognition-background--pumm > .creative-feature__intro-overlay,
