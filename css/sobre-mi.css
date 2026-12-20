@@ -1144,7 +1144,6 @@
     grid-area: experience;
     align-self: stretch;
     padding: clamp(12px, 1.05vw, 18px);
-    background: var(--cream);
     color: var(--black);
 }
 
