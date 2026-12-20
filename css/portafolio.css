@@ -4535,3 +4535,27 @@ header.scrolled.scroll-hidden {
 #reconocimiento .recognition-background--main::before {
     background-position: right center;
 }
+
+
+/* Fix Muestra Anual image-only darkness and crop. */
+#reconocimiento .recognition-background--main {
+    background-position: right center;
+    background-size: 115% auto;
+}
+
+#reconocimiento .recognition-background--main::before {
+    background-position: right center;
+    background-size: 115% auto;
+    filter: brightness(0.55);
+    transition: filter 300ms ease;
+}
+
+#reconocimiento .recognition-background--main::after {
+    background: transparent;
+    opacity: 0;
+}
+
+#reconocimiento .recognition-background--main:hover::before,
+#reconocimiento .recognition-background--main:focus-within::before {
+    filter: brightness(1);
+}
