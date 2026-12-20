@@ -4050,7 +4050,7 @@ header.scrolled.scroll-hidden {
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
-    filter: saturate(0.84) sepia(0.08) contrast(0.96) brightness(0.94);
+    filter: brightness(0.92);
     transform: translate3d(0, var(--parallax-y, 0px), 0) scale(1.08);
     will-change: transform;
     pointer-events: none;
