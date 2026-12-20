@@ -2823,3 +2823,17 @@ $190%;
         transform: none;
     }
 }
+
+
+/* Alinear también el contenido interno de Recursos al borde derecho. */
+#inspiracion .sobre-mi-inspiracion__card--resources h3 {
+    text-align: right;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--resources ul {
+    justify-content: flex-end;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--resources li {
+    justify-content: flex-end;
+}
