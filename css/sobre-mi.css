@@ -2928,9 +2928,9 @@ $190%;
 }
 
 
-/* Desplazar Recursos hasta la guía derecha de la tarjeta de Música. */
+/* Alinear el borde izquierdo de Recursos con la tarjeta de Música. */
 @media screen and (min-width: 769px) {
     #inspiracion .sobre-mi-inspiracion__card--resources {
-        transform: translateX(clamp(20px, 3vw, 54px));
+        transform: translateX(clamp(12px, 1vw, 18px));
     }
 }
