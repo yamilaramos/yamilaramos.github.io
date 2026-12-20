@@ -3046,3 +3046,7 @@ $190%;
     font-weight: 700;
     line-height: 1;
 }
+/* Títulos de cada servicio con el tamaño del encabezado de sección. */
+.sobre-mi-servicios__item h3 {
+    font-size: clamp(36px, 2.35vw, 45px);
+}
