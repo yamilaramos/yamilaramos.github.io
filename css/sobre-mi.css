@@ -2668,21 +2668,16 @@
     margin-top: 8%;
 }
 
-
-/* Los cargos de experiencia quedan negros, con las instituciones destacadas. */
 #inspiracion .sobre-mi-inspiracion__card--experience .sobre-mi-inspiracion__experiencia-rol {
     color: var(--black) !important;
     font-weight: 400;
     text-shadow: none;
 }
 
-/* Alinear todo el contenido de Sobre mí con las guías del header. */
 .sobre-mi-paginas__contenedor {
     box-sizing: border-box;
-    width: 91.5%;
+    width: 90%;
     max-width: none;
-    margin-left: 5.5%;
-    margin-right: 3%;
 }
 
 @media screen and (max-width: 768px) {
