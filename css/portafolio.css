@@ -4543,12 +4543,12 @@ header.scrolled.scroll-hidden {
 
 /* Enfocar la pantalla de Muestra Anual sin oscurecer la card. */
 #reconocimiento .recognition-background--main {
-    background-position: right top;
+    background-position: right center;
     background-size: 120% auto;
 }
 
 #reconocimiento .recognition-background--main::before {
-    background-position: right top;
+    background-position: right center;
     background-size: 120% auto;
     transform-origin: right top;
     filter: brightness(0.55) contrast(1.12);
