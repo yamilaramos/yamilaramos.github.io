@@ -4025,7 +4025,7 @@ header.scrolled.scroll-hidden {
 #reconocimiento .creative-feature__intro-media,
 #reconocimiento .creative-feature__item-media {
     position: relative;
-    width: 100%;
+    width: 95%;
     aspect-ratio: 1.1 / 1;
     box-sizing: border-box;
     overflow: hidden;
@@ -4035,6 +4035,7 @@ header.scrolled.scroll-hidden {
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
+    margin-inline: auto;
 }
 
 #reconocimiento .recognition-background {
