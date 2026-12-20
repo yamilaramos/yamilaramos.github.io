@@ -13,7 +13,8 @@
 
 .sobre-mi-paginas__contenedor {
     position: relative;
-    width: min(90%, 1600px);
+    width: 84%;
+    max-width: none;
     min-height: 88vh;
     margin: 0 auto;
 }
@@ -220,7 +221,8 @@
 }
 
 .sobre-mi-galeria__encabezado {
-    width: min(90%, 1500px);
+    width: 100%;
+    max-width: none;
     margin: 0 auto clamp(28px, 3vw, 46px);
 }
 
@@ -431,7 +433,7 @@
             "detalle detalle";
         align-items: start;
         gap: 18px;
-        width: 90%;
+        width: 100%;
         height: auto;
     }
 
@@ -475,7 +477,7 @@
     }
 
     .sobre-mi-galeria__encabezado {
-        width: 90%;
+        width: 100%;
         margin-bottom: 24px;
     }
 
@@ -621,7 +623,8 @@
         grid-template-rows: auto 1fr;
         align-items: center;
         gap: 0 clamp(30px, 4vw, 72px);
-        width: min(90%, 1600px);
+        width: 100%;
+        max-width: none;
         height: 100%;
     }
 
@@ -989,7 +992,8 @@
 
 /* Herramientas en una sección aparte, con el mismo ancho que su contenedor anterior. */
 #inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-herramientas {
-    width: min(90%, 1600px);
+    width: 100%;
+    max-width: none;
     margin: clamp(16px, 2.5vh, 28px) auto 0;
 }
 
@@ -1285,7 +1289,7 @@
 
 @media screen and (max-width: 560px) {
     #inspiracion .sobre-mi-inspiracion__composicion {
-        width: 90%;
+        width: 100%;
         margin: 0 auto;
     }
 
@@ -2322,7 +2326,8 @@
 }
 
 .sobre-mi-servicios__inner {
-    width: min(90%, 1600px);
+    width: 84%;
+    max-width: none;
     margin-inline: auto;
 }
 
@@ -2513,7 +2518,8 @@
 
 /* Mantener la galería alineada al ancho común del contenido. */
 #panel-lab > .sobre-mi-galeria {
-    width: min(90%, 1600px);
+    width: 100%;
+    max-width: none;
     margin-inline: auto;
 }
 
@@ -2526,7 +2532,8 @@
 /* Galería estática de fotos con tarjetas de formato uniforme. */
 #panel-lab > .sobre-mi-galeria {
     display: block;
-    width: min(90%, 1600px);
+    width: 100%;
+    max-width: none;
     height: auto;
     min-height: 0;
     margin-inline: auto;
