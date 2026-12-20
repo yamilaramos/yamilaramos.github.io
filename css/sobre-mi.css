@@ -2602,3 +2602,47 @@
         transform: none;
     }
 }
+
+
+/* Alinear y centrar el contenido de la tarjeta de música con el glass del index. */
+#inspiracion .sobre-mi-inspiracion__card--spotify {
+    justify-content: center;
+    gap: clamp(12px, 1.15vw, 18px);
+    border: clamp(1px, calc(0.38px + 0.05vw), 1.25px) solid rgba(255, 255, 255, 0.073);
+    background: rgba(0, 0, 0, 0.08);
+    -webkit-backdrop-filter: blur(clamp(14px, calc(5.37px + 0.63vw), 17.5px));
+    backdrop-filter: blur(clamp(14px, calc(5.37px + 0.63vw), 17.5px));
+    box-shadow:
+        0 clamp(8px, calc(3.07px + 0.36vw), 10px) clamp(32px, calc(12.27px + 1.44vw), 40px) rgba(0, 0, 0, 0.3),
+        inset 0 clamp(1px, calc(0.38px + 0.05vw), 1.25px) clamp(1px, calc(0.38px + 0.05vw), 1.25px) rgba(255, 255, 255, 0.2);
+}
+
+#inspiracion .sobre-mi-inspiracion__card--spotify::after {
+    background: rgba(0, 0, 0, 0.08);
+}
+
+#inspiracion .sobre-mi-inspiracion__card--spotify .sobre-mi-inspiracion__spotify-topline {
+    width: 100%;
+    justify-content: flex-start;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--spotify .sobre-mi-inspiracion__spotify-brand {
+    margin-left: auto;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--spotify .sobre-mi-inspiracion__spotify-body {
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    margin-block: 0;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--spotify .sobre-mi-inspiracion__spotify-track {
+    order: 0;
+    text-align: left;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--spotify .sobre-mi-inspiracion__spotify-cover-shell {
+    order: 1;
+    flex-shrink: 0;
+}
