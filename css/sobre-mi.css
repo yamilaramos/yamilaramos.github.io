@@ -2423,34 +2423,7 @@ $190%;
     font: italic 500 clamp(27px, 3.2vw, 44px)/1.05 "Playfair Display", serif;
 }
 
-.sobre-mi-servicios__cierre a {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 12px;
-    min-height: 48px;
-    padding: 11px 20px;
-    border: 1.5px solid var(--black);
-    border-radius: 999px;
-    color: var(--black);
-    background: var(--yellow);
-    font: 600 clamp(15px, 1vw, 18px)/1.1 "Outfit", sans-serif;
-    text-decoration: none;
-    transition: transform 180ms ease, color 180ms ease, background-color 180ms ease, gap 180ms ease;
-}
-
-.sobre-mi-servicios__cierre a:hover,
-.sobre-mi-servicios__cierre a:focus-visible {
-    gap: 16px;
-    color: var(--black);
-    background: var(--bright-yellow);
-    transform: translateY(-2px);
-}
-
-.sobre-mi-servicios__cierre a:focus-visible {
-    outline: 2px solid var(--black);
-    outline-offset: 3px;
-}
+/* El CTA usa la apariencia y la flecha dinámica globales de .btn-hero. */
 
 @media screen and (max-width: 680px) {
     .sobre-mi-servicios {
