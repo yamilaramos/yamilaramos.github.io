@@ -2902,3 +2902,9 @@ $190%;
 .sobre-mi-servicios__cierre .btn-hero {
     border-color: var(--black);
 }
+
+
+/* Tamaño solicitado para el título de servicios. */
+.sobre-mi-servicios__encabezado h2 {
+    font-size: clamp(36px, 2.35vw, 45px);
+}
