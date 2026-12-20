@@ -14,7 +14,7 @@
         targets.forEach((target) => {
             const rect = target.getBoundingClientRect();
             const range = viewportHeight / 2 + rect.height / 2;
-            const progress = Math.max(
+            let progress = Math.max(
                 -1,
                 Math.min(1, (rect.top + rect.height / 2 - viewportHeight / 2) / range)
             );
