@@ -4541,16 +4541,17 @@ header.scrolled.scroll-hidden {
 }
 
 
-/* Fix Muestra Anual image-only darkness and crop. */
+/* Enfocar la pantalla de Muestra Anual sin oscurecer la card. */
 #reconocimiento .recognition-background--main {
-    background-position: right center;
-    background-size: 115% auto;
+    background-position: right top;
+    background-size: 120% auto;
 }
 
 #reconocimiento .recognition-background--main::before {
-    background-position: right center;
-    background-size: 115% auto;
-    filter: brightness(0.55);
+    background-position: right top;
+    background-size: 120% auto;
+    transform-origin: right top;
+    filter: brightness(0.55) contrast(1.12);
     transition: filter 300ms ease;
 }
 
@@ -4561,5 +4562,5 @@ header.scrolled.scroll-hidden {
 
 #reconocimiento .recognition-background--main:hover::before,
 #reconocimiento .recognition-background--main:focus-within::before {
-    filter: brightness(1);
+    filter: brightness(1) contrast(1.05);
 }
