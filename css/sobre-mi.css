@@ -3103,3 +3103,12 @@ $190%;
     margin-left: auto;
     margin-right: auto;
 }
+
+/* Alinear Formación y Experiencia con el encabezado de Recursos. */
+@media (min-width: 769px) {
+    #inspiracion .sobre-mi-inspiracion__card--education,
+    #inspiracion .sobre-mi-inspiracion__card--experience {
+        position: relative;
+        top: clamp(8px, 0.6vw, 11px);
+    }
+}
