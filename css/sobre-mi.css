@@ -2104,6 +2104,9 @@
     width: clamp(22px, 1.6vw, 26px);
     height: clamp(22px, 1.6vw, 26px);
     color: #fff;
+    overflow: hidden;
+    border-radius: 50%;
+    background: #fff;
 }
 
 #inspiracion .sobre-mi-inspiracion__spotify-brand img {
@@ -2111,6 +2114,8 @@
     width: 100%;
     height: 100%;
     object-fit: contain;
+    border-radius: 50%;
+    background: #fff;
 }
 
 #inspiracion .sobre-mi-inspiracion__spotify-body {
