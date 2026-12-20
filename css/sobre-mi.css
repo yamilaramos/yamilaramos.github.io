@@ -2896,3 +2896,9 @@ $190%;
     opacity: 0.35;
     cursor: default;
 }
+
+
+/* Borde negro sólido para el CTA de Contáctame. */
+.sobre-mi-servicios__cierre .btn-hero {
+    border-color: var(--black);
+}
