@@ -4487,7 +4487,11 @@ header.scrolled.scroll-hidden {
 /* Fotografía de Code For Good. */
 #reconocimiento .recognition-background--code-for-good {
     background-image: url("/img/jpmorgan-code-for-good.jpg");
-    background-position: center center;
+    background-position: bottom center;
+}
+
+#reconocimiento .recognition-background--code-for-good::before {
+    background-position: bottom center;
 }
 
 /* Oscurecer un poco más las imágenes y retirar la capa al pasar el cursor. */
