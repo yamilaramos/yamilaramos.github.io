@@ -3095,3 +3095,11 @@ $190%;
         transform: translateY(-clamp(88px, 15vh, 110px));
     }
 }
+
+/* Centrar el título de la galería cuando usa m-auto. */
+#galeria-titulo.m-auto {
+    width: fit-content;
+    max-width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
