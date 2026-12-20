@@ -4497,7 +4497,7 @@ header.scrolled.scroll-hidden {
     position: absolute;
     z-index: 1;
     inset: -8% 0;
-    background: rgba(0, 0, 0, 0.30);
+    background: rgba(0, 0, 0, 0.40);
     transform: translate3d(0, var(--parallax-y, 0px), 0) scale(1.08);
     pointer-events: none;
 }
