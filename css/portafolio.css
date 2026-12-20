@@ -4473,3 +4473,9 @@ header.scrolled.scroll-hidden {
     background-image: url("/img/pumm-pitch.jpg");
     background-position: center 45%;
 }
+
+/* Fotografía de Code For Good. */
+#reconocimiento .recognition-background--code-for-good {
+    background-image: url("/img/jpmorgan-code-for-good.jpg");
+    background-position: center center;
+}
