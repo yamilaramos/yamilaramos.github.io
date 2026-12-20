@@ -3028,3 +3028,8 @@ $190%;
         width: 86%;
     }
 }
+
+/* Margin vertical solicitado para la galería. */
+#panel-lab > .sobre-mi-galeria {
+    margin: 2% auto;
+}
