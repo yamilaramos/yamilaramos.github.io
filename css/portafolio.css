@@ -249,7 +249,7 @@
 .hero-collage__card--left img {
     top: 0;
     height: calc(100% - clamp(30px, 2.6vw, 38px));
-    scale: 1.05;
+    scale: 1.15;
 }
 
 .hero-collage__card--bottom img {
