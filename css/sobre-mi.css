@@ -2651,7 +2651,7 @@
 
 /* Resaltar instituciones y mantener el reconocimiento junto al curso. */
 #inspiracion .sobre-mi-inspiracion__card--experience .sobre-mi-inspiracion__detalle-destacado {
-    color: var(--bright-yellow) !important;
+    color: var(--yellow) !important;
     font-weight: 700;
     text-shadow: none;
 }
