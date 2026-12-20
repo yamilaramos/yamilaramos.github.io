@@ -4479,3 +4479,20 @@ header.scrolled.scroll-hidden {
     background-image: url("/img/jpmorgan-code-for-good.jpg");
     background-position: center center;
 }
+
+/* Oscurecer las imágenes de PUMM y Code For Good sin afectar sus textos. */
+#reconocimiento .recognition-background--pumm::after,
+#reconocimiento .recognition-background--code-for-good::after {
+    content: "";
+    position: absolute;
+    z-index: 1;
+    inset: -8% 0;
+    background: rgba(0, 0, 0, 0.24);
+    transform: translate3d(0, var(--parallax-y, 0px), 0) scale(1.08);
+    pointer-events: none;
+}
+
+#reconocimiento .recognition-background--pumm > .creative-feature__intro-overlay,
+#reconocimiento .recognition-background--code-for-good > .creative-feature__intro-overlay {
+    z-index: 2;
+}
