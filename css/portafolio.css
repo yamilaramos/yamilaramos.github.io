@@ -4515,3 +4515,9 @@ header.scrolled.scroll-hidden {
 #reconocimiento .recognition-background--code-for-good > .creative-feature__intro-overlay {
     z-index: 2;
 }
+
+
+/* Enfocar Hydrangea desde la parte superior del encuadre. */
+.hero-collage__card--left img {
+    object-position: top center;
+}
