@@ -3090,6 +3090,6 @@ $190%;
         grid-column: 3;
         grid-row: 1;
         align-self: start;
-        margin-top: clamp(14px, 1.35vw, 22px);
+        margin-top: calc(8% + clamp(14px, 1.35vw, 22px));
     }
 }
