@@ -3070,7 +3070,17 @@ $190%;
     background: rgb(0 0 0 / 14%);
 }
 
-#inspiracion .sobre-mi-software-row img {
+#inspiracion .sobre-mi-software-row__contenedor {
+    display: flex;
+    align-items: center;
+    gap: clamp(8px, 0.8vw, 12px);
+    padding: clamp(5px, 0.45vw, 7px) clamp(10px, 0.85vw, 14px);
+    border: clamp(1.5px, 0.11vw, 2px) solid var(--black);
+    border-radius: clamp(12px, 0.92vw, 16px);
+    background: transparent;
+}
+
+#inspiracion .sobre-mi-software-row__contenedor img {
     display: block;
     flex: 0 0 auto;
     box-sizing: border-box;
