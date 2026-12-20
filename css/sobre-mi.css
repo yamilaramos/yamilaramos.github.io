@@ -3051,25 +3051,26 @@ $190%;
     font-size: clamp(22.5px, 1.47vw, 28.125px);
 }
 
-/* Pastilla de herramientas de diseño debajo de la presentación. */
-#inspiracion .sobre-mi-inspiracion__herramientas {
+/* Iconos de diseño en una fila con una línea sutil a la izquierda. */
+#inspiracion .sobre-mi-software-row {
     display: flex;
     align-items: center;
-    justify-content: flex-start;
+    justify-content: flex-end;
     gap: clamp(8px, 0.8vw, 12px);
-    width: fit-content;
+    width: 100%;
     max-width: 100%;
     margin-top: clamp(14px, 1.2vw, 20px);
-    padding: clamp(8px, 0.7vw, 11px) clamp(12px, 1vw, 16px);
-    border: clamp(2px, 0.15vw, 2.5px) solid var(--black);
-    border-radius: 999px;
-    background: rgb(254 250 246 / 16%);
-    box-shadow: none;
-    -webkit-backdrop-filter: blur(16px);
-    backdrop-filter: blur(16px);
 }
 
-#inspiracion .sobre-mi-inspiracion__herramientas img {
+#inspiracion .sobre-mi-software-row::before {
+    content: "";
+    flex: 1 1 auto;
+    min-width: clamp(24px, 3vw, 48px);
+    height: 1px;
+    background: rgb(0 0 0 / 14%);
+}
+
+#inspiracion .sobre-mi-software-row img {
     display: block;
     flex: 0 0 auto;
     box-sizing: border-box;
