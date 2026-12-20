@@ -4472,7 +4472,7 @@ header.scrolled.scroll-hidden {
 /* Fotografía de la card PUMM. */
 #reconocimiento .recognition-background--pumm {
     background-image: url("/img/pumm-pitch.jpg");
-    background-position: center 45%;
+    background-position: left center;
 }
 
 /* Fotografía de Code For Good. */
@@ -4488,7 +4488,7 @@ header.scrolled.scroll-hidden {
     position: absolute;
     z-index: 1;
     inset: -8% 0;
-    background: rgba(0, 0, 0, 0.24);
+    background: rgba(0, 0, 0, 0.30);
     transform: translate3d(0, var(--parallax-y, 0px), 0) scale(1.08);
     pointer-events: none;
 }
