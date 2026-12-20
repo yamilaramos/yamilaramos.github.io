@@ -4150,7 +4150,7 @@ header.scrolled.scroll-hidden {
 }
 
 #reconocimiento .descripcionReconocimientos .copy {
-    padding: 0 1%;
+    padding: 0;
     border-radius: 5px;
     background-color: var(--cream);
 }
@@ -4558,4 +4558,16 @@ header.scrolled.scroll-hidden {
     background-size: 100% auto;
     transform: translate3d(0, var(--parallax-y, 0px), 0);
     transform-origin: right top;
+}
+
+
+/* Alinear los bordes izquierdos de las cards con el título y el bloque editorial. */
+#reconocimiento .creative-feature__intro-media {
+    margin-left: 0;
+    margin-right: auto;
+}
+
+#reconocimiento .creative-feature__editorial-images .creative-feature__item:first-child .creative-feature__item-media {
+    margin-left: 0;
+    margin-right: auto;
 }
