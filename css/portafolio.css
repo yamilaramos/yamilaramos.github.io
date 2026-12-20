@@ -1829,6 +1829,16 @@ header.scrolled .header-cv-mobile {
         animation-delay: calc(var(--hero-presentacion-entry-delay) + 0.9s);
     }
 
+    #inspiracion .sobre-mi-inspiracion__card--bio .highlight.delay-1::before,
+    #inspiracion .sobre-mi-inspiracion__card--bio .highlight.delay-1::after {
+        animation-delay: 0.4s;
+    }
+
+    #inspiracion .sobre-mi-inspiracion__card--bio .highlight.delay-2::before,
+    #inspiracion .sobre-mi-inspiracion__card--bio .highlight.delay-2::after {
+        animation-delay: 0.9s;
+    }
+
 .animacion {
     position: relative;
     display: inline-block;
