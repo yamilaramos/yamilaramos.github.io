@@ -2835,3 +2835,17 @@ $190%;
 #inspiracion .sobre-mi-inspiracion__card--resources li {
     justify-content: flex-start;
 }
+
+
+/* Ajustes del CTA y de los bordes de los servicios. */
+.sobre-mi-servicios__cierre .btn-hero {
+    box-shadow: none;
+}
+
+.sobre-mi-servicios__lista {
+    border-top: 0;
+}
+
+.sobre-mi-servicios__item:last-child {
+    border-bottom: 0;
+}
