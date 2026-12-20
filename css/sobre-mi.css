@@ -3048,5 +3048,5 @@ $190%;
 }
 /* Títulos de cada servicio con el tamaño del encabezado de sección. */
 .sobre-mi-servicios__item h3 {
-    font-size: clamp(36px, 2.35vw, 45px);
+    font-size: clamp(22.5px, 1.47vw, 28.125px);
 }
