@@ -2908,3 +2908,21 @@ $190%;
 .sobre-mi-servicios__encabezado h2 {
     font-size: clamp(36px, 2.35vw, 45px);
 }
+
+
+/* Igualar el borde del CTA y ajustar el hover de los controles de galería. */
+.sobre-mi-servicios__cierre .btn-hero {
+    border-width: clamp(2px, 0.15vw, 2.5px);
+}
+
+#panel-lab .sobre-mi-galeria__flecha {
+    cursor: none;
+}
+
+#panel-lab .sobre-mi-galeria__flecha:hover:not(:disabled) {
+    color: var(--black);
+}
+
+#panel-lab .sobre-mi-galeria__flecha:disabled {
+    cursor: none;
+}
