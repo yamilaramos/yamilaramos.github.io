@@ -4502,7 +4502,7 @@ header.scrolled.scroll-hidden {
     background-position: bottom center;
 }
 
-/* Oscurecer un poco más las imágenes y retirar la capa al pasar el cursor. */
+/* Unificar el oscurecimiento inferior de las tres cards, sin efecto hover. */
 #reconocimiento .recognition-background--pumm::after,
 #reconocimiento .recognition-background--code-for-good::after,
 #reconocimiento .recognition-background--main::after {
@@ -4510,24 +4510,20 @@ header.scrolled.scroll-hidden {
     position: absolute;
     z-index: 1;
     inset: -8% 0;
-    background: rgba(0, 0, 0, 0.45);
+    background: linear-gradient(
+        to bottom,
+        transparent 48%,
+        rgb(0 0 0 / 18%) 68%,
+        rgb(0 0 0 / 62%) 100%
+    );
     opacity: 1;
     transform: translate3d(0, var(--parallax-y, 0px), 0) scale(1.08);
-    transition: opacity 300ms ease;
     pointer-events: none;
 }
 
-#reconocimiento .recognition-background--pumm:hover::after,
-#reconocimiento .recognition-background--pumm:focus-within::after,
-#reconocimiento .recognition-background--code-for-good:hover::after,
-#reconocimiento .recognition-background--code-for-good:focus-within::after,
-#reconocimiento .recognition-background--main:hover::after,
-#reconocimiento .recognition-background--main:focus-within::after {
-    opacity: 0;
-}
-
 #reconocimiento .recognition-background--pumm > .creative-feature__intro-overlay,
-#reconocimiento .recognition-background--code-for-good > .creative-feature__intro-overlay {
+#reconocimiento .recognition-background--code-for-good > .creative-feature__intro-overlay,
+#reconocimiento .recognition-background--main > .creative-feature__intro-overlay {
     z-index: 2;
 }
 
@@ -4549,7 +4545,7 @@ header.scrolled.scroll-hidden {
 }
 
 
-/* Mostrar más de la foto de Muestra Anual y oscurecer solo el primer plano. */
+/* Mantener el encuadre de Muestra Anual sin zoom adicional. */
 #reconocimiento .recognition-background--main {
     background-position: right center;
     background-size: 100% auto;
@@ -4560,26 +4556,4 @@ header.scrolled.scroll-hidden {
     background-size: 100% auto;
     transform: translate3d(0, var(--parallax-y, 0px), 0);
     transform-origin: right top;
-    filter: brightness(1) contrast(1.05);
-    transition: filter 300ms ease;
-}
-
-#reconocimiento .recognition-background--main::after {
-    background: linear-gradient(
-        to bottom,
-        transparent 48%,
-        rgb(0 0 0 / 12%) 68%,
-        rgb(0 0 0 / 52%) 100%
-    );
-    opacity: 1;
-    transform: translate3d(0, var(--parallax-y, 0px), 0);
-}
-
-#reconocimiento .recognition-background--main > .creative-feature__intro-overlay {
-    z-index: 2;
-}
-
-#reconocimiento .recognition-background--main:hover::before,
-#reconocimiento .recognition-background--main:focus-within::before {
-    filter: brightness(1) contrast(1.05);
 }
