@@ -4025,7 +4025,7 @@ header.scrolled.scroll-hidden {
 #reconocimiento .creative-feature__intro-media,
 #reconocimiento .creative-feature__item-media {
     position: relative;
-    width: 90%;
+    width: 92.5%;
     aspect-ratio: 1.1 / 1;
     box-sizing: border-box;
     overflow: hidden;
