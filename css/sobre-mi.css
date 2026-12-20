@@ -3078,3 +3078,8 @@ $190%;
     height: clamp(24px, 2.1vw, 32px);
     object-fit: contain;
 }
+
+/* Placeholder amarillo para las fotografías temporalmente retiradas. */
+#galeria .sobre-mi-galeria__slide {
+    background: var(--yellow);
+}
