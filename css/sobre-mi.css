@@ -3037,3 +3037,12 @@ $190%;
     }
 }
 
+/* Numeración de Servicios con el estilo del Proceso Creativo del index. */
+#servicios .sobre-mi-servicios__nombre .numero-proceso {
+    display: inline-block;
+    flex: 0 0 auto;
+    color: var(--black);
+    font-size: clamp(36px, 2.35vw, 45px);
+    font-weight: 700;
+    line-height: 1;
+}
