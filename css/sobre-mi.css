@@ -2689,3 +2689,13 @@ $190%;
 #inspiracion .sobre-mi-inspiracion__card--experience {
     padding-left: 0;
 }
+
+
+/* Alinear Música y Recursos al borde derecho del contenedor en escritorio. */
+@media screen and (min-width: 769px) {
+    #inspiracion .sobre-mi-inspiracion__card--spotify,
+    #inspiracion .sobre-mi-inspiracion__card--resources {
+        justify-self: end;
+        margin-right: 0;
+    }
+}
