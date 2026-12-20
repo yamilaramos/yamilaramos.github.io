@@ -2954,7 +2954,7 @@ $190%;
     }
 
     #panel-lab .sobre-mi-galeria__slide {
-        height: clamp(340px, 45vh, 640px);
+        height: clamp(380px, 55vh, 720px);
     }
 }
 
@@ -2980,7 +2980,7 @@ $190%;
     }
 
     #panel-lab .sobre-mi-galeria__slide {
-        height: clamp(280px, 68vw, 420px);
+        height: clamp(320px, 78vw, 500px);
     }
 }
 
