@@ -3319,3 +3319,11 @@ $190%;
         height: clamp(372px, calc(78vw + 52px), 552px);
     }
 }
+
+
+/* Igualar el peso de los títulos de Formación, Experiencia y Recursos. */
+#inspiracion .sobre-mi-inspiracion__card--education h3,
+#inspiracion .sobre-mi-inspiracion__card--experience h3,
+#inspiracion .sobre-mi-inspiracion__card--resources h3 {
+    font-weight: 600;
+}
