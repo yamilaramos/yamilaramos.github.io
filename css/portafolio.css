@@ -4579,3 +4579,19 @@ header.scrolled.scroll-hidden {
         transform: translateX(-clamp(20px, 2.2vw, 39px));
     }
 }
+
+
+/* Acercar las cards de Reconocimientos manteniendo su tamaño. */
+@media screen and (min-width: 901px) {
+    #reconocimiento .creative-feature__intro-media {
+        transform: translateX(clamp(12px, 1.1vw, 20px));
+    }
+
+    #reconocimiento .creative-feature__editorial-side {
+        transform: translateX(clamp(-20px, -1.1vw, -12px));
+    }
+
+    #reconocimiento .creative-feature__editorial-images {
+        gap: clamp(4px, 0.4vw, 7px);
+    }
+}
