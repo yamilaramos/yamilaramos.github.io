@@ -3084,11 +3084,11 @@ $190%;
     display: block;
     flex: 0 0 auto;
     box-sizing: border-box;
-    width: clamp(24px, 2.1vw, 32px);
-    height: clamp(24px, 2.1vw, 32px);
-    padding: 2px;
+    width: clamp(22.8px, 1.995vw, 30.4px);
+    height: clamp(22.8px, 1.995vw, 30.4px);
+    padding: 1.9px;
     object-fit: contain;
-    border-radius: 5px;
+    border-radius: 4.75px;
     background-color: var(--black);
 }
 
@@ -3155,12 +3155,12 @@ $190%;
     text-shadow: none !important;
     vertical-align: middle;
     cursor: pointer;
-    transition: transform 180ms ease, color 180ms ease;
+    transition: none;
 }
 
 #inspiracion .sobre-mi-inspiracion__card--bio .sobre-mi-bio-toggle:hover {
     color: var(--black) !important;
-    transform: scale(1.05);
+    transform: none;
 }
 
 #inspiracion .sobre-mi-inspiracion__card--bio .sobre-mi-bio-toggle:focus-visible {
@@ -3172,4 +3172,13 @@ $190%;
     #inspiracion .sobre-mi-inspiracion__card--bio .sobre-mi-bio-toggle {
         transition: none;
     }
+}
+
+
+#inspiracion .sobre-mi-inspiracion__card--bio .sobre-mi-bio-toggle > span {
+    color: #fff;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--bio .sobre-mi-bio-toggle:hover > span {
+    color: var(--black) !important;
 }
