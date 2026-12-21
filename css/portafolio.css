@@ -4584,7 +4584,7 @@ header.scrolled.scroll-hidden {
 /* Acercar las cards de Reconocimientos manteniendo su tamaño. */
 @media screen and (min-width: 901px) {
     #reconocimiento .creative-feature__intro-media {
-        transform: translateX(clamp(12px, 1.1vw, 20px));
+        transform: none;
     }
 
     #reconocimiento .creative-feature__editorial-side {
