@@ -4571,3 +4571,11 @@ header.scrolled.scroll-hidden {
     margin-left: 0;
     margin-right: auto;
 }
+
+
+/* Equilibra las distancias entre Muestra Anual, PUMM y Code For Good. */
+@media screen and (min-width: 901px) {
+    #reconocimiento .creative-feature__editorial-side {
+        transform: translateX(-clamp(20px, 2.2vw, 39px));
+    }
+}
