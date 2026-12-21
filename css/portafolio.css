@@ -4004,7 +4004,7 @@ header.scrolled.scroll-hidden {
     display: grid;
     width: 100%;
     grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.05fr);
-    gap: clamp(24px, 3vw, 44px);
+    gap: clamp(22.08px, 2.76vw, 40.48px);
     align-items: start;
 }
 
@@ -4081,7 +4081,7 @@ header.scrolled.scroll-hidden {
     top: clamp(-28px, -1.8vw, -20px);
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: clamp(14px, 1.5vw, 22px);
+    gap: clamp(12.88px, 1.38vw, 20.24px);
     align-items: start;
 }
 
