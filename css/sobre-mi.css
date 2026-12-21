@@ -3283,3 +3283,39 @@ $190%;
         margin-block: 0;
     }
 }
+
+
+/* Las flechas flotan sobre el carrusel; su antiguo espacio inferior pasa a las fotos. */
+@media screen and (min-width: 769px) {
+    #panel-lab .sobre-mi-galeria__marco {
+        padding: 2% 0 0;
+    }
+
+    #panel-lab .sobre-mi-galeria__controles {
+        position: absolute;
+        right: 0;
+        bottom: 5px;
+        z-index: 2;
+    }
+
+    #panel-lab .sobre-mi-galeria__slide {
+        height: min(calc(55vh + 56px), 100%);
+    }
+}
+
+@media screen and (max-width: 768px) {
+    #panel-lab .sobre-mi-galeria__marco {
+        padding: 2% 0 0;
+    }
+
+    #panel-lab .sobre-mi-galeria__controles {
+        position: absolute;
+        right: 0;
+        bottom: 5px;
+        z-index: 2;
+    }
+
+    #panel-lab .sobre-mi-galeria__slide {
+        height: clamp(372px, calc(78vw + 52px), 552px);
+    }
+}
