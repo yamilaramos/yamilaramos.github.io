@@ -3,22 +3,42 @@
     const copy = composition?.querySelector("[data-camara-texto]");
     const toggle = composition?.querySelector("[data-sobre-mi-bio-toggle]");
     const portfolioCopy = composition?.querySelector("#sobre-mi-biografia-portafolio");
+    const paragraph = copy?.closest(".sobre-mi-bio-copy");
 
-    if (!copy || !toggle || !portfolioCopy) return;
+    if (!copy || !toggle || !portfolioCopy || !paragraph) return;
 
-    const originalMarkup = copy.innerHTML;
     const portfolioMarkup = portfolioCopy.innerHTML.trim();
-    let showingPortfolio = false;
+    let isChanging = false;
 
     toggle.addEventListener("click", () => {
-        showingPortfolio = !showingPortfolio;
-        copy.innerHTML = showingPortfolio ? portfolioMarkup : originalMarkup;
-        toggle.setAttribute("aria-pressed", String(showingPortfolio));
-        toggle.setAttribute(
-            "aria-label",
-            showingPortfolio
-                ? "Volver a mi presentación profesional"
-                : "Mostrar por qué construí mi portafolio desde cero"
-        );
+        if (isChanging) return;
+        isChanging = true;
+
+        const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        const revealPortfolioCopy = () => {
+            copy.innerHTML = portfolioMarkup;
+            toggle.setAttribute("aria-pressed", "true");
+            toggle.setAttribute("aria-label", "Texto sobre la creación del portafolio mostrado");
+            toggle.setAttribute("aria-hidden", "true");
+            toggle.tabIndex = -1;
+            paragraph.classList.add("is-updated");
+            paragraph.classList.remove("is-changing");
+
+            if (prefersReducedMotion) {
+                toggle.hidden = true;
+            } else {
+                window.setTimeout(() => {
+                    toggle.hidden = true;
+                }, 360);
+            }
+        };
+
+        if (prefersReducedMotion) {
+            revealPortfolioCopy();
+            return;
+        }
+
+        paragraph.classList.add("is-changing");
+        window.setTimeout(revealPortfolioCopy, 300);
     });
 })();
