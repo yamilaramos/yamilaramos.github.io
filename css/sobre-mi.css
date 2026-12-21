@@ -1212,9 +1212,9 @@
 
 #inspiracion .sobre-mi-inspiracion__card--bio .sobre-mi-bio-copy {
     transition:
-        opacity 0.3s cubic-bezier(0.22, 1, 0.36, 1),
-        filter 0.3s cubic-bezier(0.22, 1, 0.36, 1),
-        transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+        opacity 0.18s cubic-bezier(0.22, 1, 0.36, 1),
+        filter 0.18s cubic-bezier(0.22, 1, 0.36, 1),
+        transform 0.18s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 #inspiracion .sobre-mi-inspiracion__card--bio .sobre-mi-bio-copy.is-changing {
@@ -3111,8 +3111,8 @@ $190%;
     display: block;
     flex: 0 0 auto;
     box-sizing: border-box;
-    width: clamp(22.23px, 1.945125vw, 29.64px);
-    height: clamp(22.23px, 1.945125vw, 29.64px);
+    width: clamp(22.79px, 1.994vw, 30.38px);
+    height: clamp(22.79px, 1.994vw, 30.38px);
     padding: 1.9px;
     object-fit: contain;
     border-radius: 4.75px;

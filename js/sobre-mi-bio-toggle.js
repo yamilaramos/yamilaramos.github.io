@@ -29,7 +29,7 @@
             } else {
                 window.setTimeout(() => {
                     toggle.hidden = true;
-                }, 360);
+                }, 240);
             }
         };
 
@@ -39,6 +39,6 @@
         }
 
         paragraph.classList.add("is-changing");
-        window.setTimeout(revealPortfolioCopy, 300);
+        window.setTimeout(revealPortfolioCopy, 180);
     });
 })();
