@@ -3157,12 +3157,16 @@ $190%;
     font: 500 clamp(19px, 1.25vw, 23px)/1 "Outfit", sans-serif;
     text-shadow: none !important;
     vertical-align: middle;
-    cursor: pointer;
-    transition: none;
+    cursor: none;
+    transition:
+        transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+        box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+        color 0.30s ease;
 }
 
 #inspiracion .sobre-mi-inspiracion__card--bio .sobre-mi-bio-toggle:hover {
     color: var(--black) !important;
+    cursor: none;
     transform: none;
 }
 
@@ -3180,6 +3184,7 @@ $190%;
 
 #inspiracion .sobre-mi-inspiracion__card--bio .sobre-mi-bio-toggle > span {
     color: #fff;
+    transition: color 0.30s ease;
 }
 
 #inspiracion .sobre-mi-inspiracion__card--bio .sobre-mi-bio-toggle:hover > span {
