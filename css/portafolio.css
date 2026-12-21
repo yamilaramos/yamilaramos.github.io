@@ -4596,8 +4596,3 @@ header.scrolled.scroll-hidden {
     }
 }
 
-
-/* Ampliar solo la card principal para alinearla con el título de Reconocimientos. */
-#reconocimiento .creative-feature__intro-media {
-    width: 98.5%;
-}
