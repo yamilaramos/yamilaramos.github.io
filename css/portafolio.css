@@ -4503,6 +4503,7 @@ header.scrolled.scroll-hidden {
 
 #reconocimiento .recognition-background--code-for-good::before {
     background-position: bottom center;
+    filter: brightness(0.98);
 }
 
 /* Unificar el oscurecimiento inferior de las tres cards, sin efecto hover. */
@@ -4515,9 +4516,9 @@ header.scrolled.scroll-hidden {
     inset: -8% 0;
     background: linear-gradient(
         to bottom,
-        transparent 48%,
-        rgb(0 0 0 / 28%) 68%,
-        rgb(0 0 0 / 78%) 100%
+        transparent 44%,
+        rgb(0 0 0 / 36%) 66%,
+        rgb(0 0 0 / 88%) 100%
     );
     opacity: 1;
     transform: translate3d(0, var(--parallax-y, 0px), 0) scale(1.08);
