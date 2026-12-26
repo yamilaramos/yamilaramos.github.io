@@ -4590,7 +4590,7 @@ header.scrolled.scroll-hidden {
     }
 
     #reconocimiento .tituloReconocimientos {
-        transform: transform: translateX(clamp(12px, 1.1vw, 20px));
+        transform: translateX(clamp(12px, 1.1vw, 20px));
     }
 
     #reconocimiento .creative-feature__editorial-side {
