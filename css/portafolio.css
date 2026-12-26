@@ -4487,12 +4487,12 @@ header.scrolled.scroll-hidden {
 /* Fotografía de la card PUMM. */
 #reconocimiento .recognition-background--pumm {
     background-image: url("/img/pumm-workshop-session.png");
-    background-position: left center;
+    background-position: right center;
 }
 
 
 #reconocimiento .recognition-background--pumm::before {
-    background-position: left center;
+    background-position: right center;
 }
 /* Fotografía de Code For Good. */
 #reconocimiento .recognition-background--code-for-good {
@@ -4539,22 +4539,22 @@ header.scrolled.scroll-hidden {
 /* Fotografía de fondo de Muestra Anual — Escuela Da Vinci 2026. */
 #reconocimiento .recognition-background--main {
     background-image: url("/img/muestra-anual-da-vinci-2026.png");
-    background-position: right center;
+    background-position: center center;
 }
 
 #reconocimiento .recognition-background--main::before {
-    background-position: right center;
+    background-position: center center;
 }
 
 
 /* Mantener el encuadre de Muestra Anual sin zoom adicional. */
 #reconocimiento .recognition-background--main {
-    background-position: right center;
+    background-position: center center;
     background-size: cover;
 }
 
 #reconocimiento .recognition-background--main::before {
-    background-position: right center;
+    background-position: center center;
     background-size: cover;
     transform: translate3d(0, var(--parallax-y, 0px), 0);
     transform-origin: right top;
