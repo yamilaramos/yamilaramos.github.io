@@ -3974,7 +3974,7 @@ header.scrolled.scroll-hidden {
 #reconocimiento .creative-feature__inner {
     position: relative;
     z-index: 1;
-    width: 90%;
+    width: 85%;
     max-width: none;
     margin-inline: auto;
 }
@@ -4486,7 +4486,7 @@ header.scrolled.scroll-hidden {
 
 /* Fotografía de la card PUMM. */
 #reconocimiento .recognition-background--pumm {
-    background-image: url("/img/pumm-pitch-hq.jpg");
+    background-image: url("/img/pumm-workshop-session.png");
     background-position: left center;
 }
 
@@ -4550,12 +4550,12 @@ header.scrolled.scroll-hidden {
 /* Mantener el encuadre de Muestra Anual sin zoom adicional. */
 #reconocimiento .recognition-background--main {
     background-position: right center;
-    background-size: 100% auto;
+    background-size: cover;
 }
 
 #reconocimiento .recognition-background--main::before {
     background-position: right center;
-    background-size: 100% auto;
+    background-size: cover;
     transform: translate3d(0, var(--parallax-y, 0px), 0);
     transform-origin: right top;
 }
