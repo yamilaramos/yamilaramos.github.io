@@ -4493,6 +4493,7 @@ header.scrolled.scroll-hidden {
 
 #reconocimiento .recognition-background--pumm::before {
     background-position: right center;
+    filter: brightness(0.88);
 }
 /* Fotografía de Code For Good. */
 #reconocimiento .recognition-background--code-for-good {
@@ -4515,8 +4516,8 @@ header.scrolled.scroll-hidden {
     background: linear-gradient(
         to bottom,
         transparent 48%,
-        rgb(0 0 0 / 22%) 68%,
-        rgb(0 0 0 / 68%) 100%
+        rgb(0 0 0 / 28%) 68%,
+        rgb(0 0 0 / 78%) 100%
     );
     opacity: 1;
     transform: translate3d(0, var(--parallax-y, 0px), 0) scale(1.08);
@@ -4556,6 +4557,7 @@ header.scrolled.scroll-hidden {
 #reconocimiento .recognition-background--main::before {
     background-position: center center;
     background-size: cover;
+    filter: brightness(1);
     transform: translate3d(0, var(--parallax-y, 0px), 0);
     transform-origin: right top;
 }
@@ -4585,6 +4587,10 @@ header.scrolled.scroll-hidden {
 @media screen and (min-width: 901px) {
     #reconocimiento .creative-feature__intro-media {
         transform: translateX(clamp(12px, 1.1vw, 20px));
+    }
+
+    #reconocimiento .tituloReconocimientos {
+        transform: transform: translateX(clamp(12px, 1.1vw, 20px));
     }
 
     #reconocimiento .creative-feature__editorial-side {
