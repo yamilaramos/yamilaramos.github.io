@@ -34,29 +34,6 @@
                 track.scrollTo({ left: event.key === "Home" ? 0 : track.scrollWidth, behavior: reduceMotion ? "auto" : "smooth" });
             }
         });
-        let pointerStart = null;
-        track.addEventListener("pointerdown", (event) => {
-            if (event.pointerType !== "mouse" || event.button !== 0) return;
-            pointerStart = { x: event.clientX, scrollLeft: track.scrollLeft };
-            track.setPointerCapture(event.pointerId);
-        });
-        track.addEventListener("pointermove", (event) => {
-            if (!pointerStart) return;
-            const delta = event.clientX - pointerStart.x;
-            if (Math.abs(delta) > 4) track.classList.add("is-dragging");
-            if (track.classList.contains("is-dragging")) {
-                track.scrollLeft = pointerStart.scrollLeft - delta;
-                event.preventDefault();
-            }
-        });
-        const endDrag = () => {
-            pointerStart = null;
-            track.classList.remove("is-dragging");
-            updateControls();
-        };
-        track.addEventListener("pointerup", endDrag);
-        track.addEventListener("pointercancel", endDrag);
-        track.addEventListener("lostpointercapture", endDrag);
         updateControls();
     };
     document.querySelectorAll("[data-galeria-carrusel]").forEach(initializeGallery);
