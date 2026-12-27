@@ -3877,7 +3877,7 @@ $190%;
 /* Dar aire arriba y debajo del decor line de Formación y Complementario. */
 #inspiracion .sobre-mi-inspiracion__card--education h3.decor-line,
 #inspiracion .sobre-mi-inspiracion__card--complementary h3.decor-line {
-    padding-bottom: 5px;
+    padding-bottom: 8px;
     margin-bottom: clamp(12px, 0.9vw, 16px) !important;
 }
 
