@@ -396,7 +396,7 @@
         border: 2px solid var(--black);
         border-bottom: none;
         border-radius: 22px 22px 0 0;
-        background-image: url("../img/hero-mobile.png");
+        background-image: url("../img/hero-final.png");
         background-position: center center;
         background-repeat: no-repeat;
         background-size: 100% auto;
@@ -1694,7 +1694,7 @@
 
 /* Fondo del hero de Sobre mí. */
 .sobre-mi-paginas {
-    background-image: url("../img/hero-sobremi-section.png");
+    background-image: url("../img/hero-final.png");
 }
 
 
