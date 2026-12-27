@@ -4740,3 +4740,45 @@ header.scrolled.scroll-hidden {
     outline: 3px solid var(--yellow);
     outline-offset: -6px;
 }
+
+/* En escritorio, ordenar las tres cards de Reconocimientos de derecha a izquierda:
+   Premio a la Excelencia, PUMM y Code For Good. */
+@media screen and (min-width: 901px) {
+    #reconocimiento .gridReconocimientos {
+        grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.9fr);
+    }
+
+    #reconocimiento .creative-feature__intro {
+        grid-column: 2;
+        grid-row: 1;
+    }
+
+    #reconocimiento .creative-feature__intro-media {
+        margin-left: auto;
+        margin-right: 0;
+        transform: none;
+    }
+
+    #reconocimiento .creative-feature__editorial-side {
+        grid-area: 1 / 1 / 2 / 2;
+        transform: none;
+    }
+
+    #reconocimiento .creative-feature__editorial-images .creative-feature__item:first-child {
+        grid-column: 2;
+    }
+
+    #reconocimiento .creative-feature__editorial-images .creative-feature__item:last-child {
+        grid-column: 1;
+    }
+
+    #reconocimiento .creative-feature__editorial-images .creative-feature__item:first-child .recognition-background--pumm {
+        margin-left: auto;
+        margin-right: 0;
+    }
+
+    #reconocimiento .creative-feature__editorial-images .creative-feature__item:last-child .recognition-background--code-for-good {
+        margin-left: 0;
+        margin-right: auto;
+    }
+}
