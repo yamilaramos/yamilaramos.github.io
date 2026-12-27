@@ -3728,3 +3728,12 @@ $190%;
 #inspiracion .sobre-mi-inspiracion__card--complementary .sobre-mi-inspiracion__detalle-institucion--sombra {
     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.82);
 }
+
+/* Complementario ocupa la posición anterior de Experiencia laboral. */
+#inspiracion .sobre-mi-inspiracion__card--complementary {
+    grid-area: experience;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--experience {
+    grid-area: complementary;
+}
