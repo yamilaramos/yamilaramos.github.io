@@ -3756,4 +3756,6 @@ $190%;
 /* Una única card para Experiencia laboral e Idiomas en el espacio de Spotify. */
 #inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--experience-languages {
     grid-area: spotify;
+    top: 0;
+    margin-top: 0;
 }
