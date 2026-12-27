@@ -2983,7 +2983,7 @@ footer p{
     border-radius: 0;
     background-color: #5e452a;
     background-image: url("../img/stack-hero.png");
-    background-position: center;
+    background-position: center calc(50% + var(--parallax-y, 0px));
     background-size: cover;
 }
 
