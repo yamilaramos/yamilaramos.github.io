@@ -2725,20 +2725,12 @@ $190%;
     scroll-snap-type: x mandatory;
     scrollbar-width: none;
     overscroll-behavior-x: contain;
-    touch-action: pan-x;
-    cursor: grab;
-    user-select: none;
-}
+    touch-action: pan-x;}
 
 #panel-lab .sobre-mi-galeria__track::-webkit-scrollbar {
     display: none;
 }
 
-#panel-lab .sobre-mi-galeria__track.is-dragging {
-    cursor: grabbing;
-    scroll-snap-type: none;
-    scroll-behavior: auto;
-}
 
 #panel-lab .sobre-mi-galeria__slide {
     position: relative;
