@@ -273,7 +273,7 @@
     margin: 0;
     overflow: hidden;
     scroll-snap-align: start;
-    border: 1.5px solid var(--black);
+    border: 2px solid var(--black);
     border-radius: clamp(20px, 2.62vw, 40px);
     background: var(--bg-yellow);
 }
