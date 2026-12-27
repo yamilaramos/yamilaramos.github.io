@@ -3709,4 +3709,10 @@ $190%;
 #inspiracion .sobre-mi-inspiracion__detalle-institucion--sombra {
     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.82);
 }
+/* Títulos blancos para las cards de Complementario e Idiomas. */
+#inspiracion .sobre-mi-inspiracion__card--complementary h3,
+#inspiracion .sobre-mi-inspiracion__card--languages h3 {
+    color: var(--white) !important;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.82);
+}
 
