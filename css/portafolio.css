@@ -4615,7 +4615,7 @@ header.scrolled.scroll-hidden {
 }
 
 #reconocimiento .recognition-background--main::before {
-    filter: brightness(0.87);
+    filter: brightness(1);
 }
 
 #reconocimiento .recognition-background--pumm::before {
