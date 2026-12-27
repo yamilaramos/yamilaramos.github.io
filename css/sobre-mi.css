@@ -3356,4 +3356,10 @@ $190%;
 #inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--experience p,
 #inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--experience p * {
     color: var(--white);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.82);
+}
+
+/* Mismo text-shadow de Recursos para el texto de Spotify. */
+#inspiracion .sobre-mi-inspiracion__card--spotify {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.82);
 }
