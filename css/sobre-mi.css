@@ -3330,19 +3330,13 @@ $190%;
 
 /* Aplicar a las cards de Sobre mí el mismo glass que se usa en Index. */
 #inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card:not(.sobre-mi-inspiracion__card--spotify):not(.sobre-mi-inspiracion__card--intro):not(.sobre-mi-inspiracion__card--resources) {
-    background: rgb(254 250 246 / 88%);
-    background: color-mix(in srgb, var(--bg-yellow) 88%, transparent);
-    -webkit-backdrop-filter: blur(clamp(14px, calc(5.37px + 0.63vw), 17.5px));
-    backdrop-filter: blur(clamp(14px, calc(5.37px + 0.63vw), 17.5px));
-    border: 1px solid rgba(235, 166, 37, 0.16);
-    border-color: color-mix(in srgb, var(--yellow) 16%, transparent);
-    box-shadow: none;
+    border: 1px solid rgb(255 255 255 / 58%);
+    background: rgb(255 255 255 / 27%);
+    -webkit-backdrop-filter: blur(clamp(12px, 1.2vw, 18px));
+    backdrop-filter: blur(clamp(12px, 1.2vw, 18px));
+    box-shadow:
+        0 8px 28px rgb(0 0 0 / 9%),
+        inset 0 1px 0 rgb(255 255 255 / 42%);
 }
 
 
-/* Dar un glass cálido a Bio, Formación y Experiencia, sin sombra y sin afectar Spotify. */
-#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--bio,
-#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--education,
-#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--experience {
-    box-shadow: none !important;
-}
