@@ -3375,10 +3375,15 @@ $190%;
     color: var(--white) !important;
     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.82);
 }
-/* Igualar las instituciones de Formación a los destacados amarillos de Experiencia. */
-#inspiracion .sobre-mi-inspiracion__card--education li span,
-#inspiracion .sobre-mi-inspiracion__card--education p span {
+/* Las instituciones van en amarillo y los puntos divisores permanecen blancos. */
+#inspiracion .sobre-mi-inspiracion__card--education .sobre-mi-inspiracion__detalle-institucion {
     color: var(--yellow) !important;
     font-weight: 700;
     text-shadow: none;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--education .sobre-mi-inspiracion__detalle-separador {
+    color: var(--white) !important;
+    font-weight: 400;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.82);
 }
