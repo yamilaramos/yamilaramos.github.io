@@ -80,6 +80,8 @@ items.flatMap(item => item.logos.map(logo => logo.src))
   });
 
 let activo = 0;
+let contentRenderTimer = null;
+let contentRenderGeneration = 0;
 
 const pista = document.getElementById("pista");
 const caption = document.getElementById("caption");
@@ -106,7 +108,7 @@ items.forEach((item, i) => {
 
 });
 
-function render() {
+function render(animateContent = true) {
 
   const total = items.length;
   const slides = pista.querySelectorAll(".slide");
@@ -163,21 +165,23 @@ function render() {
 
 
   const actual = items[activo];
+  const generation = ++contentRenderGeneration;
 
-  caption.replaceChildren(document.createTextNode(`${actual.titulo} — `));
-  const institucion = document.createElement("span");
-  institucion.className = "institucion-cert";
-  institucion.textContent = actual.institucion;
-  caption.appendChild(institucion);
+  if (contentRenderTimer !== null) {
+    window.clearTimeout(contentRenderTimer);
+    contentRenderTimer = null;
+  }
 
-  certDescripcion.classList.add("cert-fade");
-  certLogos.classList.add("cert-fade");
+  const updateDetails = () => {
+    if (generation !== contentRenderGeneration) return;
 
-
-  setTimeout(() => {
+    caption.replaceChildren(document.createTextNode(`${actual.titulo} — `));
+    const institucion = document.createElement("span");
+    institucion.className = "institucion-cert";
+    institucion.textContent = actual.institucion;
+    caption.appendChild(institucion);
 
     certDescripcion.innerHTML = actual.descripcion;
-
     certLogos.innerHTML = actual.logos
       .map(logo => `
         <img
@@ -188,12 +192,25 @@ function render() {
       `)
       .join("");
 
-
     certDescripcion.classList.remove("cert-fade");
     certLogos.classList.remove("cert-fade");
+  };
 
-  }, 60);
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!animateContent || reduceMotion) {
+    certDescripcion.classList.remove("cert-fade");
+    certLogos.classList.remove("cert-fade");
+    updateDetails();
+    return;
+  }
 
+  certDescripcion.classList.add("cert-fade");
+  certLogos.classList.add("cert-fade");
+
+  contentRenderTimer = window.setTimeout(() => {
+    updateDetails();
+    contentRenderTimer = null;
+  }, 220);
 }
 
 document.getElementById("btnPrev").addEventListener("click", () => {
@@ -212,7 +229,7 @@ document.getElementById("btnNext").addEventListener("click", () => {
 
 });
 
-render();
+render(false);
 
 const seccionCertificaciones = document.getElementById("cursos");
 const prefiereMenosMovimiento = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
