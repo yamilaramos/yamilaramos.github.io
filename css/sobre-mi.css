@@ -3706,3 +3706,7 @@ $190%;
     z-index: 1;
     box-sizing: border-box;
 }
+#inspiracion .sobre-mi-inspiracion__detalle-institucion--sombra {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.82);
+}
+
