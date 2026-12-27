@@ -3873,3 +3873,15 @@ $190%;
 #inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--bio .sobre-mi-bio-copy > [data-camara-texto] {
     color: var(--inicio-cream) !important;
 }
+
+/* Dar aire arriba y debajo del decor line de Formación y Complementario. */
+#inspiracion .sobre-mi-inspiracion__card--education h3.decor-line,
+#inspiracion .sobre-mi-inspiracion__card--complementary h3.decor-line {
+    padding-bottom: 5px;
+    margin-bottom: clamp(12px, 0.9vw, 16px) !important;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--education h3.decor-line::after,
+#inspiracion .sobre-mi-inspiracion__card--complementary h3.decor-line::after {
+    bottom: 0;
+}
