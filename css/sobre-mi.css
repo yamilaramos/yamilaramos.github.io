@@ -1805,9 +1805,6 @@
             "herramientas herramientas";
     }
 
-    #inspiracion .sobre-mi-inspiracion__card-stack > .sobre-mi-inspiracion__card {
-        padding: 14px;
-    }
 }
 
 @media screen and (max-width: 560px) {
@@ -3742,23 +3739,6 @@ $190%;
     grid-area: complementary;
 }
 
-/* Experiencia e Idiomas se apilan en el espacio temporal de Spotify. */
-#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card-stack {
-    grid-area: spotify;
-    display: flex;
-    min-width: 0;
-    min-height: 0;
-    flex-direction: column;
-    gap: clamp(5px, 0.55vw, 9px);
-}
-
-#inspiracion .sobre-mi-inspiracion__card-stack > .sobre-mi-inspiracion__card {
-    grid-area: auto;
-    min-width: 0;
-    width: 100%;
-    padding: clamp(14px, 1.35vw, 22px) clamp(12px, 1.05vw, 18px);
-}
-
 @media screen and (max-width: 768px) {
     #inspiracion .sobre-mi-inspiracion__cards {
         grid-template-rows: auto auto auto auto auto auto auto;
@@ -3773,21 +3753,7 @@ $190%;
     }
 }
 
-/* Restaurar el glass de Experiencia e Idiomas dentro del stack. */
-#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card-stack > .sobre-mi-inspiracion__card {
-    background: rgba(0, 0, 0, 0.08);
-    -webkit-backdrop-filter: blur(clamp(14px, calc(5.37px + 0.63vw), 17.5px));
-    backdrop-filter: blur(clamp(14px, calc(5.37px + 0.63vw), 17.5px));
-    border: clamp(1px, calc(0.38px + 0.05vw), 1.25px) solid rgba(255, 255, 255, 0.073);
-    box-shadow:
-        0 clamp(8px, calc(3.07px + 0.36vw), 10px) clamp(32px, calc(12.27px + 1.44vw), 40px) rgba(0, 0, 0, 0.3),
-        inset 0 clamp(1px, calc(0.38px + 0.05vw), 1.25px) clamp(1px, calc(0.38px + 0.05vw), 1.25px) rgba(255, 255, 255, 0.2);
-    color: var(--black);
-}
-
-/* Devolver a Experiencia el texto blanco y la sombra del resto de sus cards. */
-#inspiracion .sobre-mi-inspiracion__card-stack > .sobre-mi-inspiracion__card--experience h3,
-#inspiracion .sobre-mi-inspiracion__card-stack > .sobre-mi-inspiracion__card--experience li {
-    color: var(--white);
-    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.82);
+/* Una única card para Experiencia laboral e Idiomas en el espacio de Spotify. */
+#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--experience-languages {
+    grid-area: spotify;
 }
