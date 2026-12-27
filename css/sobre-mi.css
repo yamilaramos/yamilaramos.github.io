@@ -2842,7 +2842,7 @@ $190%;
 /* Ajustar el ancho de Recursos a su contenido y anclarlo a la derecha. */
 #inspiracion .sobre-mi-inspiracion__card--resources {
     box-sizing: border-box;
-    width: min(460px, 100%);
+    width: min(440px, 100%);
     max-width: 100%;
     justify-self: end;
     margin-left: auto;
@@ -3757,7 +3757,7 @@ $190%;
 #inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--experience-languages {
     grid-area: spotify;
     top: 0;
-    width: min(460px, 100%);
+    width: min(440px, 100%);
     max-width: 100%;
     justify-self: end;
     margin-top: 0;
