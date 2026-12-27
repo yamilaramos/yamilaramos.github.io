@@ -3329,7 +3329,7 @@ $190%;
 }
 
 /* Aplicar a las cards de Sobre mí el mismo glass que se usa en Index. */
-#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card:not(.sobre-mi-inspiracion__card--spotify) {
+#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card:not(.sobre-mi-inspiracion__card--spotify):not(.sobre-mi-inspiracion__card--intro):not(.sobre-mi-inspiracion__card--resources) {
     background: rgba(0, 0, 0, 0.08);
     -webkit-backdrop-filter: blur(clamp(14px, calc(5.37px + 0.63vw), 17.5px));
     backdrop-filter: blur(clamp(14px, calc(5.37px + 0.63vw), 17.5px));
