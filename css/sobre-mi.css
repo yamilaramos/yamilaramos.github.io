@@ -3810,3 +3810,48 @@ $190%;
         height: auto;
     }
 }
+
+/* Entrada escalonada de las cards de Sobre mí, con el mismo reveal del Index. */
+@media (prefers-reduced-motion: no-preference) {
+    #inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--bio,
+    #inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--education,
+    #inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--complementary,
+    #inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--experience-languages,
+    #inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--resources {
+        animation: hero-stagger-reveal 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    #inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--bio {
+        animation-delay: 0.45s;
+    }
+
+    #inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--experience-languages {
+        animation-delay: 0.60s;
+    }
+
+    #inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--education {
+        animation-delay: 0.75s;
+    }
+
+    #inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--complementary {
+        animation-delay: 0.90s;
+    }
+
+    #inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--resources {
+        animation-delay: 1.05s;
+    }
+
+    @media screen and (max-width: 768px) {
+        #inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--education {
+            animation-delay: 0.60s;
+        }
+
+        #inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--complementary {
+            animation-delay: 0.75s;
+        }
+
+        #inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--experience-languages {
+            animation-delay: 0.90s;
+        }
+    }
+}
