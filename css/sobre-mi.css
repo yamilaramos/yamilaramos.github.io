@@ -3757,7 +3757,7 @@ $190%;
 #inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--experience-languages {
     grid-area: spotify;
     top: 0;
-    width: min(440px, 100%);
+    width: min(396px, 100%);
     max-width: 100%;
     justify-self: end;
     margin-top: 0;
@@ -3790,4 +3790,11 @@ $190%;
     #inspiracion #sobre-mi-inspiracion-titulo {
         animation: hero-title-reveal 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.35s both;
     }
+}
+
+/* Mantener «Leer más» en una sola línea dentro de la bio. */
+#inspiracion .sobre-mi-inspiracion__card--bio .sobre-mi-bio-toggle {
+    width: auto;
+    height: auto;
+    white-space: nowrap;
 }
