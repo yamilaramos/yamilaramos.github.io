@@ -3696,3 +3696,13 @@ $190%;
     border: 2px solid var(--black);
 }
 
+
+/* Asegurar que cada nodo de las tres líneas de tiempo sea visible. */
+#inspiracion .sobre-mi-inspiracion__card--education .sobre-mi-inspiracion__timeline--education li::before,
+#inspiracion .sobre-mi-inspiracion__card--complementary .sobre-mi-inspiracion__timeline--education li::before,
+#inspiracion .sobre-mi-inspiracion__card--experience .sobre-mi-inspiracion__timeline li::before {
+    content: "";
+    position: absolute;
+    z-index: 1;
+    box-sizing: border-box;
+}
