@@ -3375,3 +3375,10 @@ $190%;
     color: var(--white) !important;
     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.82);
 }
+/* Igualar las instituciones de Formación a los destacados amarillos de Experiencia. */
+#inspiracion .sobre-mi-inspiracion__card--education li span,
+#inspiracion .sobre-mi-inspiracion__card--education p span {
+    color: var(--yellow) !important;
+    font-weight: 700;
+    text-shadow: none;
+}
