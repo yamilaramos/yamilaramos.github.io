@@ -3369,3 +3369,9 @@ $190%;
 #inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--experience {
     padding: clamp(14px, 1.35vw, 22px);
 }
+
+/* Los roles de experiencia también van en blanco sobre el glass. */
+#inspiracion .sobre-mi-inspiracion__card--experience .sobre-mi-inspiracion__experiencia-rol {
+    color: var(--white) !important;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.82);
+}
