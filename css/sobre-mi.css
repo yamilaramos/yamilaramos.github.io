@@ -3534,3 +3534,165 @@ $190%;
     border: 1.5px solid var(--black);
 }
 
+/* Cards independientes de Formación, Complementario, Experiencia e Idiomas. */
+#inspiracion .sobre-mi-inspiracion__card--complementary {
+    grid-area: complementary;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--languages {
+    grid-area: languages;
+}
+
+#inspiracion .sobre-mi-inspiracion__cards > :is(
+    .sobre-mi-inspiracion__card--education,
+    .sobre-mi-inspiracion__card--complementary,
+    .sobre-mi-inspiracion__card--experience,
+    .sobre-mi-inspiracion__card--languages
+) {
+    min-width: 0;
+    padding: clamp(14px, 1.35vw, 22px) clamp(12px, 1.05vw, 18px);
+}
+
+@media screen and (min-width: 769px) {
+    #inspiracion .sobre-mi-inspiracion__cards {
+        grid-template-rows: max-content minmax(178px, max-content) max-content max-content;
+        grid-template-areas:
+            "intro intro intro"
+            "bio bio spotify"
+            "education experience resources"
+            "complementary languages resources";
+    }
+
+    #inspiracion .sobre-mi-inspiracion__card--resources {
+        grid-column: 3;
+        grid-row: 3 / 5;
+        align-self: stretch;
+    }
+
+    #inspiracion .sobre-mi-inspiracion__card--education,
+    #inspiracion .sobre-mi-inspiracion__card--complementary,
+    #inspiracion .sobre-mi-inspiracion__card--experience,
+    #inspiracion .sobre-mi-inspiracion__card--languages {
+        position: relative;
+        top: clamp(8px, 0.6vw, 11px);
+    }
+}
+
+@media screen and (max-width: 768px) {
+    #inspiracion .sobre-mi-inspiracion__cards {
+        grid-template-rows: auto auto auto auto auto auto auto auto auto;
+        grid-template-areas:
+            "intro intro"
+            "bio bio"
+            "education education"
+            "complementary complementary"
+            "experience experience"
+            "languages languages"
+            "spotify spotify"
+            "resources resources"
+            "herramientas herramientas";
+    }
+
+    #inspiracion .sobre-mi-inspiracion__cards > :is(
+        .sobre-mi-inspiracion__card--education,
+        .sobre-mi-inspiracion__card--complementary,
+        .sobre-mi-inspiracion__card--experience,
+        .sobre-mi-inspiracion__card--languages
+    ) {
+        top: auto;
+        padding: 14px;
+    }
+}
+
+/* Mantener el color y la jerarquía visual de cada card. */
+#inspiracion .sobre-mi-inspiracion__card--complementary h3 {
+    margin: 0 0 6px;
+    color: var(--yellow);
+    font-weight: 600;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--languages h3 {
+    margin: 0 0 6px;
+    color: var(--white);
+    font-weight: 600;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--complementary li,
+#inspiracion .sobre-mi-inspiracion__card--complementary li *,
+#inspiracion .sobre-mi-inspiracion__card--languages p,
+#inspiracion .sobre-mi-inspiracion__card--languages p * {
+    color: var(--white);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.82);
+}
+
+#inspiracion .sobre-mi-inspiracion__card--complementary .sobre-mi-inspiracion__detalle-institucion {
+    color: var(--yellow) !important;
+    font-weight: 700;
+    text-shadow: none;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--complementary .sobre-mi-inspiracion__detalle-separador {
+    color: var(--white) !important;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--complementary .sobre-mi-inspiracion__detalle-gris,
+#inspiracion .sobre-mi-inspiracion__card--languages .sobre-mi-inspiracion__detalle-gris {
+    color: rgb(255 255 255 / 66%) !important;
+    font-weight: 400;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+/* Las tres líneas de tiempo terminan exactamente en el último punto. */
+#inspiracion .sobre-mi-inspiracion__card--education .sobre-mi-inspiracion__timeline--education::before,
+#inspiracion .sobre-mi-inspiracion__card--complementary .sobre-mi-inspiracion__timeline--education::before,
+#inspiracion .sobre-mi-inspiracion__card--experience .sobre-mi-inspiracion__timeline::before {
+    display: none;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--education .sobre-mi-inspiracion__timeline--education,
+#inspiracion .sobre-mi-inspiracion__card--complementary .sobre-mi-inspiracion__timeline--education {
+    position: relative;
+    display: grid;
+    gap: 6px;
+    margin: 0;
+    padding: 0 0 0 18px;
+    list-style: none;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--education .sobre-mi-inspiracion__timeline--education li,
+#inspiracion .sobre-mi-inspiracion__card--complementary .sobre-mi-inspiracion__timeline--education li,
+#inspiracion .sobre-mi-inspiracion__card--experience .sobre-mi-inspiracion__timeline li {
+    position: relative;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--education .sobre-mi-inspiracion__timeline--education li::before,
+#inspiracion .sobre-mi-inspiracion__card--complementary .sobre-mi-inspiracion__timeline--education li::before,
+#inspiracion .sobre-mi-inspiracion__card--experience .sobre-mi-inspiracion__timeline li::before {
+    top: 0.42em;
+    left: -17px;
+    width: 6px;
+    height: 6px;
+    border: 1px solid rgb(255 255 255 / 85%);
+    border-radius: 50%;
+    background: #fff;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--education .sobre-mi-inspiracion__timeline--education li:not(:last-child)::after,
+#inspiracion .sobre-mi-inspiracion__card--complementary .sobre-mi-inspiracion__timeline--education li:not(:last-child)::after,
+#inspiracion .sobre-mi-inspiracion__card--experience .sobre-mi-inspiracion__timeline li:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    top: calc(0.42em + 3px);
+    bottom: calc(-0.42em - 9px);
+    left: -15px;
+    z-index: 0;
+    width: 1px;
+    background: #fff;
+    pointer-events: none;
+}
+
+/* Mantener el borde de foto igual al grosor de los bordes de sección. */
+#panel-lab .sobre-mi-galeria__slide {
+    border: 2px solid var(--black);
+}
+
