@@ -3723,3 +3723,8 @@ $190%;
 #inspiracion .sobre-mi-inspiracion__card--languages p * {
     font-size: clamp(15.625px, 1.02vw, 19.5px);
 }
+
+/* La sombra de Escuela Da Vinci debe prevalecer dentro de Complementario. */
+#inspiracion .sobre-mi-inspiracion__card--complementary .sobre-mi-inspiracion__detalle-institucion--sombra {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.82);
+}
