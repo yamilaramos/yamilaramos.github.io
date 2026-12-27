@@ -3757,7 +3757,7 @@ $190%;
 #inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--experience-languages {
     grid-area: spotify;
     top: 0;
-    width: min(396px, 100%);
+    width: min(405px, 100%);
     max-width: 100%;
     justify-self: end;
     margin-top: 0;
