@@ -4186,7 +4186,7 @@ header.scrolled.scroll-hidden {
 }
 
 #reconocimiento .recognition-reveal--left.show {
-    transition-delay: 0.3s;
+    transition-delay: 0s;
 }
 
 #reconocimiento .recognition-reveal--middle.show {
@@ -4194,7 +4194,7 @@ header.scrolled.scroll-hidden {
 }
 
 #reconocimiento .recognition-reveal--right.show {
-    transition-delay: 0s;
+    transition-delay: 0.3s;
 }
 
 #reconocimiento .recognition-reveal--copy.show {
