@@ -3784,3 +3784,10 @@ $190%;
     max-width: 100%;
     justify-self: start;
 }
+
+/* El título de Sobre mí usa la misma entrada que el saludo del Index. */
+@media (prefers-reduced-motion: no-preference) {
+    #inspiracion #sobre-mi-inspiracion-titulo {
+        animation: hero-title-reveal 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.35s both;
+    }
+}
