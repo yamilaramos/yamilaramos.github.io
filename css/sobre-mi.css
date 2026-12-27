@@ -3775,3 +3775,12 @@ $190%;
 #inspiracion .sobre-mi-inspiracion__card--experience .sobre-mi-inspiracion__timeline--no-marker li::before {
     display: none;
 }
+
+/* Formación y Complementario se ajustan a su contenido. */
+#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--education,
+#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--complementary {
+    box-sizing: border-box;
+    width: fit-content;
+    max-width: 100%;
+    justify-self: start;
+}
