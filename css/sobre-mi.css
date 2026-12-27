@@ -3444,3 +3444,10 @@ $190%;
 }
 
 
+
+
+/* Línea sólida y fina de la línea de tiempo laboral. */
+#inspiracion .sobre-mi-inspiracion__card--experience .sobre-mi-inspiracion__timeline::before {
+    width: 1px;
+    background: #fff;
+}
