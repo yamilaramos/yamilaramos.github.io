@@ -3529,3 +3529,8 @@ $190%;
     text-shadow: none !important;
 }
 
+/* Borde negro de la página alrededor de cada foto de la galería. */
+#panel-lab .sobre-mi-galeria__slide {
+    border: 1.5px solid var(--black);
+}
+
