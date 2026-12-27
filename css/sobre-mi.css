@@ -3363,3 +3363,9 @@ $190%;
 #inspiracion .sobre-mi-inspiracion__card--spotify {
     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.82);
 }
+/* Igualar el padding de Bio, Formación y Experiencia al de Presentación. */
+#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--bio,
+#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--education,
+#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--experience {
+    padding: clamp(14px, 1.35vw, 22px);
+}
