@@ -3394,3 +3394,11 @@ $190%;
     font-weight: 400;
     text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
 }
+
+
+/* Bajar la jerarquía visual de la aclaración de idiomas. */
+#inspiracion .sobre-mi-inspiracion__card--experience p .sobre-mi-inspiracion__detalle-gris {
+    color: rgb(255 255 255 / 66%) !important;
+    font-weight: 400;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
