@@ -3555,3 +3555,162 @@ $190%;
     width: 100%;
     height: 100%;
 }
+
+/* Separar Formación, Complementario, Experiencia e Idiomas en cards propias. */
+#inspiracion .sobre-mi-inspiracion__card--complementary {
+    grid-area: complementary;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--languages {
+    grid-area: languages;
+}
+
+#inspiracion .sobre-mi-inspiracion__cards > :is(
+    .sobre-mi-inspiracion__card--education,
+    .sobre-mi-inspiracion__card--complementary,
+    .sobre-mi-inspiracion__card--experience,
+    .sobre-mi-inspiracion__card--languages
+) {
+    min-width: 0;
+    padding: clamp(14px, 1.35vw, 22px);
+    padding-left: clamp(12px, 1.05vw, 18px);
+    padding-right: clamp(12px, 1.05vw, 18px);
+}
+
+/* Las cuatro cards conservan la alineación del bloque inferior. */
+@media screen and (min-width: 769px) {
+    #inspiracion .sobre-mi-inspiracion__cards {
+        grid-template-rows: max-content minmax(178px, max-content) max-content max-content;
+        grid-template-areas:
+            "intro intro intro"
+            "bio bio spotify"
+            "education experience resources"
+            "complementary languages resources";
+    }
+
+    #inspiracion .sobre-mi-inspiracion__card--resources {
+        grid-column: 3;
+        grid-row: 3 / 5;
+        align-self: stretch;
+    }
+
+    #inspiracion .sobre-mi-inspiracion__card--education,
+    #inspiracion .sobre-mi-inspiracion__card--complementary,
+    #inspiracion .sobre-mi-inspiracion__card--experience,
+    #inspiracion .sobre-mi-inspiracion__card--languages {
+        position: relative;
+        top: clamp(8px, 0.6vw, 11px);
+    }
+}
+
+@media screen and (max-width: 768px) {
+    #inspiracion .sobre-mi-inspiracion__cards {
+        grid-template-rows: auto auto auto auto auto auto auto auto auto;
+        grid-template-areas:
+            "intro intro"
+            "bio bio"
+            "education education"
+            "complementary complementary"
+            "experience experience"
+            "languages languages"
+            "spotify spotify"
+            "resources resources"
+            "herramientas herramientas";
+    }
+
+    #inspiracion .sobre-mi-inspiracion__cards > :is(
+        .sobre-mi-inspiracion__card--education,
+        .sobre-mi-inspiracion__card--complementary,
+        .sobre-mi-inspiracion__card--experience,
+        .sobre-mi-inspiracion__card--languages
+    ) {
+        top: auto;
+        padding: 14px;
+    }
+}
+
+/* Mantener el color y la jerarquía visual en las nuevas cards. */
+#inspiracion .sobre-mi-inspiracion__card--complementary h3 {
+    margin: 0 0 6px;
+    color: var(--yellow);
+    font-weight: 600;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--languages h3 {
+    margin: 0 0 6px;
+    color: var(--white);
+    font-weight: 600;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--complementary h3,
+#inspiracion .sobre-mi-inspiracion__card--complementary li,
+#inspiracion .sobre-mi-inspiracion__card--complementary li *,
+#inspiracion .sobre-mi-inspiracion__card--languages h3,
+#inspiracion .sobre-mi-inspiracion__card--languages p,
+#inspiracion .sobre-mi-inspiracion__card--languages p * {
+    color: var(--white);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.82);
+}
+
+#inspiracion .sobre-mi-inspiracion__card--complementary h3 {
+    color: var(--yellow);
+}
+
+#inspiracion .sobre-mi-inspiracion__card--complementary .sobre-mi-inspiracion__detalle-institucion {
+    color: var(--yellow) !important;
+    font-weight: 700;
+    text-shadow: none;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--complementary .sobre-mi-inspiracion__detalle-separador {
+    color: var(--white) !important;
+    font-weight: 400;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.82);
+}
+
+#inspiracion .sobre-mi-inspiracion__card--complementary .sobre-mi-inspiracion__timeline--education li .sobre-mi-inspiracion__detalle-gris,
+#inspiracion .sobre-mi-inspiracion__card--languages p .sobre-mi-inspiracion__detalle-gris {
+    color: rgb(255 255 255 / 66%) !important;
+    font-weight: 400;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+/* Línea de tiempo independiente para Complementario. */
+#inspiracion .sobre-mi-inspiracion__card--complementary .sobre-mi-inspiracion__timeline--education {
+    position: relative;
+    display: grid;
+    gap: 6px;
+    margin: 0;
+    padding: 0 0 0 18px;
+    list-style: none;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--complementary .sobre-mi-inspiracion__timeline--education::before {
+    content: "";
+    position: absolute;
+    top: calc(0.42em + 3px);
+    bottom: calc(0.42em + 6px);
+    left: 3px;
+    width: 1px;
+    border-radius: 999px;
+    background: #fff;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--complementary .sobre-mi-inspiracion__timeline--education li {
+    position: relative;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--complementary .sobre-mi-inspiracion__timeline--education li::before {
+    content: "";
+    position: absolute;
+    z-index: 1;
+    top: 0.42em;
+    left: -17px;
+    width: 6px;
+    height: 6px;
+    box-sizing: border-box;
+    border: 1px solid rgb(255 255 255 / 85%);
+    border-radius: 50%;
+    background: #fff;
+}
+
