@@ -3499,3 +3499,9 @@ $190%;
     padding-left: clamp(12px, 1.05vw, 18px);
     padding-right: clamp(12px, 1.05vw, 18px);
 }
+
+
+/* Recortar la línea de Experiencia para que no sobresalga del último punto. */
+#inspiracion .sobre-mi-inspiracion__card--experience .sobre-mi-inspiracion__timeline::before {
+    bottom: calc(0.42em + 6px);
+}
