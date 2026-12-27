@@ -3864,3 +3864,8 @@ $190%;
 #inspiracion .sobre-mi-inspiracion__card--bio .sobre-mi-bio-copy strong {
     font-weight: 700;
 }
+
+/* Igualar al crema del Index el color del texto normal de la bio. */
+#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--bio .sobre-mi-bio-copy > [data-camara-texto] {
+    color: var(--inicio-cream) !important;
+}
