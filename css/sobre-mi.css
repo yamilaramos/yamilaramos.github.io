@@ -3327,3 +3327,14 @@ $190%;
 #inspiracion .sobre-mi-inspiracion__card--resources h3 {
     font-weight: 600;
 }
+
+/* Aplicar glass a las cards de Sobre mí que aún no tienen un fondo propio. */
+#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card:not(.sobre-mi-inspiracion__card--spotify) {
+    border: 1px solid rgb(255 255 255 / 58%);
+    background: rgb(255 255 255 / 27%);
+    -webkit-backdrop-filter: blur(clamp(12px, 1.2vw, 18px));
+    backdrop-filter: blur(clamp(12px, 1.2vw, 18px));
+    box-shadow:
+        0 8px 28px rgb(0 0 0 / 9%),
+        inset 0 1px 0 rgb(255 255 255 / 42%);
+}
