@@ -1841,13 +1841,15 @@
 
 
 /* Mostrar decor-line en los dos títulos de Formación también en escritorio. */
-#inspiracion .sobre-mi-inspiracion__card--education h3.decor-line {
+#inspiracion .sobre-mi-inspiracion__card--education h3.decor-line,
+#inspiracion .sobre-mi-inspiracion__card--complementary h3.decor-line {
     position: relative;
     display: block;
     width: 100%;
 }
 
-#inspiracion .sobre-mi-inspiracion__card--education h3.decor-line::after {
+#inspiracion .sobre-mi-inspiracion__card--education h3.decor-line::after,
+#inspiracion .sobre-mi-inspiracion__card--complementary h3.decor-line::after {
     content: "";
     position: absolute;
     left: 0;
@@ -1960,12 +1962,14 @@
 }
 
 /* Forzar las mismas medidas en las dos decor line de Formación. */
-#inspiracion .sobre-mi-inspiracion__card--education h3.decor-line {
+#inspiracion .sobre-mi-inspiracion__card--education h3.decor-line,
+#inspiracion .sobre-mi-inspiracion__card--complementary h3.decor-line {
     display: block !important;
     width: 100% !important;
 }
 
-#inspiracion .sobre-mi-inspiracion__card--education h3.decor-line::after {
+#inspiracion .sobre-mi-inspiracion__card--education h3.decor-line::after,
+#inspiracion .sobre-mi-inspiracion__card--complementary h3.decor-line::after {
     box-sizing: border-box !important;
     width: 5% !important;
     min-width: 0 !important;
