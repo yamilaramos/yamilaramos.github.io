@@ -3802,12 +3802,13 @@ $190%;
 /* Las instituciones conservan el amarillo con peso tipográfico normal. */
 #inspiracion .sobre-mi-inspiracion__detalle-institucion,
 #inspiracion .sobre-mi-inspiracion__card--experience .sobre-mi-inspiracion__detalle-destacado {
+    color: var(--bright-yellow) !important;
     font-weight: 500 !important;
 }
 
-/* UTN FRBA mantiene el amarillo en Experiencia laboral, con peso normal. */
+/* UTN FRBA conserva el bright yellow en Experiencia laboral. */
 #inspiracion .sobre-mi-inspiracion__card--experience .sobre-mi-inspiracion__timeline--no-marker .sobre-mi-inspiracion__detalle-destacado {
-    color: var(--yellow) !important;
+    color: var(--bright-yellow) !important;
     font-weight: 500 !important;
 }
 
