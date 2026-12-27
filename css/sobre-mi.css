@@ -3765,3 +3765,13 @@ $190%;
     margin-right: 0;
     box-sizing: border-box;
 }
+
+/* Pasante Administrativa se muestra sin línea ni punto de timeline. */
+#inspiracion .sobre-mi-inspiracion__card--experience .sobre-mi-inspiracion__timeline--no-marker {
+    padding-left: 0;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--experience .sobre-mi-inspiracion__timeline--no-marker::before,
+#inspiracion .sobre-mi-inspiracion__card--experience .sobre-mi-inspiracion__timeline--no-marker li::before {
+    display: none;
+}
