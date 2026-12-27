@@ -3512,3 +3512,20 @@ $190%;
 #inspiracion .sobre-mi-inspiracion__card--experience .sobre-mi-inspiracion__timeline::before {
     bottom: calc(0.42em + 6px);
 }
+
+/* Botón «más» de Sobre mí: signo amarillo, sin fondo ni borde. */
+#inspiracion .sobre-mi-inspiracion__card--bio .sobre-mi-bio-toggle,
+#inspiracion .sobre-mi-inspiracion__card--bio .sobre-mi-bio-toggle:hover {
+    border: 0;
+    background: transparent;
+    box-shadow: none;
+    color: var(--bright-yellow) !important;
+    text-shadow: none !important;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--bio .sobre-mi-bio-toggle > span,
+#inspiracion .sobre-mi-inspiracion__card--bio .sobre-mi-bio-toggle:hover > span {
+    color: var(--bright-yellow) !important;
+    text-shadow: none !important;
+}
+
