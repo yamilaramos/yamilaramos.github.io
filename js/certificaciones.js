@@ -197,6 +197,20 @@ function render(animateContent = true) {
   };
 
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (animateContent && !reduceMotion) {
+    pista.querySelectorAll(".cert-slide-arrive").forEach(image => {
+      image.classList.remove("cert-slide-arrive");
+    });
+
+    const activeImage = pista.querySelector(".slide.activo img");
+    if (activeImage) {
+      void activeImage.offsetWidth;
+      activeImage.classList.add("cert-slide-arrive");
+      activeImage.addEventListener("animationend", () => {
+        activeImage.classList.remove("cert-slide-arrive");
+      }, { once: true });
+    }
+  }
   if (!animateContent || reduceMotion) {
     certDescripcion.classList.remove("cert-fade");
     certLogos.classList.remove("cert-fade");
@@ -210,7 +224,7 @@ function render(animateContent = true) {
   contentRenderTimer = window.setTimeout(() => {
     updateDetails();
     contentRenderTimer = null;
-  }, 220);
+  }, 240);
 }
 
 document.getElementById("btnPrev").addEventListener("click", () => {
