@@ -3692,9 +3692,9 @@ $190%;
     pointer-events: none;
 }
 
-/* Mantener el borde de foto igual al grosor de los bordes de sección. */
+/* Las fotos de la galería no llevan borde. */
 #panel-lab .sobre-mi-galeria__slide {
-    border: 2px solid var(--black);
+    border: 0;
 }
 
 
