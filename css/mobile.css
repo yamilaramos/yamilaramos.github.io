@@ -750,7 +750,7 @@
 
     #stack .stack-hero-panel {
         height: auto;
-        background-position: center left;
+        background-position: left calc(50% + var(--parallax-y, 0px));
         flex-direction: column;
         align-items: stretch;
         min-height: 0;
