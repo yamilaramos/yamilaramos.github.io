@@ -3798,3 +3798,9 @@ $190%;
     height: auto;
     white-space: nowrap;
 }
+
+/* Las instituciones conservan el amarillo con peso tipográfico normal. */
+#inspiracion .sobre-mi-inspiracion__detalle-institucion,
+#inspiracion .sobre-mi-inspiracion__card--experience .sobre-mi-inspiracion__detalle-destacado {
+    font-weight: 400 !important;
+}
