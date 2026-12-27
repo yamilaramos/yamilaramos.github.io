@@ -3885,3 +3885,116 @@ $190%;
 #inspiracion .sobre-mi-inspiracion__card--complementary h3.decor-line::after {
     bottom: 0;
 }
+
+
+/* Selector Diseño / Desarrollo debajo de la biografía. */
+#inspiracion .sobre-mi-focus-switch {
+    display: flex;
+    align-items: center;
+    gap: clamp(12px, 1.5vw, 22px);
+    width: 100%;
+    margin-top: clamp(14px, 1.25vw, 20px);
+    padding-top: clamp(12px, 1vw, 16px);
+    border-top: 1px solid rgb(255 255 255 / 22%);
+}
+
+#inspiracion .sobre-mi-focus-switch__tabs {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    gap: 3px;
+    padding: 4px;
+    border: 1px solid rgb(255 255 255 / 24%);
+    border-radius: 999px;
+    background: rgb(0 0 0 / 18%);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+}
+
+#inspiracion .sobre-mi-focus-switch__tab {
+    min-height: 34px;
+    padding: 7px 13px;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--inicio-cream);
+    font: inherit;
+    font-size: clamp(12px, 0.9vw, 14px);
+    font-weight: 500;
+    line-height: 1;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: color 180ms ease, background-color 180ms ease;
+}
+
+#inspiracion .sobre-mi-focus-switch__tab[aria-selected="true"] {
+    background: var(--bright-yellow);
+    color: var(--black);
+}
+
+#inspiracion .sobre-mi-focus-switch__tab:focus-visible {
+    outline: 2px solid var(--inicio-cream);
+    outline-offset: 3px;
+}
+
+#inspiracion .sobre-mi-focus-switch__panel {
+    display: flex;
+    flex: 1 1 auto;
+    align-items: center;
+    justify-content: flex-end;
+    min-width: 0;
+}
+
+#inspiracion .sobre-mi-focus-switch__panel[hidden] {
+    display: none !important;
+}
+
+#inspiracion .sobre-mi-focus-switch__icons {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 5px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+#inspiracion .sobre-mi-focus-switch__icons li {
+    display: flex;
+    flex: 0 0 auto;
+}
+
+#inspiracion .sobre-mi-focus-switch__icons img {
+    display: block;
+    width: clamp(23px, 1.994vw, 30.38px);
+    height: clamp(23px, 1.994vw, 30.38px);
+    padding: 2px;
+    border-radius: 5px;
+    background: var(--black);
+    object-fit: contain;
+}
+
+@media screen and (max-width: 768px) {
+    #inspiracion .sobre-mi-focus-switch {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    #inspiracion .sobre-mi-focus-switch__panel,
+    #inspiracion .sobre-mi-focus-switch__icons {
+        justify-content: flex-start;
+        width: 100%;
+    }
+
+    #inspiracion .sobre-mi-focus-switch__icons {
+        gap: 6px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #inspiracion .sobre-mi-focus-switch__tab {
+        transition: none;
+    }
+}
