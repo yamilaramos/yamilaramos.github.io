@@ -3340,4 +3340,20 @@ $190%;
     color: var(--black);
 }
 
-
+/* Texto blanco en las tres cards; los destacados amarillos mantienen su color. */
+#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--intro #sobre-mi-inspiracion-titulo,
+#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--intro #sobre-mi-inspiracion-titulo .playfair,
+#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--bio .sobre-mi-bio-copy,
+#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--bio .sobre-mi-bio-copy *,
+#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--education h3,
+#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--education li,
+#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--education li *,
+#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--education p,
+#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--education p *,
+#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--experience h3,
+#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--experience li,
+#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--experience li *,
+#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--experience p,
+#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--experience p * {
+    color: var(--white);
+}
