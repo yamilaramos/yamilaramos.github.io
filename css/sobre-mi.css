@@ -3423,3 +3423,18 @@ $190%;
     border-color: rgb(255 255 255 / 85%);
     background: #fff;
 }
+
+
+/* Flecha curva del hero junto a «Portafolio Ganador». */
+#inspiracion .sobre-mi-inspiracion__card--education p.sobre-mi-portafolio-ganador {
+    display: inline-flex;
+    align-items: center;
+    gap: clamp(5px, 0.45vw, 8px);
+}
+
+#inspiracion .sobre-mi-inspiracion__card--education .sobre-mi-portafolio-ganador .flechaInicio {
+    flex: 0 0 24px;
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
