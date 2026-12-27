@@ -3810,3 +3810,11 @@ $190%;
     color: var(--yellow) !important;
     font-weight: 400 !important;
 }
+
+/* Bio y Experiencia e Idiomas comparten altura en la fila de escritorio. */
+@media screen and (min-width: 769px) {
+    #inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--bio {
+        align-self: stretch;
+        height: auto;
+    }
+}
