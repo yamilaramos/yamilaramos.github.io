@@ -3802,13 +3802,13 @@ $190%;
 /* Las instituciones conservan el amarillo con peso tipográfico normal. */
 #inspiracion .sobre-mi-inspiracion__detalle-institucion,
 #inspiracion .sobre-mi-inspiracion__card--experience .sobre-mi-inspiracion__detalle-destacado {
-    font-weight: 400 !important;
+    font-weight: 500 !important;
 }
 
 /* UTN FRBA mantiene el amarillo en Experiencia laboral, con peso normal. */
 #inspiracion .sobre-mi-inspiracion__card--experience .sobre-mi-inspiracion__timeline--no-marker .sobre-mi-inspiracion__detalle-destacado {
     color: var(--yellow) !important;
-    font-weight: 400 !important;
+    font-weight: 500 !important;
 }
 
 /* Bio y Experiencia e Idiomas comparten altura en la fila de escritorio. */
