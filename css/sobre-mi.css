@@ -3520,3 +3520,38 @@ $190%;
 #inspiracion .sobre-mi-inspiracion__card--experience .sobre-mi-inspiracion__timeline::before {
     bottom: calc(0.42em + 6px);
 }
+
+
+/* Iconos sociales comentados en Index, colocados debajo de Recursos. */
+#inspiracion .sobre-mi-inspiracion__card--resources .sobre-mi-recursos-social {
+    position: static;
+    inset: auto;
+    display: flex;
+    align-items: center;
+    width: fit-content;
+    gap: clamp(8px, 0.65vw, 11px);
+}
+
+#inspiracion .sobre-mi-inspiracion__card--resources .sobre-mi-recursos-social > .social-btn {
+    display: grid;
+    flex: 0 0 clamp(32px, 2.5vw, 40px);
+    place-items: center;
+    box-sizing: border-box;
+    width: clamp(32px, 2.5vw, 40px);
+    height: clamp(32px, 2.5vw, 40px);
+    padding: clamp(6px, 0.48vw, 8px);
+}
+
+#inspiracion .sobre-mi-inspiracion__card--resources .sobre-mi-recursos-social > .social-btn > a {
+    display: grid;
+    place-items: center;
+    width: 100%;
+    height: 100%;
+    color: inherit;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--resources .sobre-mi-recursos-social > .social-btn > a > svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
