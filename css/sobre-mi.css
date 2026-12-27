@@ -3780,7 +3780,7 @@ $190%;
 #inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--education,
 #inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--complementary {
     box-sizing: border-box;
-    width: fit-content;
+    width: min(440px, 100%);
     max-width: 100%;
     justify-self: start;
 }
