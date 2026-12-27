@@ -3491,3 +3491,11 @@ $190%;
     border-radius: 50%;
     background: #fff;
 }
+
+
+/* Mismo padding horizontal reducido en Formación y Experiencia. */
+#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--education,
+#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--experience {
+    padding-left: clamp(12px, 1.05vw, 18px);
+    padding-right: clamp(12px, 1.05vw, 18px);
+}
