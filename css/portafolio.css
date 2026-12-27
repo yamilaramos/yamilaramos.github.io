@@ -4611,15 +4611,15 @@ header.scrolled.scroll-hidden {
 }
 
 #reconocimiento .recognition-background--main::before {
-    filter: brightness(0.92);
+    filter: brightness(0.87);
 }
 
 #reconocimiento .recognition-background--pumm::before {
-    filter: brightness(0.81);
+    filter: brightness(0.76);
 }
 
 #reconocimiento .recognition-background--code-for-good::before {
-    filter: brightness(0.90);
+    filter: brightness(0.85);
 }
 
 #reconocimiento .recognition-background--main:hover::before,
