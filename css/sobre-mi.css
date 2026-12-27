@@ -3855,3 +3855,12 @@ $190%;
         }
     }
 }
+
+/* El texto normal de la bio iguala el peso 300 de Presentación en el Index. */
+#inspiracion .sobre-mi-inspiracion__card--bio .sobre-mi-bio-copy {
+    font-weight: 300;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--bio .sobre-mi-bio-copy strong {
+    font-weight: 700;
+}
