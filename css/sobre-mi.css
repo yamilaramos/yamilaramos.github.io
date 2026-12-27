@@ -3336,3 +3336,11 @@ $190%;
     border: clamp(1px, calc(0.38px + 0.05vw), 1.25px) solid rgba(255, 255, 255, 0.073);
     box-shadow: none;
 }
+
+
+/* Quitar la sombra de Bio, Formación y Experiencia sin afectar Spotify. */
+#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--bio,
+#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--education,
+#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--experience {
+    box-shadow: none !important;
+}
