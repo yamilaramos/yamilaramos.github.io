@@ -3402,3 +3402,24 @@ $190%;
     font-weight: 400;
     text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
 }
+
+
+/* La línea de tiempo de Experiencia laboral va en blanco sobre el glass. */
+#inspiracion .sobre-mi-inspiracion__card--experience .sobre-mi-inspiracion__timeline::before {
+    background: linear-gradient(
+        to bottom,
+        rgb(255 255 255 / 0%) 0%,
+        rgb(255 255 255 / 55%) 10%,
+        rgb(255 255 255 / 84%) 24%,
+        #fff 38%,
+        #fff 62%,
+        rgb(255 255 255 / 84%) 76%,
+        rgb(255 255 255 / 55%) 90%,
+        rgb(255 255 255 / 0%) 100%
+    );
+}
+
+#inspiracion .sobre-mi-inspiracion__card--experience .sobre-mi-inspiracion__timeline li::before {
+    border-color: rgb(255 255 255 / 85%);
+    background: #fff;
+}
