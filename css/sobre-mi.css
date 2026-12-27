@@ -3716,3 +3716,10 @@ $190%;
     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.82);
 }
 
+/* Igualar el tamaño de Complementario e Idiomas al texto de las listas. */
+#inspiracion .sobre-mi-inspiracion__card--complementary .sobre-mi-inspiracion__timeline--education li,
+#inspiracion .sobre-mi-inspiracion__card--complementary .sobre-mi-inspiracion__timeline--education li *,
+#inspiracion .sobre-mi-inspiracion__card--languages p,
+#inspiracion .sobre-mi-inspiracion__card--languages p * {
+    font-size: clamp(15.625px, 1.02vw, 19.5px);
+}
