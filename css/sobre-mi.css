@@ -1804,6 +1804,10 @@
             "resources resources"
             "herramientas herramientas";
     }
+
+    #inspiracion .sobre-mi-inspiracion__card-stack > .sobre-mi-inspiracion__card {
+        padding: 14px;
+    }
 }
 
 @media screen and (max-width: 560px) {
@@ -3736,4 +3740,35 @@ $190%;
 
 #inspiracion .sobre-mi-inspiracion__card--experience {
     grid-area: complementary;
+}
+
+/* Experiencia e Idiomas se apilan en el espacio temporal de Spotify. */
+#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card-stack {
+    grid-area: spotify;
+    display: flex;
+    min-width: 0;
+    min-height: 0;
+    flex-direction: column;
+    gap: clamp(5px, 0.55vw, 9px);
+}
+
+#inspiracion .sobre-mi-inspiracion__card-stack > .sobre-mi-inspiracion__card {
+    grid-area: auto;
+    min-width: 0;
+    width: 100%;
+    padding: clamp(14px, 1.35vw, 22px) clamp(12px, 1.05vw, 18px);
+}
+
+@media screen and (max-width: 768px) {
+    #inspiracion .sobre-mi-inspiracion__cards {
+        grid-template-rows: auto auto auto auto auto auto auto;
+        grid-template-areas:
+            "intro intro"
+            "bio bio"
+            "education education"
+            "experience experience"
+            "spotify spotify"
+            "resources resources"
+            "herramientas herramientas";
+    }
 }
