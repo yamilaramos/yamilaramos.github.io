@@ -4607,35 +4607,36 @@ header.scrolled.scroll-hidden {
 
 
 
-/* Grano sutil y tono cálido uniforme para las imágenes de Participación & Logros. */
-#reconocimiento .recognition-background {
-    position: relative;
+
+
+/* Capa oscura sutil en las fotos de Participación & Logros; el degradado inferior se mantiene. */
+#reconocimiento .recognition-background::before {
+    transition: filter 280ms ease;
 }
 
 #reconocimiento .recognition-background--main::before {
-    filter: brightness(1) sepia(0.10) saturate(1.05);
+    filter: brightness(0.87);
 }
 
 #reconocimiento .recognition-background--pumm::before {
-    filter: brightness(0.88) sepia(0.10) saturate(1.05);
+    filter: brightness(0.76);
 }
 
 #reconocimiento .recognition-background--code-for-good::before {
-    filter: brightness(0.98) sepia(0.10) saturate(1.05);
+    filter: brightness(0.85);
 }
 
-#reconocimiento .recognition-background > .recognition-grain {
-    position: absolute;
-    z-index: 2;
-    inset: 0;
-    background-image: url("/img/film-grain.svg");
-    background-repeat: repeat;
-    background-size: 150px 150px;
-    opacity: 0.2;
-    mix-blend-mode: soft-light;
-    pointer-events: none;
+#reconocimiento .recognition-background--main:hover::before,
+#reconocimiento .recognition-background--main:focus-within::before {
+    filter: brightness(1);
 }
 
-#reconocimiento .recognition-background > .creative-feature__intro-overlay {
-    z-index: 3;
+#reconocimiento .recognition-background--pumm:hover::before,
+#reconocimiento .recognition-background--pumm:focus-within::before {
+    filter: brightness(0.88);
+}
+
+#reconocimiento .recognition-background--code-for-good:hover::before,
+#reconocimiento .recognition-background--code-for-good:focus-within::before {
+    filter: brightness(0.98);
 }
