@@ -3425,16 +3425,20 @@ $190%;
 }
 
 
-/* Flecha curva del hero junto a «Portafolio Ganador». */
-#inspiracion .sobre-mi-inspiracion__card--education p.sobre-mi-portafolio-ganador {
-    display: inline-flex;
+/* Flecha curva a la izquierda, fuera del resaltado de «Portafolio Ganador». */
+#inspiracion .sobre-mi-inspiracion__card--education .sobre-mi-portafolio-ganador-wrap {
+    display: flex;
     align-items: center;
     gap: clamp(5px, 0.45vw, 8px);
 }
 
-#inspiracion .sobre-mi-inspiracion__card--education .sobre-mi-portafolio-ganador .flechaInicio {
+#inspiracion .sobre-mi-inspiracion__card--education .sobre-mi-portafolio-ganador-wrap .sobre-mi-portafolio-ganador-arrow {
     flex: 0 0 24px;
     width: 24px;
     height: 24px;
     object-fit: contain;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--education p.sobre-mi-portafolio-ganador {
+    margin: 0;
 }
