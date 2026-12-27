@@ -3329,7 +3329,7 @@ $190%;
 }
 
 /* Aplicar a las cards de Sobre mí el mismo glass que se usa en Index. */
-#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card:not(.sobre-mi-inspiracion__card--spotify):not(.sobre-mi-inspiracion__card--intro):not(.sobre-mi-inspiracion__card--resources):not(.sobre-mi-inspiracion__card--experience) {
+#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card:not(.sobre-mi-inspiracion__card--spotify):not(.sobre-mi-inspiracion__card--intro):not(.sobre-mi-inspiracion__card--resources) {
     background: rgba(0, 0, 0, 0.08);
     -webkit-backdrop-filter: blur(clamp(14px, calc(5.37px + 0.63vw), 17.5px));
     backdrop-filter: blur(clamp(14px, calc(5.37px + 0.63vw), 17.5px));
@@ -3444,28 +3444,3 @@ $190%;
 }
 
 
-/* Glass solo en los títulos de Experiencia laboral e Idiomas. */
-#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--experience {
-    background: transparent !important;
-    -webkit-backdrop-filter: none !important;
-    backdrop-filter: none !important;
-    border: 0 !important;
-    box-shadow: none !important;
-}
-
-#inspiracion .sobre-mi-inspiracion__card--experience h3 {
-    display: inline-flex;
-    align-items: center;
-    width: fit-content;
-    max-width: 100%;
-    margin-bottom: clamp(7px, 0.55vw, 10px);
-    padding: clamp(4px, 0.35vw, 6px) clamp(10px, 0.72vw, 13px);
-    border: clamp(1px, 0.05vw, 1.25px) solid rgba(255, 255, 255, 0.073);
-    border-radius: 999px;
-    background: rgba(0, 0, 0, 0.08);
-    -webkit-backdrop-filter: blur(clamp(14px, calc(5.37px + 0.63vw), 17.5px));
-    backdrop-filter: blur(clamp(14px, calc(5.37px + 0.63vw), 17.5px));
-    box-shadow:
-        0 clamp(8px, calc(3.07px + 0.36vw), 10px) clamp(32px, calc(12.27px + 1.44vw), 40px) rgba(0, 0, 0, 0.3),
-        inset 0 clamp(1px, calc(0.38px + 0.05vw), 1.25px) clamp(1px, calc(0.38px + 0.05vw), 1.25px) rgba(255, 255, 255, 0.2);
-}
