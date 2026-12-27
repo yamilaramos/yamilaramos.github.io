@@ -4603,3 +4603,36 @@ header.scrolled.scroll-hidden {
     }
 }
 
+
+
+/* Capa oscura sutil en las fotos de Participación & Logros; el degradado inferior se mantiene. */
+#reconocimiento .recognition-background::before {
+    transition: filter 280ms ease;
+}
+
+#reconocimiento .recognition-background--main::before {
+    filter: brightness(0.92);
+}
+
+#reconocimiento .recognition-background--pumm::before {
+    filter: brightness(0.81);
+}
+
+#reconocimiento .recognition-background--code-for-good::before {
+    filter: brightness(0.90);
+}
+
+#reconocimiento .recognition-background--main:hover::before,
+#reconocimiento .recognition-background--main:focus-within::before {
+    filter: brightness(1);
+}
+
+#reconocimiento .recognition-background--pumm:hover::before,
+#reconocimiento .recognition-background--pumm:focus-within::before {
+    filter: brightness(0.88);
+}
+
+#reconocimiento .recognition-background--code-for-good:hover::before,
+#reconocimiento .recognition-background--code-for-good:focus-within::before {
+    filter: brightness(0.98);
+}
