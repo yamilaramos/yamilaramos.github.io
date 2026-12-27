@@ -4731,7 +4731,7 @@ header.scrolled.scroll-hidden {
     display: block;
     color: inherit;
     text-decoration: none;
-    cursor: pointer;
+    cursor: none;
     -webkit-tap-highlight-color: rgb(255 183 36 / 20%);
 }
 
