@@ -3968,3 +3968,15 @@ $190%;
 #inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--resources {
     justify-content: flex-start !important;
 }
+
+
+/* Imágenes de la galería con borde de 2 px y sin ampliación al hover. */
+#panel-lab .sobre-mi-galeria__slide {
+    border: 2px solid var(--black) !important;
+}
+
+#panel-lab .sobre-mi-galeria__slide img,
+#panel-lab .sobre-mi-galeria__slide:hover img {
+    transform: none !important;
+    transition: none !important;
+}
