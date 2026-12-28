@@ -1367,16 +1367,17 @@
     padding: 7px clamp(7px, 0.6vw, 10px);
     box-sizing: border-box;
     border-radius: 999px;
-    border: clamp(1px, calc(0.38 * 1px + 0.05vw), 1.25px) solid rgb(255 255 255 / 0%);
-    background: rgba(0, 0, 0, 0.08);
+    border: clamp(1px, calc(0.38 * 1px + 0.05vw), 1.25px) solid rgb(255 255 255 / 18%);
+    background: rgba(0, 0, 0, 0.12);
     backdrop-filter: blur(clamp(14px, calc(5.37 * 1px + 0.63vw), 17.5px));
     -webkit-backdrop-filter: blur(clamp(14px, calc(5.37 * 1px + 0.63vw), 17.5px));
     filter: drop-shadow(1px 1px 2px rgba(0, 0, 0, 0.32));
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.22), inset 0 1px 1px rgba(255, 255, 255, 0.2);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.22), inset 0 1px 1px rgba(255, 255, 255, 0.28);
     color: white;
     font: 500 clamp(11px, 0.82vw, 13px)/1.15 "Outfit", sans-serif;
     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.82);
     text-decoration: none;
+    cursor: none;
     overflow-wrap: anywhere;
 }
 
@@ -2953,7 +2954,7 @@ $190%;
 /* Alinear el borde izquierdo de Recursos con la tarjeta de Música. */
 @media screen and (min-width: 769px) {
     #inspiracion .sobre-mi-inspiracion__card--resources {
-        transform: translateX(clamp(12px, 1vw, 18px));
+        transform: translateX(clamp(16px, 1.25vw, 23px));
     }
 }
 
@@ -3923,12 +3924,12 @@ $190%;
     font-weight: 500;
     line-height: 1;
     white-space: nowrap;
-    cursor: pointer;
+    cursor: none;
     transition: color 180ms ease, background-color 180ms ease;
 }
 
 #inspiracion .sobre-mi-focus-switch__tab[aria-selected="true"] {
-    background: #fff;
+    background: var(--bright-yellow);
     color: var(--black);
 }
 
