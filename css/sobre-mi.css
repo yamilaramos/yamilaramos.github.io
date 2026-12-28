@@ -3962,3 +3962,9 @@ $190%;
 #inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--resources {
     margin-top: 0 !important;
 }
+
+
+/* Alinear arriba el contenido de la card Recursos. */
+#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--resources {
+    justify-content: flex-start !important;
+}
