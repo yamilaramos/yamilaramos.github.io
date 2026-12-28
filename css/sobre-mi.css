@@ -4041,3 +4041,24 @@ $190%;
 #inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--resources {
     animation: none !important;
 }
+
+
+/* Decor line para el título de Experiencia laboral. */
+#inspiracion .sobre-mi-inspiracion__card--experience-languages h3.decor-line {
+    position: relative;
+    display: block;
+    width: 100%;
+    padding-bottom: 8px;
+    margin-bottom: clamp(9px, 0.7vw, 12px) !important;
+}
+
+#inspiracion .sobre-mi-inspiracion__card--experience-languages h3.decor-line::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 5%;
+    height: 2px;
+    border-radius: 10px;
+    background: var(--yellow);
+}
