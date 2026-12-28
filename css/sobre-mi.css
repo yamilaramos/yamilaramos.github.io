@@ -3893,8 +3893,8 @@ $190%;
     align-items: center;
     gap: clamp(12px, 1.5vw, 22px);
     width: 100%;
-    margin-top: clamp(12px, 1vw, 16px);
-    padding-top: clamp(12px, 1vw, 16px);
+    margin-top: clamp(6px, 0.55vw, 9px);
+    padding-top: clamp(6px, 0.55vw, 9px);
     border-top: 1px solid rgb(255 255 255 / 22%);
 }
 
