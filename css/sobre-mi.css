@@ -3893,7 +3893,7 @@ $190%;
     align-items: center;
     gap: clamp(12px, 1.5vw, 22px);
     width: 100%;
-    margin-top: clamp(14px, 1.25vw, 20px);
+    margin-top: 0;
     padding-top: clamp(12px, 1vw, 16px);
 }
 
@@ -3927,7 +3927,7 @@ $190%;
 }
 
 #inspiracion .sobre-mi-focus-switch__tab[aria-selected="true"] {
-    background: var(--bright-yellow);
+    background: #fff;
     color: var(--black);
 }
 
