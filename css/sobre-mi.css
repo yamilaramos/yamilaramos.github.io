@@ -3888,102 +3888,18 @@ $190%;
 }
 
 
-/* Selector Diseño / Desarrollo debajo de la biografía. */
-#inspiracion .sobre-mi-focus-switch {
+/* Fila estática con las cinco herramientas de diseño y su línea divisoria. */
+#inspiracion .sobre-mi-design-tools {
     display: flex;
     align-items: center;
-    gap: clamp(12px, 1.5vw, 22px);
+    justify-content: flex-end;
     width: 100%;
     margin-top: clamp(6px, 0.55vw, 9px);
     padding-top: clamp(6px, 0.55vw, 9px);
     border-top: 1px solid rgb(255 255 255 / 22%);
 }
 
-#inspiracion .sobre-mi-focus-switch__tabs {
-    display: inline-flex;
-    flex: 0 0 auto;
-    align-items: center;
-    gap: 3px;
-    padding: 4px;
-    border: 1px solid rgb(255 255 255 / 24%);
-    border-radius: 999px;
-    background: transparent;
-    backdrop-filter: blur(8px);
-    -webkit-backdrop-filter: blur(8px);
-}
-
-#inspiracion .sobre-mi-focus-switch__tab {
-    min-height: 34px;
-    padding: 7px 13px;
-    border: 0;
-    border-radius: 999px;
-    background: transparent;
-    color: var(--inicio-cream);
-    font: inherit;
-    font-size: clamp(12px, 0.9vw, 14px);
-    font-weight: 500;
-    line-height: 1;
-    white-space: nowrap;
-    cursor: none;
-    transition: color 180ms ease, background-color 180ms ease;
-}
-
-#inspiracion .sobre-mi-focus-switch__tab[aria-selected="true"] {
-    background: var(--bright-yellow);
-    color: var(--black);
-}
-
-#inspiracion .sobre-mi-focus-switch__tab:focus-visible {
-    outline: 2px solid var(--inicio-cream);
-    outline-offset: 3px;
-}
-
-#inspiracion .sobre-mi-focus-switch__panel {
-    display: flex;
-    flex: 1 1 auto;
-    align-items: center;
-    justify-content: flex-end;
-    min-width: 0;
-}
-
-#inspiracion .sobre-mi-focus-switch__panel[hidden] {
-    display: none !important;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-    #inspiracion .sobre-mi-focus-switch__panel {
-        transition:
-            opacity 0.24s ease,
-            transform 0.38s cubic-bezier(0.22, 1, 0.36, 1),
-            filter 0.24s ease;
-    }
-
-    #inspiracion .sobre-mi-focus-switch__panel.is-changing {
-        opacity: 0;
-        transform: translateY(10px);
-        filter: blur(3px);
-    }
-
-    #inspiracion .sobre-mi-focus-switch__panel.is-arriving {
-        animation: sobre-mi-focus-icons-arrive 0.58s cubic-bezier(0.22, 1, 0.36, 1) both;
-    }
-}
-
-@keyframes sobre-mi-focus-icons-arrive {
-    from {
-        opacity: 0.78;
-        transform: scale(1.025);
-        filter: blur(2px) saturate(0.92);
-    }
-
-    to {
-        opacity: 1;
-        transform: scale(1);
-        filter: blur(0) saturate(1);
-    }
-}
-
-#inspiracion .sobre-mi-focus-switch__icons {
+#inspiracion .sobre-mi-design-tools__icons {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
@@ -3994,12 +3910,12 @@ $190%;
     list-style: none;
 }
 
-#inspiracion .sobre-mi-focus-switch__icons li {
+#inspiracion .sobre-mi-design-tools__icons li {
     display: flex;
     flex: 0 0 auto;
 }
 
-#inspiracion .sobre-mi-focus-switch__icons img {
+#inspiracion .sobre-mi-design-tools__icons img {
     display: block;
     width: clamp(23px, 1.994vw, 30.38px);
     height: clamp(23px, 1.994vw, 30.38px);
@@ -4010,31 +3926,16 @@ $190%;
 }
 
 @media screen and (max-width: 768px) {
-    #inspiracion .sobre-mi-focus-switch {
-        align-items: flex-start;
-        flex-direction: column;
-        gap: 10px;
+    #inspiracion .sobre-mi-design-tools {
+        justify-content: flex-start;
     }
 
-    #inspiracion .sobre-mi-focus-switch__panel,
-    #inspiracion .sobre-mi-focus-switch__icons {
+    #inspiracion .sobre-mi-design-tools__icons {
         justify-content: flex-start;
         width: 100%;
-    }
-
-    #inspiracion .sobre-mi-focus-switch__icons {
         gap: 6px;
     }
 }
-
-@media (prefers-reduced-motion: reduce) {
-    #inspiracion .sobre-mi-focus-switch__tab,
-    #inspiracion .sobre-mi-focus-switch__panel {
-        transition: none;
-        animation: none;
-    }
-}
-
 
 /* Mantener estáticas las cards de Experiencia laboral y Recursos. */
 #inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--experience-languages,
