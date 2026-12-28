@@ -3905,7 +3905,7 @@ $190%;
     padding: 4px;
     border: 1px solid rgb(255 255 255 / 24%);
     border-radius: 999px;
-    background: rgb(0 0 0 / 18%);
+    background: transparent;
     backdrop-filter: blur(8px);
     -webkit-backdrop-filter: blur(8px);
 }
