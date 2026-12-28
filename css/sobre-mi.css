@@ -3895,7 +3895,6 @@ $190%;
     width: 100%;
     margin-top: clamp(14px, 1.25vw, 20px);
     padding-top: clamp(12px, 1vw, 16px);
-    border-top: 1px solid rgb(255 255 255 / 22%);
 }
 
 #inspiracion .sobre-mi-focus-switch__tabs {
