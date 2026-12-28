@@ -52,15 +52,49 @@
 
         if (tabs.length !== 2 || panels.some((panel) => !panel)) return;
 
+        let transitionTimer = null;
+
         const activateTab = (activeIndex, moveFocus = false) => {
+            if (moveFocus) tabs[activeIndex].focus();
+
+            if (transitionTimer !== null) {
+                window.clearTimeout(transitionTimer);
+                transitionTimer = null;
+            }
+
+            const visibleIndex = panels.findIndex((panel) => !panel.hidden);
+            panels.forEach((panel) => panel.classList.remove("is-changing", "is-arriving"));
             tabs.forEach((tab, index) => {
                 const isActive = index === activeIndex;
                 tab.setAttribute("aria-selected", String(isActive));
                 tab.tabIndex = isActive ? 0 : -1;
-                panels[index].hidden = !isActive;
             });
 
-            if (moveFocus) tabs[activeIndex].focus();
+            const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+            if (visibleIndex < 0 || visibleIndex === activeIndex || reduceMotion) {
+                panels.forEach((panel, index) => {
+                    panel.hidden = index !== activeIndex;
+                });
+                return;
+            }
+
+            const outgoingPanel = panels[visibleIndex];
+            outgoingPanel.classList.add("is-changing");
+
+            transitionTimer = window.setTimeout(() => {
+                outgoingPanel.hidden = true;
+                outgoingPanel.classList.remove("is-changing");
+
+                const incomingPanel = panels[activeIndex];
+                incomingPanel.hidden = false;
+                void incomingPanel.offsetWidth;
+                incomingPanel.classList.add("is-arriving");
+
+                transitionTimer = window.setTimeout(() => {
+                    incomingPanel.classList.remove("is-arriving");
+                    transitionTimer = null;
+                }, 600);
+            }, 240);
         };
 
         tabs.forEach((tab, index) => {
@@ -86,4 +120,4 @@
             });
         });
     });
-})();
+})();;
