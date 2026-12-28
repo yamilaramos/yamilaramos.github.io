@@ -3790,6 +3790,8 @@ $190%;
 
 /* Mantener «Leer más» en una sola línea dentro de la bio. */
 #inspiracion .sobre-mi-inspiracion__card--bio .sobre-mi-bio-toggle {
+    position: relative;
+    top: -2px;
     width: auto;
     height: auto;
     white-space: nowrap;
@@ -3892,11 +3894,18 @@ $190%;
 #inspiracion .sobre-mi-design-tools {
     display: flex;
     align-items: center;
-    justify-content: flex-end;
+    justify-content: space-between;
+    gap: clamp(10px, 1vw, 16px);
     width: 100%;
     margin-top: clamp(6px, 0.55vw, 9px);
     padding-top: clamp(6px, 0.55vw, 9px);
     border-top: 1px solid rgb(255 255 255 / 22%);
+}
+
+#inspiracion .sobre-mi-design-tools__label {
+    flex: 0 0 auto;
+    color: var(--inicio-cream);
+    font: 500 clamp(12px, 0.9vw, 14px)/1.2 "Outfit", sans-serif;
 }
 
 #inspiracion .sobre-mi-design-tools__icons {
@@ -3927,7 +3936,10 @@ $190%;
 
 @media screen and (max-width: 768px) {
     #inspiracion .sobre-mi-design-tools {
+        align-items: flex-start;
+        flex-direction: column;
         justify-content: flex-start;
+        gap: 8px;
     }
 
     #inspiracion .sobre-mi-design-tools__icons {
@@ -3945,3 +3957,9 @@ $190%;
 
 
 
+
+
+/* La card Recursos empieza alineada al borde superior de su celda. */
+#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--resources {
+    margin-top: 0 !important;
+}
