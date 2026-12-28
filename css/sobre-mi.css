@@ -4034,3 +4034,10 @@ $190%;
         animation: none;
     }
 }
+
+
+/* Mantener estáticas las cards de Experiencia laboral y Recursos. */
+#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--experience-languages,
+#inspiracion .sobre-mi-inspiracion__cards > .sobre-mi-inspiracion__card--resources {
+    animation: none !important;
+}
