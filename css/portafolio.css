@@ -4751,9 +4751,10 @@ header.scrolled.scroll-hidden {
 /* Iluminación escalonada y ágil de las cards de Participación & Logros. */
 @media (prefers-reduced-motion: no-preference) {
     @keyframes recognition-main-light {
-        0% { filter: brightness(0.76); }
-        68% { filter: brightness(1.06); }
-        100% { filter: brightness(1); }
+        0% { filter: brightness(0.76) saturate(0.94); }
+        42% { filter: brightness(1.13) saturate(1.08); }
+        68% { filter: brightness(0.96) saturate(1.01); }
+        100% { filter: brightness(1) saturate(1); }
     }
 
     @keyframes recognition-pumm-pulse {
@@ -4767,8 +4768,8 @@ header.scrolled.scroll-hidden {
     }
 
     #reconocimiento .recognition-background--main.show::before {
-        filter: brightness(0.76);
-        animation: recognition-main-light 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0s backwards;
+        filter: brightness(1) saturate(1);
+        animation: recognition-main-light 0.68s cubic-bezier(0.16, 1, 0.3, 1) 0s backwards;
     }
 
     #reconocimiento .recognition-background--pumm.show::before {
