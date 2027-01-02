@@ -4779,26 +4779,13 @@ header.scrolled.scroll-hidden {
     }
 }
 
-
-/* Iluminación escalonada de las dos imágenes del hero. */
+/* Aparición escalonada de las imágenes del hero, con su parallax intacto. */
 @media (prefers-reduced-motion: no-preference) {
-    @keyframes hero-main-image-light {
-        from { filter: brightness(0.76); }
-        to { filter: brightness(1); }
+    #inicio .hero-collage__card--main {
+        animation: hero-stagger-reveal-without-blur 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.8s both;
     }
 
-    @keyframes hero-bottom-image-pulse {
-        0%, 72%, 100% { filter: brightness(0.76); }
-        24%, 48% { filter: brightness(0.94); }
-    }
-
-    #inicio .hero-collage__card--main img {
-        filter: brightness(0.76);
-        animation: hero-main-image-light 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.35s both;
-    }
-
-    #inicio .hero-collage__card--bottom img {
-        filter: brightness(0.76);
-        animation: hero-bottom-image-pulse 1.35s cubic-bezier(0.22, 1, 0.36, 1) 1.55s both;
+    #inicio .hero-collage__card--bottom {
+        animation: hero-stagger-reveal-without-blur 0.9s cubic-bezier(0.22, 1, 0.36, 1) 1s both;
     }
 }
