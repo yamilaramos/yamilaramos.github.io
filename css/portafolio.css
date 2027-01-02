@@ -4778,3 +4778,27 @@ header.scrolled.scroll-hidden {
         animation: recognition-code-pulse 1.35s cubic-bezier(0.22, 1, 0.36, 1) 2.35s both;
     }
 }
+
+
+/* Iluminación escalonada de las dos imágenes del hero. */
+@media (prefers-reduced-motion: no-preference) {
+    @keyframes hero-main-image-light {
+        from { filter: brightness(0.76); }
+        to { filter: brightness(1); }
+    }
+
+    @keyframes hero-bottom-image-pulse {
+        0%, 72%, 100% { filter: brightness(0.76); }
+        24%, 48% { filter: brightness(0.94); }
+    }
+
+    #inicio .hero-collage__card--main img {
+        filter: brightness(0.76);
+        animation: hero-main-image-light 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.35s both;
+    }
+
+    #inicio .hero-collage__card--bottom img {
+        filter: brightness(0.76);
+        animation: hero-bottom-image-pulse 1.35s cubic-bezier(0.22, 1, 0.36, 1) 1.55s both;
+    }
+}
