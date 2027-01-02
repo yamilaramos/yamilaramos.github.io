@@ -4746,3 +4746,35 @@ header.scrolled.scroll-hidden {
 #inspiracion .sobre-mi-inspiracion__card--complementary .highlight.delay-3::after {
     animation-delay: 1.4s;
 }
+
+
+/* Iluminación escalonada de las cards de Participación & Logros. */
+@media (prefers-reduced-motion: no-preference) {
+    @keyframes recognition-main-light {
+        from { filter: brightness(0.76); }
+        to { filter: brightness(1); }
+    }
+
+    @keyframes recognition-pumm-pulse {
+        0%, 72%, 100% { filter: brightness(0.76); }
+        24%, 48% { filter: brightness(0.88); }
+    }
+
+    @keyframes recognition-code-pulse {
+        0%, 72%, 100% { filter: brightness(0.85); }
+        24%, 48% { filter: brightness(0.98); }
+    }
+
+    #reconocimiento .recognition-background--main.show::before {
+        filter: brightness(0.76);
+        animation: recognition-main-light 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0s both;
+    }
+
+    #reconocimiento .recognition-background--pumm.show::before {
+        animation: recognition-pumm-pulse 1.35s cubic-bezier(0.22, 1, 0.36, 1) 1.05s both;
+    }
+
+    #reconocimiento .recognition-background--code-for-good.show::before {
+        animation: recognition-code-pulse 1.35s cubic-bezier(0.22, 1, 0.36, 1) 2.35s both;
+    }
+}
