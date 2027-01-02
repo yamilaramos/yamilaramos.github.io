@@ -4748,34 +4748,35 @@ header.scrolled.scroll-hidden {
 }
 
 
-/* Iluminación escalonada de las cards de Participación & Logros. */
+/* Iluminación escalonada y ágil de las cards de Participación & Logros. */
 @media (prefers-reduced-motion: no-preference) {
     @keyframes recognition-main-light {
-        from { filter: brightness(0.76); }
-        to { filter: brightness(1); }
+        0% { filter: brightness(0.76); }
+        72% { filter: brightness(1.04); }
+        100% { filter: brightness(1); }
     }
 
     @keyframes recognition-pumm-pulse {
-        0%, 72%, 100% { filter: brightness(0.76); }
-        24%, 48% { filter: brightness(0.88); }
+        0%, 76%, 100% { filter: brightness(0.76); }
+        26%, 50% { filter: brightness(0.98); }
     }
 
     @keyframes recognition-code-pulse {
-        0%, 72%, 100% { filter: brightness(0.85); }
-        24%, 48% { filter: brightness(0.98); }
+        0%, 76%, 100% { filter: brightness(0.85); }
+        26%, 50% { filter: brightness(1); }
     }
 
     #reconocimiento .recognition-background--main.show::before {
         filter: brightness(0.76);
-        animation: recognition-main-light 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0s both;
+        animation: recognition-main-light 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0s both;
     }
 
     #reconocimiento .recognition-background--pumm.show::before {
-        animation: recognition-pumm-pulse 1.35s cubic-bezier(0.22, 1, 0.36, 1) 1.05s both;
+        animation: recognition-pumm-pulse 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.65s both;
     }
 
     #reconocimiento .recognition-background--code-for-good.show::before {
-        animation: recognition-code-pulse 1.35s cubic-bezier(0.22, 1, 0.36, 1) 2.35s both;
+        animation: recognition-code-pulse 0.9s cubic-bezier(0.16, 1, 0.3, 1) 1.4s both;
     }
 }
 
