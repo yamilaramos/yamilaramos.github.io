@@ -4748,35 +4748,59 @@ header.scrolled.scroll-hidden {
 }
 
 
-/* Iluminación escalonada y ágil de las cards de Participación & Logros. */
+/* Pulso suave con halo amarillo, acorde al acento visual del sitio. */
 @media (prefers-reduced-motion: no-preference) {
     @keyframes recognition-main-light {
         0% { filter: brightness(0.76); }
-        72% { filter: brightness(1.04); }
+        68% { filter: brightness(1.04); }
         100% { filter: brightness(1); }
     }
 
     @keyframes recognition-pumm-pulse {
-        0%, 76%, 100% { filter: brightness(0.76); }
-        26%, 50% { filter: brightness(0.98); }
+        0%, 68%, 100% { filter: brightness(0.76) saturate(0.96); }
+        22%, 44% { filter: brightness(1) saturate(1.06); }
     }
 
     @keyframes recognition-code-pulse {
-        0%, 76%, 100% { filter: brightness(0.85); }
-        26%, 50% { filter: brightness(1); }
+        0%, 68%, 100% { filter: brightness(0.85) saturate(0.96); }
+        22%, 44% { filter: brightness(1.02) saturate(1.07); }
+    }
+
+    @keyframes recognition-soft-halo {
+        0%, 100% {
+            box-shadow: 0 0 0 0 rgb(255 183 36 / 0%), 0 0 0 0 rgb(255 183 36 / 0%);
+        }
+        24%, 46% {
+            box-shadow:
+                0 0 0 1px rgb(255 183 36 / 42%),
+                0 8px 24px rgb(255 183 36 / 20%);
+        }
     }
 
     #reconocimiento .recognition-background--main.show::before {
         filter: brightness(0.76);
-        animation: recognition-main-light 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0s both;
+        animation: recognition-main-light 0.58s cubic-bezier(0.22, 1, 0.36, 1) 0s backwards;
     }
 
     #reconocimiento .recognition-background--pumm.show::before {
-        animation: recognition-pumm-pulse 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.65s both;
+        animation: recognition-pumm-pulse 0.96s cubic-bezier(0.22, 1, 0.36, 1) 0.58s backwards;
     }
 
     #reconocimiento .recognition-background--code-for-good.show::before {
-        animation: recognition-code-pulse 0.9s cubic-bezier(0.16, 1, 0.3, 1) 1.4s both;
+        animation: recognition-code-pulse 0.96s cubic-bezier(0.22, 1, 0.36, 1) 1.34s backwards;
+    }
+
+    #reconocimiento .recognition-background--pumm.show,
+    #reconocimiento .recognition-background--code-for-good.show {
+        animation: recognition-soft-halo 0.96s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+    }
+
+    #reconocimiento .recognition-background--code-for-good.show {
+        animation-delay: 1.34s;
+    }
+
+    #reconocimiento .recognition-background--pumm.show {
+        animation-delay: 0.58s;
     }
 }
 
