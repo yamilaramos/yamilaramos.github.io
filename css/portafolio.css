@@ -4752,7 +4752,7 @@ header.scrolled.scroll-hidden {
 @media (prefers-reduced-motion: no-preference) {
     @keyframes recognition-main-light {
         0% { filter: brightness(0.76); }
-        72% { filter: brightness(1.04); }
+        68% { filter: brightness(1.06); }
         100% { filter: brightness(1); }
     }
 
@@ -4768,7 +4768,7 @@ header.scrolled.scroll-hidden {
 
     #reconocimiento .recognition-background--main.show::before {
         filter: brightness(0.76);
-        animation: recognition-main-light 0.55s cubic-bezier(0.42, 0, 0.58, 1) 0s backwards;
+        animation: recognition-main-light 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0s backwards;
     }
 
     #reconocimiento .recognition-background--pumm.show::before {
