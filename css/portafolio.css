@@ -4772,11 +4772,11 @@ header.scrolled.scroll-hidden {
     }
 
     #reconocimiento .recognition-background--pumm.show::before {
-        animation: recognition-pumm-pulse 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.65s backwards;
+        animation: recognition-pumm-pulse 0.9s cubic-bezier(0.42, 0, 0.58, 1) 0.65s backwards;
     }
 
     #reconocimiento .recognition-background--code-for-good.show::before {
-        animation: recognition-code-pulse 0.9s cubic-bezier(0.16, 1, 0.3, 1) 1.4s backwards;
+        animation: recognition-code-pulse 0.9s cubic-bezier(0.42, 0, 0.58, 1) 1.4s backwards;
     }
 }
 
